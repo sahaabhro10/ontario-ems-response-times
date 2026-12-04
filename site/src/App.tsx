@@ -43,9 +43,21 @@ export default function App() {
 
   // Honour a deep link once data has rendered.
   useEffect(() => {
-    if (data && window.location.hash.startsWith("#explore/")) {
-      requestAnimationFrame(() => document.getElementById("explore")?.scrollIntoView());
-    }
+    if (!data || !window.location.hash.startsWith("#explore/")) return;
+    // Charts above render after their containers are measured and push the page
+    // down, so scroll once the page height has stopped changing.
+    let last = -1;
+    let stable = 0;
+    const timer = window.setInterval(() => {
+      const h = document.body.scrollHeight;
+      stable = h === last ? stable + 1 : 0;
+      last = h;
+      if (stable >= 2) {
+        window.clearInterval(timer);
+        document.getElementById("explore")?.scrollIntoView();
+      }
+    }, 100);
+    return () => window.clearInterval(timer);
   }, [data]);
 
   if (error) {

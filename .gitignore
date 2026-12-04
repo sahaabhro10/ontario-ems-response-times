@@ -11,6 +11,5 @@ site/dist/
 *.tsbuildinfo
 
 # Local tooling
-.claude/
 .DS_Store
 .env
