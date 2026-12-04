@@ -459,7 +459,7 @@ export function ModelSection({ data }: { data: Dataset }) {
     (width: number): Plot.PlotOptions => ({
       height: 180,
       marginLeft: 170,
-      x: { domain: [0, 1], label: "F1 on held-out areas (5-fold grouped CV, mean ± 1 sd)", grid: true },
+      x: { domain: [0, 1], label: "F1 on held-out areas (5 × 5-fold grouped CV, mean ± 1 sd)", grid: true },
       y: { label: null, domain: rows.map((r) => r.model) },
       marks: [
         Plot.barX(rows, { y: "model", x: "f1_mean", fill: (d) => (d.kind === "baseline" ? COLORS.peers : COLORS.urban) }),

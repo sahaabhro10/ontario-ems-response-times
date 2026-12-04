@@ -69,18 +69,18 @@ Services set their own response-time plans for CTAS 1–5 but must report perfor
 
 ## 6. Classifier (secondary)
 
-- **Target:** area-year slower than the 75th percentile of *training* area-years (<!--m:slow_threshold-->8 min 53 s<!--/m--> on the hold-out split).
+- **Target:** area-year slower than the 75th percentile of *training* area-years (<!--m:slow_threshold-->9 min 40 s<!--/m--> on the hold-out split).
 - **Features:** log density, log population, log land area, year, post-2021.
-- **Split:** by area. Hold-out uses `GroupShuffleSplit` (25%, <!--m:n_test_areas-->13<!--/m--> test areas). Reported scores use 5-fold `GroupKFold`, with the threshold recomputed inside each fold.
+- **Split:** by area, drawn with NumPy's seeded generator so results do not depend on the scikit-learn release. Hold-out: 25% of areas (<!--m:n_test_areas-->12<!--/m--> test areas). Reported scores: 5-fold grouped CV repeated with 5 seeds (25 folds), threshold recomputed inside each fold.
 - **Baseline:** "rural or year ≥ 2021".
 
-| Model | F1, grouped 5-fold CV | F1, hold-out |
+| Model | F1, grouped 5 × 5-fold CV | F1, hold-out |
 |---|---|---|
-| Baseline rule | <!--m:baseline_f1-->0.47<!--/m--> | <!--m:holdout_baseline_f1-->0.59<!--/m--> |
-| Logistic regression | <!--m:logistic_f1-->0.74<!--/m--> | <!--m:holdout_logistic_f1-->0.79<!--/m--> |
-| Random forest (depth 4) | <!--m:rf_f1-->0.67<!--/m--> | <!--m:holdout_rf_f1-->0.73<!--/m--> |
+| Baseline rule | <!--m:baseline_f1-->0.46<!--/m--> | <!--m:holdout_baseline_f1-->0.43<!--/m--> |
+| Logistic regression | <!--m:logistic_f1-->0.68<!--/m--> | <!--m:holdout_logistic_f1-->0.74<!--/m--> |
+| Random forest (depth 4) | <!--m:rf_f1-->0.62<!--/m--> | <!--m:holdout_rf_f1-->0.65<!--/m--> |
 
-The best model beats the rule by <!--m:lift_over_baseline-->+0.27<!--/m--> F1. Folds hold about ten areas each, so fold-to-fold spread is wide; the site shows ± 1 sd. Turning a continuous outcome into yes/no discards information, which is why the regression is the main model.
+The best model beats the rule by <!--m:lift_over_baseline-->+0.22<!--/m--> F1. Folds hold about ten areas each, so fold-to-fold spread is wide; the site shows ± 1 sd across the 25 folds. Turning a continuous outcome into yes/no discards information, which is why the regression is the main model.
 
 ## 7. Reproducibility
 

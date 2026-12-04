@@ -24,7 +24,10 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
-      - run: pip install -e .
+          cache-dependency-path: requirements.lock
+      - run: |
+          pip install -r requirements.lock
+          pip install -e . --no-deps
       - name: Regenerate every exported number from raw data
         run: python -m ems build
 

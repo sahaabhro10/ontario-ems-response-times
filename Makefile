@@ -8,7 +8,8 @@ all: build test check site ## Run the full pipeline, tests, number checks and si
 setup: ## Create the virtualenv and install Python + Node dependencies
 	python3 -m venv .venv
 	$(PY) -m pip install --upgrade pip
-	$(PY) -m pip install -e ".[dev]"
+	$(PY) -m pip install -r requirements.lock
+	$(PY) -m pip install -e . --no-deps
 	cd site && $(NPM) ci
 
 data: ## Re-download raw CSVs from the Ontario Data Catalogue

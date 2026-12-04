@@ -8,7 +8,11 @@ Guards against leakage:
 
 * areas, not rows, are split into train and test, so no area is seen in both;
 * the "slow" threshold (75th percentile) is computed on training areas only;
-* cross-validation uses GroupKFold with the threshold recomputed inside each fold.
+* cross-validation is grouped by area (5 folds, repeated with 5 seeds) with the
+  threshold recomputed inside each fold.
+
+Splits are drawn with NumPy's seeded generator rather than scikit-learn's splitters,
+so the published scores do not change between scikit-learn releases.
 
 Every model is compared with a one-line rule: *slow if rural or year ≥ 2021*.
 """
@@ -22,7 +26,6 @@ import pandas as pd
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score, precision_score, recall_score
-from sklearn.model_selection import GroupKFold, GroupShuffleSplit
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
@@ -43,10 +46,30 @@ def features(panel: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
+CV_FOLDS = 5
+CV_REPEATS = 5
+
+
+def _shuffled_areas(df: pd.DataFrame, seed: int) -> np.ndarray:
+    areas = np.array(sorted(df["area"].unique()))
+    return np.random.default_rng(seed).permutation(areas)
+
+
 def split_by_area(df: pd.DataFrame, seed: int = RANDOM_SEED) -> Tuple[np.ndarray, np.ndarray]:
-    gss = GroupShuffleSplit(n_splits=1, test_size=TEST_SIZE, random_state=seed)
-    train_idx, test_idx = next(gss.split(df, groups=df["area"]))
-    return train_idx, test_idx
+    """Hold out a seeded random TEST_SIZE share of areas (all of their rows)."""
+    areas = _shuffled_areas(df, seed)
+    n_test = int(round(len(areas) * TEST_SIZE))
+    is_test = df["area"].isin(set(areas[:n_test])).to_numpy()
+    return np.flatnonzero(~is_test), np.flatnonzero(is_test)
+
+
+def grouped_folds(df: pd.DataFrame, n_splits: int = CV_FOLDS, seed: int = RANDOM_SEED):
+    """Yield (train_idx, test_idx) with every area in exactly one test fold."""
+    areas = _shuffled_areas(df, seed)
+    fold_of = {a: i % n_splits for i, a in enumerate(areas)}
+    folds = df["area"].map(fold_of).to_numpy()
+    for k in range(n_splits):
+        yield np.flatnonzero(folds != k), np.flatnonzero(folds == k)
 
 
 def threshold(train: pd.DataFrame) -> float:
@@ -106,11 +129,15 @@ def holdout(panel: pd.DataFrame) -> Dict[str, object]:
     }
 
 
-def cross_validated(panel: pd.DataFrame, n_splits: int = 5) -> Dict[str, Dict[str, float]]:
+def cross_validated(panel: pd.DataFrame) -> Dict[str, Dict[str, float]]:
     df = features(panel)
-    gkf = GroupKFold(n_splits=n_splits)
     per_model: Dict[str, list] = {"baseline_rule": [], "logistic": [], "random_forest": []}
-    for tr, te in gkf.split(df, groups=df["area"]):
+    splits = [
+        split
+        for r in range(CV_REPEATS)
+        for split in grouped_folds(df, CV_FOLDS, seed=RANDOM_SEED + r)
+    ]
+    for tr, te in splits:
         train, test = df.iloc[tr], df.iloc[te]
         cut = threshold(train)
         y_tr = (train["rt_sec"] > cut).astype(int)

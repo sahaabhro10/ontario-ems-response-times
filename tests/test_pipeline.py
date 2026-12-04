@@ -69,3 +69,18 @@ def test_model_frame_excludes_first_nations_by_default(tables):
     df = models.model_frame(tables["panel"])
     assert not df["first_nations"].any()
     assert models.model_frame(tables["panel"], include_first_nations=True)["first_nations"].any()
+
+
+def test_grouped_folds_cover_each_area_once(tables):
+    df = classify.features(tables["panel"])
+    seen = []
+    for tr, te in classify.grouped_folds(df):
+        assert set(df.iloc[tr]["area"]).isdisjoint(set(df.iloc[te]["area"]))
+        seen.extend(df.iloc[te]["area"].unique())
+    assert sorted(seen) == sorted(df["area"].unique())
+
+
+def test_splits_are_deterministic(tables):
+    df = classify.features(tables["panel"])
+    a, b = classify.split_by_area(df), classify.split_by_area(df)
+    assert (a[0] == b[0]).all() and (a[1] == b[1]).all()

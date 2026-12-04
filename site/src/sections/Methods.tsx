@@ -47,7 +47,7 @@ export function Methods({ data, repoUrl }: { data: Dataset; repoUrl: string }) {
             <li>
               Target: area-year in the slowest quarter. Threshold from training areas only ({m.slow_threshold}).
             </li>
-            <li>Train and test are split by area; 5-fold GroupKFold for the reported F1.</li>
+            <li>Train and test are split by area; reported F1 is 5-fold grouped CV repeated with 5 seeds.</li>
             <li>
               Compared with the rule "rural or year ≥ 2021" (F1 {m.baseline_f1}): logistic {m.logistic_f1}, random
               forest {m.rf_f1}.

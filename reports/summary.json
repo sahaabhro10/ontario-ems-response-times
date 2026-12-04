@@ -182,64 +182,63 @@
  },
  "ml": {
   "holdout": {
-   "threshold_sec": 533.0,
-   "n_train_rows": 327,
-   "n_test_rows": 117,
-   "n_train_areas": 37,
-   "n_test_areas": 13,
-   "test_positive_rate": 0.401709,
+   "threshold_sec": 579.5,
+   "n_train_rows": 339,
+   "n_test_rows": 105,
+   "n_train_areas": 38,
+   "n_test_areas": 12,
+   "test_positive_rate": 0.180952,
    "test_areas": [
-    "Cochrane",
-    "Haldimand",
-    "Haliburton",
+    "Cornwall",
     "Huron",
-    "Kenora",
+    "Lambton (Urban)",
     "Middlesex",
-    "Muskoka",
-    "Northumberland",
-    "Oxford",
+    "Niagara",
+    "Ottawa",
     "Prescott and Russell",
     "Rainy River",
     "Timiskaming (Urban)",
-    "Wellington"
+    "Toronto",
+    "Waterloo",
+    "York"
    ],
    "scores": {
     "baseline_rule": {
-     "f1": 0.594937,
-     "precision": 0.423423,
+     "f1": 0.431818,
+     "precision": 0.275362,
      "recall": 1.0
     },
     "logistic": {
-     "f1": 0.789474,
-     "precision": 0.671642,
-     "recall": 0.957447
+     "f1": 0.744186,
+     "precision": 0.666667,
+     "recall": 0.842105
     },
     "random_forest": {
-     "f1": 0.730769,
-     "precision": 0.666667,
-     "recall": 0.808511
+     "f1": 0.65,
+     "precision": 0.619048,
+     "recall": 0.684211
     }
    }
   },
   "cv": {
    "baseline_rule": {
-    "f1_mean": 0.465771,
-    "f1_sd": 0.162853,
-    "folds": 5
+    "f1_mean": 0.459027,
+    "f1_sd": 0.17906,
+    "folds": 25
    },
    "logistic": {
-    "f1_mean": 0.737372,
-    "f1_sd": 0.132951,
-    "folds": 5
+    "f1_mean": 0.679471,
+    "f1_sd": 0.195021,
+    "folds": 25
    },
    "random_forest": {
-    "f1_mean": 0.67477,
-    "f1_sd": 0.0936455,
-    "folds": 5
+    "f1_mean": 0.619783,
+    "f1_sd": 0.210218,
+    "folds": 25
    }
   },
   "best_model": "logistic",
-  "cv_lift_over_baseline": 0.271601
+  "cv_lift_over_baseline": 0.220444
  },
  "cacc": {
   "n_centres": 22,
