@@ -1,0 +1,623 @@
+area,slug,year,population,land_km2,density,log_density,rt_sec,rt_min,urban,first_nations
+Algoma,algoma,2013,,,,,,,False,False
+Algoma,algoma,2014,,,,,,,False,False
+Algoma,algoma,2015,41404,48587,0.852162,-0.0694778,478,7.96667,False,False
+Algoma,algoma,2016,41266,48587,0.849322,-0.0709277,461,7.68333,False,False
+Algoma,algoma,2017,41227,48587,0.848519,-0.0713384,504,8.4,False,False
+Algoma,algoma,2018,42866,48587,0.882252,-0.0544071,491,8.18333,False,False
+Algoma,algoma,2019,42866,48587,0.882252,-0.0544071,537,8.95,False,False
+Algoma,algoma,2020,43061,48587,0.886266,-0.052436,491,8.18333,False,False
+Algoma,algoma,2021,42874,48587,0.882417,-0.0543261,694,11.5667,False,False
+Algoma,algoma,2022,43385,48587,0.892934,-0.0491805,669,11.15,False,False
+Algoma,algoma,2023,43385,48587,0.892934,-0.0491805,706,11.7667,False,False
+Beausoleil First Nation,beausoleil-first-nation,2013,,,,,,,False,True
+Beausoleil First Nation,beausoleil-first-nation,2014,,,,,,,False,True
+Beausoleil First Nation,beausoleil-first-nation,2015,1361,52,26.1731,1.41785,,,False,True
+Beausoleil First Nation,beausoleil-first-nation,2016,1370,52,26.3462,1.42072,374,6.23333,False,True
+Beausoleil First Nation,beausoleil-first-nation,2017,1392,52,26.7692,1.42764,375,6.25,False,True
+Beausoleil First Nation,beausoleil-first-nation,2018,718,52,13.8077,1.14012,390,6.5,False,True
+Beausoleil First Nation,beausoleil-first-nation,2019,718,52,13.8077,1.14012,498,8.3,False,True
+Beausoleil First Nation,beausoleil-first-nation,2020,670,52,12.8846,1.11007,473,7.88333,False,True
+Beausoleil First Nation,beausoleil-first-nation,2021,730,52,14.0385,1.14732,684,11.4,False,True
+Beausoleil First Nation,beausoleil-first-nation,2022,644,52,12.3846,1.09288,727,12.1167,False,True
+Beausoleil First Nation,beausoleil-first-nation,2023,644,52,12.3846,1.09288,525,8.75,False,True
+Brant,brant,2013,,,,,,,False,False
+Brant,brant,2014,,,,,,,False,False
+Brant,brant,2015,138101,936,147.544,2.16892,421,7.01667,True,False
+Brant,brant,2016,139567,936,149.11,2.17351,422,7.03333,True,False
+Brant,brant,2017,141510,936,151.186,2.17951,422,7.03333,True,False
+Brant,brant,2018,142419,936,152.157,2.18229,405,6.75,True,False
+Brant,brant,2019,142419,936,152.157,2.18229,399,6.65,True,False
+Brant,brant,2020,143975,936,153.819,2.18701,395,6.58333,True,False
+Brant,brant,2021,146389,936,156.399,2.19423,477,7.95,True,False
+Brant,brant,2022,149210,936,159.412,2.20252,522,8.7,True,False
+Brant,brant,2023,149210,936,159.412,2.20252,476,7.93333,True,False
+Bruce,bruce,2013,,,,,,,False,False
+Bruce,bruce,2014,,,,,,,False,False
+Bruce,bruce,2015,68559,4088,16.7708,1.22455,630,10.5,False,False
+Bruce,bruce,2016,68916,4088,16.8581,1.22681,609,10.15,False,False
+Bruce,bruce,2017,69445,4088,16.9875,1.23013,619,10.3167,False,False
+Bruce,bruce,2018,72212,4093,17.6428,1.24657,625,10.4167,False,False
+Bruce,bruce,2019,72212,4093,17.6428,1.24657,616,10.2667,False,False
+Bruce,bruce,2020,73069,4093,17.8522,1.25169,613,10.2167,False,False
+Bruce,bruce,2021,74143,4093,18.1146,1.25803,680,11.3333,False,False
+Bruce,bruce,2022,75409,4093,18.4239,1.26538,672,11.2,False,False
+Bruce,bruce,2023,75409,4093,18.4239,1.26538,672,11.2,False,False
+Chatham-Kent,chatham-kent,2013,,,,,,,False,False
+Chatham-Kent,chatham-kent,2014,,,,,,,False,False
+Chatham-Kent,chatham-kent,2015,105481,2471,42.6876,1.6303,408,6.8,False,False
+Chatham-Kent,chatham-kent,2016,105269,2471,42.6018,1.62943,414,6.9,False,False
+Chatham-Kent,chatham-kent,2017,105943,2471,42.8745,1.6322,426,7.1,False,False
+Chatham-Kent,chatham-kent,2018,105877,2471,42.8478,1.63193,406,6.76667,False,False
+Chatham-Kent,chatham-kent,2019,105877,2471,42.8478,1.63193,378,6.3,False,False
+Chatham-Kent,chatham-kent,2020,106091,2471,42.9344,1.63281,383,6.38333,False,False
+Chatham-Kent,chatham-kent,2021,106620,2471,43.1485,1.63497,448,7.46667,False,False
+Chatham-Kent,chatham-kent,2022,107923,2471,43.6758,1.64024,460,7.66667,False,False
+Chatham-Kent,chatham-kent,2023,107923,2471,43.6758,1.64024,445,7.41667,False,False
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2013,,,,,,,False,True
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2014,,,,,,,False,True
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2015,909,11,82.6364,1.91717,245,4.08333,False,True
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2016,914,11,83.0909,1.91955,271,4.51667,False,True
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2017,931,11,84.6364,1.92756,252,4.2,False,True
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2018,916,11,83.2727,1.9205,287,4.78333,False,True
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2019,916,11,83.2727,1.9205,303,5.05,False,True
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2020,861,11,78.2727,1.89361,309,5.15,False,True
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2021,865,11,78.6364,1.89562,422,7.03333,False,True
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2022,922,11,83.8182,1.92334,405,6.75,False,True
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2023,922,11,83.8182,1.92334,391,6.51667,False,True
+Cochrane,cochrane,2013,,,,,,,False,False
+Cochrane,cochrane,2014,,,,,,,False,False
+Cochrane,cochrane,2015,77575,140545,0.551958,-0.258094,339,5.65,False,False
+Cochrane,cochrane,2016,76925,140545,0.547334,-0.261748,358,5.96667,False,False
+Cochrane,cochrane,2017,76411,140545,0.543676,-0.26466,358,5.96667,False,False
+Cochrane,cochrane,2018,77287,140566,0.549827,-0.259774,354,5.9,False,False
+Cochrane,cochrane,2019,77287,140566,0.549827,-0.259774,349,5.81667,False,False
+Cochrane,cochrane,2020,76935,140566,0.547323,-0.261756,359,5.98333,False,False
+Cochrane,cochrane,2021,76427,140566,0.543709,-0.264633,428,7.13333,False,False
+Cochrane,cochrane,2022,75821,140566,0.539398,-0.268091,447,7.45,False,False
+Cochrane,cochrane,2023,75821,140566,0.539398,-0.268091,434,7.23333,False,False
+Cornwall,cornwall,2013,,,,,,,False,False
+Cornwall,cornwall,2014,,,,,,,False,False
+Cornwall,cornwall,2015,76009,3083,24.6542,1.39189,476,7.93333,False,False
+Cornwall,cornwall,2016,115595,3309,34.9335,1.54324,467,7.78333,False,False
+Cornwall,cornwall,2017,115245,3309,34.8277,1.54193,474,7.9,False,False
+Cornwall,cornwall,2018,117462,3309,35.4977,1.5502,489,8.15,False,False
+Cornwall,cornwall,2019,117462,3309,35.4977,1.5502,515,8.58333,False,False
+Cornwall,cornwall,2020,118114,3309,35.6948,1.5526,509,8.48333,False,False
+Cornwall,cornwall,2021,119106,3309,35.9946,1.55624,629,10.4833,False,False
+Cornwall,cornwall,2022,119413,3309,36.0873,1.55735,617,10.2833,False,False
+Cornwall,cornwall,2023,119413,3309,36.0873,1.55735,602,10.0333,False,False
+Dufferin,dufferin,2013,,,,,,,False,False
+Dufferin,dufferin,2014,,,,,,,False,False
+Dufferin,dufferin,2015,62430,1486,42.0121,1.62337,377,6.28333,False,False
+Dufferin,dufferin,2016,64174,1486,43.1857,1.63534,362,6.03333,False,False
+Dufferin,dufferin,2017,65614,1486,44.1548,1.64498,383,6.38333,False,False
+Dufferin,dufferin,2018,66482,1486,44.7389,1.65069,393,6.55,False,False
+Dufferin,dufferin,2019,66482,1486,44.7389,1.65069,379,6.31667,False,False
+Dufferin,dufferin,2020,67844,1486,45.6555,1.65949,400,6.66667,False,False
+Dufferin,dufferin,2021,68347,1486,45.9939,1.6627,482,8.03333,False,False
+Dufferin,dufferin,2022,69391,1486,46.6965,1.66928,484,8.06667,False,False
+Dufferin,dufferin,2023,69391,1486,46.6965,1.66928,461,7.68333,False,False
+Durham,durham,2013,,,,,,,False,False
+Durham,durham,2014,,,,,,,False,False
+Durham,durham,2015,661759,2524,262.187,2.41861,360,6,True,False
+Durham,durham,2016,671839,2524,266.18,2.42518,361,6.01667,True,False
+Durham,durham,2017,682378,2524,270.356,2.43194,365,6.08333,True,False
+Durham,durham,2018,683604,2524,270.842,2.43272,370,6.16667,True,False
+Durham,durham,2019,683604,2524,270.842,2.43272,387,6.45,True,False
+Durham,durham,2020,697355,2524,276.29,2.44136,398,6.63333,True,False
+Durham,durham,2021,711426,2524,281.865,2.45004,495,8.25,True,False
+Durham,durham,2022,727328,2524,288.165,2.45964,519,8.65,True,False
+Durham,durham,2023,727328,2524,288.165,2.45964,490,8.16667,True,False
+Elgin,elgin,2013,,,,,,,False,False
+Elgin,elgin,2014,,,,,,,False,False
+Elgin,elgin,2015,90671,1881,48.2036,1.68308,384,6.4,False,False
+Elgin,elgin,2016,91173,1881,48.4705,1.68548,392,6.53333,False,False
+Elgin,elgin,2017,92428,1881,49.1377,1.69141,396,6.6,False,False
+Elgin,elgin,2018,93803,1881,49.8687,1.69783,402,6.7,False,False
+Elgin,elgin,2019,93803,1881,49.8687,1.69783,419,6.98333,False,False
+Elgin,elgin,2020,94922,1881,50.4636,1.70298,422,7.03333,False,False
+Elgin,elgin,2021,96431,1881,51.2658,1.70983,475,7.91667,False,False
+Elgin,elgin,2022,97968,1881,52.0829,1.7167,482,8.03333,False,False
+Elgin,elgin,2023,97968,1881,52.0829,1.7167,471,7.85,False,False
+Essex,essex,2013,,,,,,,False,False
+Essex,essex,2014,,,,,,,False,False
+Essex,essex,2015,404403,1851,218.478,2.33941,366,6.1,True,False
+Essex,essex,2016,407985,1851,220.413,2.34324,372,6.2,True,False
+Essex,essex,2017,412259,1851,222.722,2.34776,385,6.41667,True,False
+Essex,essex,2018,423236,1851,228.653,2.35918,380,6.33333,True,False
+Essex,essex,2019,423236,1851,228.653,2.35918,379,6.31667,True,False
+Essex,essex,2020,428556,1851,231.527,2.3646,394,6.56667,True,False
+Essex,essex,2021,430945,1851,232.817,2.36702,477,7.95,True,False
+Essex,essex,2022,426246,1851,230.279,2.36225,491,8.18333,True,False
+Essex,essex,2023,426246,1851,230.279,2.36225,478,7.96667,True,False
+Frontenac,frontenac,2013,,,,,,,False,False
+Frontenac,frontenac,2014,,,,,,,False,False
+Frontenac,frontenac,2015,157861,3788,41.674,1.61986,426,7.1,False,False
+Frontenac,frontenac,2016,159558,3788,42.122,1.62451,420,7,False,False
+Frontenac,frontenac,2017,161893,3788,42.7384,1.63082,421,7.01667,False,False
+Frontenac,frontenac,2018,161558,3788,42.6499,1.62992,427,7.11667,False,False
+Frontenac,frontenac,2019,161558,3788,42.6499,1.62992,431,7.18333,False,False
+Frontenac,frontenac,2020,163937,3788,43.278,1.63627,443,7.38333,False,False
+Frontenac,frontenac,2021,163829,3788,43.2495,1.63598,550,9.16667,False,False
+Frontenac,frontenac,2022,164005,3788,43.2959,1.63645,543,9.05,False,False
+Frontenac,frontenac,2023,164005,3788,43.2959,1.63645,526,8.76667,False,False
+Grey,grey,2013,,,,,,,False,False
+Grey,grey,2014,,,,,,,False,False
+Grey,grey,2015,95333,4513,21.1241,1.32478,411,6.85,False,False
+Grey,grey,2016,95586,4513,21.1801,1.32593,423,7.05,False,False
+Grey,grey,2017,97231,4513,21.5446,1.33334,433,7.21667,False,False
+Grey,grey,2018,99455,4513,22.0374,1.34316,432,7.2,False,False
+Grey,grey,2019,99455,4513,22.0374,1.34316,435,7.25,False,False
+Grey,grey,2020,100303,4513,22.2253,1.34685,444,7.4,False,False
+Grey,grey,2021,102007,4513,22.6029,1.35416,508,8.46667,False,False
+Grey,grey,2022,103209,4513,22.8693,1.35925,511,8.51667,False,False
+Grey,grey,2023,103209,4513,22.8693,1.35925,484,8.06667,False,False
+Haldimand,haldimand,2013,,,,,,,False,False
+Haldimand,haldimand,2014,,,,,,,False,False
+Haldimand,haldimand,2015,45932,1257,36.541,1.56278,443,7.38333,False,False
+Haldimand,haldimand,2016,46058,1257,36.6412,1.56397,443,7.38333,False,False
+Haldimand,haldimand,2017,46530,1257,37.0167,1.5684,473,7.88333,False,False
+Haldimand,haldimand,2018,48849,1257,38.8616,1.58952,473,7.88333,False,False
+Haldimand,haldimand,2019,48849,1257,38.8616,1.58952,472,7.86667,False,False
+Haldimand,haldimand,2020,50267,1257,39.9897,1.60195,465,7.75,False,False
+Haldimand,haldimand,2021,50129,1257,39.8799,1.60075,589,9.81667,False,False
+Haldimand,haldimand,2022,51788,1257,41.1997,1.61489,592,9.86667,False,False
+Haldimand,haldimand,2023,51788,1257,41.1997,1.61489,536,8.93333,False,False
+Haliburton,haliburton,2013,,,,,,,False,False
+Haliburton,haliburton,2014,,,,,,,False,False
+Haliburton,haliburton,2015,17951,4072,4.4084,0.644281,700,11.6667,False,False
+Haliburton,haliburton,2016,18073,4072,4.43836,0.647222,737,12.2833,False,False
+Haliburton,haliburton,2017,18543,4072,4.55378,0.658372,770,12.8333,False,False
+Haliburton,haliburton,2018,19260,4072,4.72986,0.674849,763,12.7167,False,False
+Haliburton,haliburton,2019,19260,4072,4.72986,0.674849,723,12.05,False,False
+Haliburton,haliburton,2020,19445,4072,4.77529,0.679,748,12.4667,False,False
+Haliburton,haliburton,2021,19434,4072,4.77259,0.678754,792,13.2,False,False
+Haliburton,haliburton,2022,19719,4072,4.84258,0.685077,793,13.2167,False,False
+Haliburton,haliburton,2023,19719,4072,4.84258,0.685077,798,13.3,False,False
+Halton,halton,2013,,,,,,,False,False
+Halton,halton,2014,,,,,,,False,False
+Halton,halton,2015,558587,964,579.447,2.76301,382,6.36667,True,False
+Halton,halton,2016,569591,964,590.862,2.77149,386,6.43333,True,False
+Halton,halton,2017,581387,964,603.099,2.78039,385,6.41667,True,False
+Halton,halton,2018,580014,964,601.674,2.77936,387,6.45,True,False
+Halton,halton,2019,580014,964,601.674,2.77936,381,6.35,True,False
+Halton,halton,2020,596369,964,618.64,2.79144,390,6.5,True,False
+Halton,halton,2021,610581,964,633.383,2.80167,481,8.01667,True,False
+Halton,halton,2022,619075,964,642.194,2.80767,508,8.46667,True,False
+Halton,halton,2023,619075,964,642.194,2.80767,,,True,False
+Hamilton,hamilton,2013,,,,,,,False,False
+Hamilton,hamilton,2014,,,,,,,False,False
+Hamilton,hamilton,2015,554996,1117,496.863,2.69624,389,6.48333,True,False
+Hamilton,hamilton,2016,561022,1117,502.258,2.70093,383,6.38333,True,False
+Hamilton,hamilton,2017,567993,1117,508.499,2.70629,397,6.61667,True,False
+Hamilton,hamilton,2018,567979,1117,508.486,2.70628,390,6.5,True,False
+Hamilton,hamilton,2019,567979,1117,508.486,2.70628,389,6.48333,True,False
+Hamilton,hamilton,2020,574263,1117,514.112,2.71106,401,6.68333,True,False
+Hamilton,hamilton,2021,581722,1117,520.79,2.71666,500,8.33333,True,False
+Hamilton,hamilton,2022,587192,1117,525.687,2.72073,527,8.78333,True,False
+Hamilton,hamilton,2023,587192,1117,525.687,2.72073,461,7.68333,True,False
+Hastings,hastings,2013,,,,,,,False,False
+Hastings,hastings,2014,,,,,,,False,False
+Hastings,hastings,2015,138223,6103,22.6484,1.35504,479,7.98333,False,False
+Hastings,hastings,2016,138659,6103,22.7198,1.3564,481,8.01667,False,False
+Hastings,hastings,2017,140504,6103,23.0221,1.36215,495,8.25,False,False
+Hastings,hastings,2018,143834,6103,23.5678,1.37232,507,8.45,False,False
+Hastings,hastings,2019,143834,6103,23.5678,1.37232,508,8.46667,False,False
+Hastings,hastings,2020,145387,6103,23.8222,1.37698,496,8.26667,False,False
+Hastings,hastings,2021,146989,6103,24.0847,1.38174,618,10.3,False,False
+Hastings,hastings,2022,147751,6103,24.2096,1.38399,623,10.3833,False,False
+Hastings,hastings,2023,147751,6103,24.2096,1.38399,610,10.1667,False,False
+Huron,huron,2013,,,,,,,False,False
+Huron,huron,2014,,,,,,,False,False
+Huron,huron,2015,59224,3400,17.4188,1.24102,506,8.43333,False,False
+Huron,huron,2016,59251,3400,17.4268,1.24122,491,8.18333,False,False
+Huron,huron,2017,59344,3400,17.4541,1.2419,493,8.21667,False,False
+Huron,huron,2018,61835,3400,18.1868,1.25976,485,8.08333,False,False
+Huron,huron,2019,61835,3400,18.1868,1.25976,496,8.26667,False,False
+Huron,huron,2020,62655,3400,18.4279,1.26548,486,8.1,False,False
+Huron,huron,2021,62983,3400,18.5244,1.26774,586,9.76667,False,False
+Huron,huron,2022,63912,3400,18.7976,1.2741,602,10.0333,False,False
+Huron,huron,2023,63912,3400,18.7976,1.2741,562,9.36667,False,False
+Kawartha Lakes,kawartha-lakes,2013,,,,,,,False,False
+Kawartha Lakes,kawartha-lakes,2014,,,,,,,False,False
+Kawartha Lakes,kawartha-lakes,2015,76009,3083,24.6542,1.39189,471,7.85,False,False
+Kawartha Lakes,kawartha-lakes,2016,76519,3083,24.8197,1.3948,493,8.21667,False,False
+Kawartha Lakes,kawartha-lakes,2017,77661,3083,25.1901,1.40123,507,8.45,False,False
+Kawartha Lakes,kawartha-lakes,2018,79667,3083,25.8407,1.4123,509,8.48333,False,False
+Kawartha Lakes,kawartha-lakes,2019,79667,3083,25.8407,1.4123,494,8.23333,False,False
+Kawartha Lakes,kawartha-lakes,2020,80516,3083,26.1161,1.41691,515,8.58333,False,False
+Kawartha Lakes,kawartha-lakes,2021,81042,3083,26.2867,1.41974,613,10.2167,False,False
+Kawartha Lakes,kawartha-lakes,2022,82401,3083,26.7275,1.42696,630,10.5,False,False
+Kawartha Lakes,kawartha-lakes,2023,82401,3083,26.7275,1.42696,632,10.5333,False,False
+Kenora,kenora,2013,,,,,,,False,False
+Kenora,kenora,2014,,,,,,,False,False
+Kenora,kenora,2015,66856,406833,0.164333,-0.784276,650,10.8333,False,False
+Kenora,kenora,2016,67261,406833,0.165328,-0.781653,665,11.0833,False,False
+Kenora,kenora,2017,67551,406833,0.166041,-0.779784,721,12.0167,False,False
+Kenora,kenora,2018,66234,406834,0.162804,-0.788336,718,11.9667,False,False
+Kenora,kenora,2019,66234,406834,0.162804,-0.788336,720,12,False,False
+Kenora,kenora,2020,66646,406834,0.163816,-0.785643,780,13,False,False
+Kenora,kenora,2021,66582,406834,0.163659,-0.78606,874,14.5667,False,False
+Kenora,kenora,2022,66987,406834,0.164654,-0.783427,880,14.6667,False,False
+Kenora,kenora,2023,66987,406834,0.164654,-0.783427,896,14.9333,False,False
+Lambton (Rural),lambton-rural,2013,,,,,,,False,False
+Lambton (Rural),lambton-rural,2014,,,,,,,False,False
+Lambton (Rural),lambton-rural,2015,,,,,,,False,False
+Lambton (Rural),lambton-rural,2016,,,,,,,False,False
+Lambton (Urban),lambton-urban,2013,,,,,,,False,False
+Lambton (Urban),lambton-urban,2014,,,,,,,False,False
+Lambton (Urban),lambton-urban,2015,129870,3002,43.2612,1.6361,360,6,False,False
+Lambton (Urban),lambton-urban,2016,129663,3002,43.1922,1.63541,364,6.06667,False,False
+Lambton (Urban),lambton-urban,2017,130447,3002,43.4534,1.63802,375,6.25,False,False
+Lambton (Urban),lambton-urban,2018,130895,3002,43.6026,1.63951,386,6.43333,False,False
+Lambton (Urban),lambton-urban,2019,130895,3002,43.6026,1.63951,379,6.31667,False,False
+Lambton (Urban),lambton-urban,2020,132243,3002,44.0516,1.64396,391,6.51667,False,False
+Lambton (Urban),lambton-urban,2021,132972,3002,44.2945,1.64635,449,7.48333,False,False
+Lambton (Urban),lambton-urban,2022,132611,3002,44.1742,1.64517,447,7.45,False,False
+Lambton (Urban),lambton-urban,2023,132611,3002,44.1742,1.64517,439,7.31667,False,False
+Lanark,lanark,2013,,,,,,,False,False
+Lanark,lanark,2014,,,,,,,False,False
+Lanark,lanark,2015,67962,3034,22.4001,1.35025,464,7.73333,False,False
+Lanark,lanark,2016,68253,3034,22.496,1.35211,467,7.78333,False,False
+Lanark,lanark,2017,69281,3034,22.8349,1.3586,462,7.7,False,False
+Lanark,lanark,2018,71470,3034,23.5564,1.37211,460,7.66667,False,False
+Lanark,lanark,2019,71470,3034,23.5564,1.37211,479,7.98333,False,False
+Lanark,lanark,2020,72883,3034,24.0221,1.38061,452,7.53333,False,False
+Lanark,lanark,2021,74425,3034,24.5303,1.3897,588,9.8,False,False
+Lanark,lanark,2022,75625,3034,24.9258,1.39665,596,9.93333,False,False
+Lanark,lanark,2023,75625,3034,24.9258,1.39665,605,10.0833,False,False
+Leeds and Grenville,leeds-and-grenville,2013,,,,,,,False,False
+Leeds and Grenville,leeds-and-grenville,2014,,,,,,,False,False
+Leeds and Grenville,leeds-and-grenville,2015,101183,3384,29.9004,1.47568,541,9.01667,False,False
+Leeds and Grenville,leeds-and-grenville,2016,101097,3384,29.875,1.47531,556,9.26667,False,False
+Leeds and Grenville,leeds-and-grenville,2017,101823,3384,30.0895,1.47842,541,9.01667,False,False
+Leeds and Grenville,leeds-and-grenville,2018,103798,3384,30.6732,1.48676,530,8.83333,False,False
+Leeds and Grenville,leeds-and-grenville,2019,103798,3384,30.6732,1.48676,508,8.46667,False,False
+Leeds and Grenville,leeds-and-grenville,2020,104722,3384,30.9462,1.49061,502,8.36667,False,False
+Leeds and Grenville,leeds-and-grenville,2021,105521,3384,31.1823,1.49391,608,10.1333,False,False
+Leeds and Grenville,leeds-and-grenville,2022,105924,3384,31.3014,1.49556,615,10.25,False,False
+Leeds and Grenville,leeds-and-grenville,2023,105924,3384,31.3014,1.49556,601,10.0167,False,False
+Lennox and Addington,lennox-and-addington,2013,,,,,,,False,False
+Lennox and Addington,lennox-and-addington,2014,,,,,,,False,False
+Lennox and Addington,lennox-and-addington,2015,43882,2841,15.446,1.18882,573,9.55,False,False
+Lennox and Addington,lennox-and-addington,2016,44032,2841,15.4988,1.1903,580,9.66667,False,False
+Lennox and Addington,lennox-and-addington,2017,43986,2841,15.4826,1.18984,575,9.58333,False,False
+Lennox and Addington,lennox-and-addington,2018,44392,2841,15.6255,1.19383,559,9.31667,False,False
+Lennox and Addington,lennox-and-addington,2019,44392,2841,15.6255,1.19383,549,9.15,False,False
+Lennox and Addington,lennox-and-addington,2020,44676,2841,15.7254,1.1966,538,8.96667,False,False
+Lennox and Addington,lennox-and-addington,2021,45401,2841,15.9806,1.20359,660,11,False,False
+Lennox and Addington,lennox-and-addington,2022,45729,2841,16.0961,1.20672,675,11.25,False,False
+Lennox and Addington,lennox-and-addington,2023,45729,2841,16.0961,1.20672,656,10.9333,False,False
+Manitoulin-Sudbury,manitoulin-sudbury,2013,,,,,,,False,False
+Manitoulin-Sudbury,manitoulin-sudbury,2014,,,,,,,False,False
+Manitoulin-Sudbury,manitoulin-sudbury,2015,34241,43313,0.790548,-0.102072,702,11.7,False,False
+Manitoulin-Sudbury,manitoulin-sudbury,2016,34050,43313,0.786138,-0.104501,706,11.7667,False,False
+Manitoulin-Sudbury,manitoulin-sudbury,2017,33280,43313,0.768361,-0.114435,719,11.9833,False,False
+Manitoulin-Sudbury,manitoulin-sudbury,2018,35932,43313,0.829589,-0.0811369,739,12.3167,False,False
+Manitoulin-Sudbury,manitoulin-sudbury,2019,35932,43313,0.829589,-0.0811369,741,12.35,False,False
+Manitoulin-Sudbury,manitoulin-sudbury,2020,35707,43313,0.824395,-0.0838649,722,12.0333,False,False
+Manitoulin-Sudbury,manitoulin-sudbury,2021,36210,43313,0.836008,-0.0777897,857,14.2833,False,False
+Manitoulin-Sudbury,manitoulin-sudbury,2022,36282,43313,0.83767,-0.076927,876,14.6,False,False
+Manitoulin-Sudbury,manitoulin-sudbury,2023,36282,43313,0.83767,-0.076927,865,14.4167,False,False
+Middlesex,middlesex,2013,,,,,,,False,False
+Middlesex,middlesex,2014,,,,,,,False,False
+Middlesex,middlesex,2015,468099,3295,142.063,2.15248,345,5.75,True,False
+Middlesex,middlesex,2016,474534,3295,144.016,2.15841,352,5.86667,True,False
+Middlesex,middlesex,2017,483109,3295,146.619,2.16619,357,5.95,True,False
+Middlesex,middlesex,2018,492644,3295,149.513,2.17468,360,6,True,False
+Middlesex,middlesex,2019,492644,3295,149.513,2.17468,359,5.98333,True,False
+Middlesex,middlesex,2020,504689,3295,153.168,2.18517,358,5.96667,True,False
+Middlesex,middlesex,2021,509276,3295,154.56,2.1891,412,6.86667,True,False
+Middlesex,middlesex,2022,513771,3295,155.924,2.19291,440,7.33333,True,False
+Middlesex,middlesex,2023,513771,3295,155.924,2.19291,423,7.05,True,False
+Muskoka,muskoka,2013,,,,,,,False,False
+Muskoka,muskoka,2014,,,,,,,False,False
+Muskoka,muskoka,2015,62288,3938,15.8172,1.19913,507,8.45,False,False
+Muskoka,muskoka,2016,62500,3938,15.871,1.2006,521,8.68333,False,False
+Muskoka,muskoka,2017,64027,3938,16.2588,1.21109,542,9.03333,False,False
+Muskoka,muskoka,2018,65024,3938,16.5119,1.2178,521,8.68333,False,False
+Muskoka,muskoka,2019,65024,3938,16.5119,1.2178,521,8.68333,False,False
+Muskoka,muskoka,2020,66268,3938,16.8278,1.22603,536,8.93333,False,False
+Muskoka,muskoka,2021,66320,3938,16.841,1.22637,612,10.2,False,False
+Muskoka,muskoka,2022,67771,3938,17.2095,1.23577,624,10.4,False,False
+Muskoka,muskoka,2023,67771,3938,17.2095,1.23577,603,10.05,False,False
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2013,,,,,,,False,True
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2014,,,,,,,False,True
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2015,696,19,36.6316,1.56386,,,False,True
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2016,705,19,37.1053,1.56944,354,5.9,False,True
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2017,704,19,37.0526,1.56882,461,7.68333,False,True
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2018,602,19,31.6842,1.50084,427,7.11667,False,True
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2019,602,19,31.6842,1.50084,444,7.4,False,True
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2020,605,19,31.8421,1.503,503,8.38333,False,True
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2021,609,19,32.0526,1.50586,570,9.5,False,True
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2022,611,19,32.1579,1.50729,606,10.1,False,True
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2023,611,19,32.1579,1.50729,617,10.2833,False,True
+Niagara,niagara,2013,,,,,,,False,False
+Niagara,niagara,2014,,,,,,,False,False
+Niagara,niagara,2015,450264,1854,242.861,2.38536,393,6.55,True,False
+Niagara,niagara,2016,453817,1854,244.777,2.38877,395,6.58333,True,False
+Niagara,niagara,2017,458986,1854,247.565,2.39369,396,6.6,True,False
+Niagara,niagara,2018,472448,1854,254.826,2.40624,400,6.66667,True,False
+Niagara,niagara,2019,472448,1854,254.826,2.40624,390,6.5,True,False
+Niagara,niagara,2020,479183,1854,258.459,2.41239,361,6.01667,True,False
+Niagara,niagara,2021,481727,1854,259.831,2.41469,378,6.3,True,False
+Niagara,niagara,2022,484840,1854,261.51,2.41749,401,6.68333,True,False
+Niagara,niagara,2023,484840,1854,261.51,2.41749,,,True,False
+Nipissing,nipissing,2013,,,,,,,False,False
+Nipissing,nipissing,2014,,,,,,,False,False
+Nipissing,nipissing,2015,87557,17104,5.11909,0.709193,412,6.86667,False,False
+Nipissing,nipissing,2016,87611,17104,5.12225,0.709461,420,7,False,False
+Nipissing,nipissing,2017,87651,17104,5.12459,0.709659,451,7.51667,False,False
+Nipissing,nipissing,2018,86836,17104,5.07694,0.705602,446,7.43333,False,False
+Nipissing,nipissing,2019,86836,17104,5.07694,0.705602,444,7.4,False,False
+Nipissing,nipissing,2020,86808,17104,5.0753,0.705462,430,7.16667,False,False
+Nipissing,nipissing,2021,86734,17104,5.07098,0.705092,528,8.8,False,False
+Nipissing,nipissing,2022,87652,17104,5.12465,0.709664,538,8.96667,False,False
+Nipissing,nipissing,2023,87652,17104,5.12465,0.709664,509,8.48333,False,False
+Norfolk,norfolk,2013,,,,,,,False,False
+Norfolk,norfolk,2014,,,,,,,False,False
+Norfolk,norfolk,2015,65032,1608,40.4428,1.60684,381,6.35,False,False
+Norfolk,norfolk,2016,65343,1608,40.6362,1.60891,378,6.3,False,False
+Norfolk,norfolk,2017,66184,1608,41.1592,1.61447,407,6.78333,False,False
+Norfolk,norfolk,2018,67661,1608,42.0777,1.62405,407,6.78333,False,False
+Norfolk,norfolk,2019,67661,1608,42.0777,1.62405,400,6.66667,False,False
+Norfolk,norfolk,2020,69027,1608,42.9272,1.63273,417,6.95,False,False
+Norfolk,norfolk,2021,70028,1608,43.5498,1.63899,528,8.8,False,False
+Norfolk,norfolk,2022,70461,1608,43.819,1.64166,533,8.88333,False,False
+Norfolk,norfolk,2023,70461,1608,43.819,1.64166,503,8.38333,False,False
+Northumberland,northumberland,2013,,,,,,,False,False
+Northumberland,northumberland,2014,,,,,,,False,False
+Northumberland,northumberland,2015,86262,1905,45.2819,1.65592,481,8.01667,False,False
+Northumberland,northumberland,2016,87025,1905,45.6824,1.65975,487,8.11667,False,False
+Northumberland,northumberland,2017,87900,1905,46.1417,1.66409,478,7.96667,False,False
+Northumberland,northumberland,2018,90045,1905,47.2677,1.67456,477,7.95,False,False
+Northumberland,northumberland,2019,90045,1905,47.2677,1.67456,478,7.96667,False,False
+Northumberland,northumberland,2020,90039,1905,47.2646,1.67454,485,8.08333,False,False
+Northumberland,northumberland,2021,90270,1905,47.3858,1.67565,567,9.45,False,False
+Northumberland,northumberland,2022,91027,1905,47.7832,1.67928,594,9.9,False,False
+Northumberland,northumberland,2023,91027,1905,47.7832,1.67928,579,9.65,False,False
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2013,,,,,,,False,True
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2014,,,,,,,False,True
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2015,1342,22,61,1.78533,373,6.21667,False,True
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2016,1347,22,61.2273,1.78694,391,6.51667,False,True
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2017,1365,22,62.0455,1.79271,373,6.21667,False,True
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2018,1287,22,58.5,1.76716,388,6.46667,False,True
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2019,1287,22,58.5,1.76716,431,7.18333,False,True
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2020,1319,22,59.9545,1.77782,420,7,False,True
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2021,1333,22,60.5909,1.78241,496,8.26667,False,True
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2022,1343,22,61.0455,1.78565,534,8.9,False,True
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2023,1343,22,61.0455,1.78565,491,8.18333,False,True
+Ottawa,ottawa,2013,,,,,,,False,False
+Ottawa,ottawa,2014,,,,,,,False,False
+Ottawa,ottawa,2015,956929,2790,342.985,2.53528,368,6.13333,True,False
+Ottawa,ottawa,2016,973481,2790,348.918,2.54272,386,6.43333,True,False
+Ottawa,ottawa,2017,994837,2790,356.572,2.55215,397,6.61667,True,False
+Ottawa,ottawa,2018,1.0075e+06,2790,361.111,2.55764,391,6.51667,True,False
+Ottawa,ottawa,2019,1.0075e+06,2790,361.111,2.55764,415,6.91667,True,False
+Ottawa,ottawa,2020,1.02851e+06,2790,368.643,2.56661,425,7.08333,True,False
+Ottawa,ottawa,2021,1.04313e+06,2790,373.882,2.57273,525,8.75,True,False
+Ottawa,ottawa,2022,1.0548e+06,2790,378.065,2.57757,575,9.58333,True,False
+Ottawa,ottawa,2023,1.0548e+06,2790,378.065,2.57757,538,8.96667,True,False
+Oxford,oxford,2013,,,,,,,False,False
+Oxford,oxford,2014,,,,,,,False,False
+Oxford,oxford,2015,111723,2040,54.7662,1.73851,382,6.36667,False,False
+Oxford,oxford,2016,112292,2040,55.0451,1.74072,380,6.33333,False,False
+Oxford,oxford,2017,114270,2040,56.0147,1.7483,395,6.58333,False,False
+Oxford,oxford,2018,118552,2040,58.1137,1.76428,405,6.75,False,False
+Oxford,oxford,2019,118552,2040,58.1137,1.76428,383,6.38333,False,False
+Oxford,oxford,2020,120479,2040,59.0583,1.77128,372,6.2,False,False
+Oxford,oxford,2021,122477,2040,60.0377,1.77842,432,7.2,False,False
+Oxford,oxford,2022,124936,2040,61.2431,1.78706,441,7.35,False,False
+Oxford,oxford,2023,124936,2040,61.2431,1.78706,442,7.36667,False,False
+Parry Sound,parry-sound,2013,,,,,,,False,False
+Parry Sound,parry-sound,2014,,,,,,,False,False
+Parry Sound,parry-sound,2015,42759,9323,4.5864,0.661472,677,11.2833,False,False
+Parry Sound,parry-sound,2016,42699,9323,4.57996,0.660862,667,11.1167,False,False
+Parry Sound,parry-sound,2017,43279,9323,4.64218,0.666722,701,11.6833,False,False
+Parry Sound,parry-sound,2018,44438,9323,4.76649,0.678199,717,11.95,False,False
+Parry Sound,parry-sound,2019,44438,9323,4.76649,0.678199,716,11.9333,False,False
+Parry Sound,parry-sound,2020,45052,9323,4.83235,0.684158,725,12.0833,False,False
+Parry Sound,parry-sound,2021,44769,9323,4.802,0.681422,819,13.65,False,False
+Parry Sound,parry-sound,2022,45358,9323,4.86517,0.687098,860,14.3333,False,False
+Parry Sound,parry-sound,2023,45358,9323,4.86517,0.687098,797,13.2833,False,False
+Peel,peel,2013,,,,,,,False,False
+Peel,peel,2014,,,,,,,False,False
+Peel,peel,2015,1.43816e+06,1247,1153.3,3.06194,413,6.88333,True,False
+Peel,peel,2016,1.47161e+06,1247,1180.12,3.07193,418,6.96667,True,False
+Peel,peel,2017,1.50063e+06,1247,1203.39,3.08041,423,7.05,True,False
+Peel,peel,2018,1.4772e+06,1247,1184.6,3.07357,425,7.08333,True,False
+Peel,peel,2019,1.4772e+06,1247,1184.6,3.07357,402,6.7,True,False
+Peel,peel,2020,1.54199e+06,1247,1236.56,3.09222,405,6.75,True,False
+Peel,peel,2021,1.56364e+06,1247,1253.92,3.09827,489,8.15,True,False
+Peel,peel,2022,1.57132e+06,1247,1260.08,3.1004,500,8.33333,True,False
+Peel,peel,2023,1.57132e+06,1247,1260.08,3.1004,,,True,False
+Perth,perth,2013,,,,,,,False,False
+Perth,perth,2014,,,,,,,False,False
+Perth,perth,2015,78432,2218,35.3616,1.54853,394,6.56667,False,False
+Perth,perth,2016,78702,2218,35.4833,1.55002,400,6.66667,False,False
+Perth,perth,2017,79037,2218,35.6344,1.55187,416,6.93333,False,False
+Perth,perth,2018,81019,2218,36.528,1.56263,417,6.95,False,False
+Perth,perth,2019,81019,2218,36.528,1.56263,409,6.81667,False,False
+Perth,perth,2020,82146,2218,37.0361,1.56862,392,6.53333,False,False
+Perth,perth,2021,83260,2218,37.5383,1.57447,447,7.45,False,False
+Perth,perth,2022,84062,2218,37.8999,1.57864,461,7.68333,False,False
+Perth,perth,2023,84062,2218,37.8999,1.57864,425,7.08333,False,False
+Peterborough,peterborough,2013,,,,,,,False,False
+Peterborough,peterborough,2014,,,,,,,False,False
+Peterborough,peterborough,2015,140532,3848,36.5208,1.56254,447,7.45,False,False
+Peterborough,peterborough,2016,141357,3848,36.7352,1.56508,433,7.21667,False,False
+Peterborough,peterborough,2017,143801,3848,37.3703,1.57253,422,7.03333,False,False
+Peterborough,peterborough,2018,147853,3848,38.4233,1.5846,424,7.06667,False,False
+Peterborough,peterborough,2019,147853,3848,38.4233,1.5846,423,7.05,False,False
+Peterborough,peterborough,2020,147890,3848,38.433,1.5847,441,7.35,False,False
+Peterborough,peterborough,2021,148100,3848,38.4875,1.58532,517,8.61667,False,False
+Peterborough,peterborough,2022,147731,3848,38.3916,1.58424,522,8.7,False,False
+Peterborough,peterborough,2023,147731,3848,38.3916,1.58424,515,8.58333,False,False
+Prescott and Russell,prescott-and-russell,2013,,,,,,,False,False
+Prescott and Russell,prescott-and-russell,2014,,,,,,,False,False
+Prescott and Russell,prescott-and-russell,2015,89778,2004,44.7994,1.65127,479,7.98333,False,False
+Prescott and Russell,prescott-and-russell,2016,90387,2004,45.1033,1.65421,471,7.85,False,False
+Prescott and Russell,prescott-and-russell,2017,90419,2004,45.1193,1.65436,486,8.1,False,False
+Prescott and Russell,prescott-and-russell,2018,93432,2004,46.6228,1.6686,498,8.3,False,False
+Prescott and Russell,prescott-and-russell,2019,93432,2004,46.6228,1.6686,498,8.3,False,False
+Prescott and Russell,prescott-and-russell,2020,94950,2004,47.3802,1.6756,483,8.05,False,False
+Prescott and Russell,prescott-and-russell,2021,96753,2004,48.2799,1.68377,580,9.66667,False,False
+Prescott and Russell,prescott-and-russell,2022,96753,2004,48.2799,1.68377,674,11.2333,False,False
+Prescott and Russell,prescott-and-russell,2023,96753,2004,48.2799,1.68377,663,11.05,False,False
+Prince Edward,prince-edward,2013,,,,,,,False,False
+Prince Edward,prince-edward,2014,,,,,,,False,False
+Prince Edward,prince-edward,2015,25240,1050,24.0381,1.3809,618,10.3,False,False
+Prince Edward,prince-edward,2016,25179,1050,23.98,1.37985,625,10.4167,False,False
+Prince Edward,prince-edward,2017,25491,1050,24.2771,1.3852,633,10.55,False,False
+Prince Edward,prince-edward,2018,25282,1050,24.0781,1.38162,610,10.1667,False,False
+Prince Edward,prince-edward,2019,25282,1050,24.0781,1.38162,620,10.3333,False,False
+Prince Edward,prince-edward,2020,25406,1050,24.1962,1.38375,643,10.7167,False,False
+Prince Edward,prince-edward,2021,25841,1050,24.6105,1.39112,781,13.0167,False,False
+Prince Edward,prince-edward,2022,98570,1050,93.8762,1.97256,813,13.55,False,False
+Prince Edward,prince-edward,2023,98570,1050,93.8762,1.97256,757,12.6167,False,False
+Rainy River,rainy-river,2013,,,,,,,False,False
+Rainy River,rainy-river,2014,,,,,,,False,False
+Rainy River,rainy-river,2015,19873,15485,1.28337,0.108352,620,10.3333,False,False
+Rainy River,rainy-river,2016,19692,15485,1.27168,0.104379,603,10.05,False,False
+Rainy River,rainy-river,2017,19973,15485,1.28983,0.110532,668,11.1333,False,False
+Rainy River,rainy-river,2018,21037,15485,1.35854,0.133073,669,11.15,False,False
+Rainy River,rainy-river,2019,21037,15485,1.35854,0.133073,660,11,False,False
+Rainy River,rainy-river,2020,20964,15485,1.35383,0.131563,721,12.0167,False,False
+Rainy River,rainy-river,2021,20754,15485,1.34026,0.127191,903,15.05,False,False
+Rainy River,rainy-river,2022,20865,15485,1.34743,0.129507,909,15.15,False,False
+Rainy River,rainy-river,2023,20865,15485,1.34743,0.129507,886,14.7667,False,False
+Renfrew,renfrew,2013,,,,,,,False,False
+Renfrew,renfrew,2014,,,,,,,False,False
+Renfrew,renfrew,2015,104832,7441,14.0884,1.14886,504,8.4,False,False
+Renfrew,renfrew,2016,105112,7441,14.1261,1.15002,533,8.88333,False,False
+Renfrew,renfrew,2017,105382,7441,14.1623,1.15114,529,8.81667,False,False
+Renfrew,renfrew,2018,106423,7441,14.3022,1.1554,533,8.88333,False,False
+Renfrew,renfrew,2019,106423,7441,14.3022,1.1554,521,8.68333,False,False
+Renfrew,renfrew,2020,106727,7441,14.3431,1.15664,539,8.98333,False,False
+Renfrew,renfrew,2021,107265,7441,14.4154,1.15883,679,11.3167,False,False
+Renfrew,renfrew,2022,108102,7441,14.5279,1.1622,653,10.8833,False,False
+Renfrew,renfrew,2023,108102,7441,14.5279,1.1622,617,10.2833,False,False
+Sault Ste. Marie,sault-ste-marie,2013,,,,,,,False,False
+Sault Ste. Marie,sault-ste-marie,2014,,,,,,,False,False
+Sault Ste. Marie,sault-ste-marie,2015,75204,223,337.238,2.52794,371,6.18333,True,False
+Sault Ste. Marie,sault-ste-marie,2016,74935,223,336.031,2.52638,335,5.58333,True,False
+Sault Ste. Marie,sault-ste-marie,2017,74744,223,335.175,2.52527,339,5.65,True,False
+Sault Ste. Marie,sault-ste-marie,2018,74608,223,334.565,2.52448,343,5.71667,True,False
+Sault Ste. Marie,sault-ste-marie,2019,74608,223,334.565,2.52448,353,5.88333,True,False
+Sault Ste. Marie,sault-ste-marie,2020,74989,223,336.274,2.52669,367,6.11667,True,False
+Sault Ste. Marie,sault-ste-marie,2021,75903,223,340.372,2.53195,419,6.98333,True,False
+Sault Ste. Marie,sault-ste-marie,2022,74718,223,335.058,2.52512,414,6.9,True,False
+Sault Ste. Marie,sault-ste-marie,2023,74718,223,335.058,2.52512,401,6.68333,True,False
+Simcoe,simcoe,2013,,,,,,,False,False
+Simcoe,simcoe,2014,,,,,,,False,False
+Simcoe,simcoe,2015,484471,4796,101.016,2.00439,472,7.86667,True,False
+Simcoe,simcoe,2016,492263,4796,102.64,2.01132,447,7.45,True,False
+Simcoe,simcoe,2017,504501,4796,105.192,2.02198,459,7.65,True,False
+Simcoe,simcoe,2018,517501,4796,107.903,2.03303,464,7.73333,True,False
+Simcoe,simcoe,2019,517501,4796,107.903,2.03303,465,7.75,True,False
+Simcoe,simcoe,2020,526695,4796,109.82,2.04068,461,7.68333,True,False
+Simcoe,simcoe,2021,536597,4796,111.884,2.04877,533,8.88333,True,False
+Simcoe,simcoe,2022,547137,4796,114.082,2.05722,548,9.13333,True,False
+Simcoe,simcoe,2023,547137,4796,114.082,2.05722,529,8.81667,True,False
+Six Nations of the Grand River,six-nations-of-the-grand-river,2013,,,,,,,False,True
+Six Nations of the Grand River,six-nations-of-the-grand-river,2014,,,,,,,False,True
+Six Nations of the Grand River,six-nations-of-the-grand-river,2015,7480,188,39.7872,1.59974,462,7.7,False,True
+Six Nations of the Grand River,six-nations-of-the-grand-river,2016,7543,188,40.1223,1.60339,475,7.91667,False,True
+Six Nations of the Grand River,six-nations-of-the-grand-river,2017,7641,188,40.6436,1.60899,465,7.75,False,True
+Six Nations of the Grand River,six-nations-of-the-grand-river,2018,6829,188,36.3245,1.5602,461,7.68333,False,True
+Six Nations of the Grand River,six-nations-of-the-grand-river,2019,6829,188,36.3245,1.5602,466,7.76667,False,True
+Six Nations of the Grand River,six-nations-of-the-grand-river,2020,6911,188,36.7606,1.56538,510,8.5,False,True
+Six Nations of the Grand River,six-nations-of-the-grand-river,2021,7020,188,37.3404,1.57218,654,10.9,False,True
+Six Nations of the Grand River,six-nations-of-the-grand-river,2022,7145,188,38.0053,1.57984,698,11.6333,False,True
+Six Nations of the Grand River,six-nations-of-the-grand-river,2023,7145,188,38.0053,1.57984,607,10.1167,False,True
+Sudbury,sudbury,2013,,,,,,,False,False
+Sudbury,sudbury,2014,,,,,,,False,False
+Sudbury,sudbury,2015,165219,3238,51.025,1.70778,349,5.81667,False,False
+Sudbury,sudbury,2016,165258,3238,51.0371,1.70789,349,5.81667,False,False
+Sudbury,sudbury,2017,165030,3238,50.9666,1.70729,349,5.81667,False,False
+Sudbury,sudbury,2018,168261,3238,51.9645,1.71571,353,5.88333,False,False
+Sudbury,sudbury,2019,168261,3238,51.9645,1.71571,355,5.91667,False,False
+Sudbury,sudbury,2020,168933,3238,52.172,1.71744,366,6.1,False,False
+Sudbury,sudbury,2021,169047,3238,52.2072,1.71773,425,7.08333,False,False
+Sudbury,sudbury,2022,169199,3238,52.2542,1.71812,463,7.71667,False,False
+Sudbury,sudbury,2023,169199,3238,52.2542,1.71812,468,7.8,False,False
+Thunder Bay,thunder-bay,2013,,,,,,,False,False
+Thunder Bay,thunder-bay,2014,,,,,,,False,False
+Thunder Bay,thunder-bay,2015,,,,,,,False,False
+Thunder Bay,thunder-bay,2016,147929,103720,1.42623,0.154191,403,6.71667,False,False
+Thunder Bay,thunder-bay,2017,148100,103720,1.42788,0.154693,423,7.05,False,False
+Thunder Bay,thunder-bay,2018,151101,103720,1.45682,0.163405,424,7.06667,False,False
+Thunder Bay,thunder-bay,2019,151101,103720,1.45682,0.163405,442,7.36667,False,False
+Thunder Bay,thunder-bay,2020,151892,103720,1.46444,0.165672,474,7.9,False,False
+Thunder Bay,thunder-bay,2021,151419,103720,1.45988,0.164318,590,9.83333,False,False
+Thunder Bay,thunder-bay,2022,149645,103720,1.44278,0.1592,623,10.3833,False,False
+Thunder Bay,thunder-bay,2023,149645,103720,1.44278,0.1592,601,10.0167,False,False
+Timiskaming (Rural),timiskaming-rural,2013,,,,,,,False,False
+Timiskaming (Rural),timiskaming-rural,2014,,,,,,,False,False
+Timiskaming (Urban),timiskaming-urban,2013,,,,,,,False,False
+Timiskaming (Urban),timiskaming-urban,2014,,,,,,,False,False
+Timiskaming (Urban),timiskaming-urban,2015,32948,13300,2.47729,0.393977,507,8.45,False,False
+Timiskaming (Urban),timiskaming-urban,2016,32605,13300,2.4515,0.389433,507,8.45,False,False
+Timiskaming (Urban),timiskaming-urban,2017,32501,13300,2.44368,0.388045,474,7.9,False,False
+Timiskaming (Urban),timiskaming-urban,2018,32990,13300,2.48045,0.394531,460,7.66667,False,False
+Timiskaming (Urban),timiskaming-urban,2019,32990,13300,2.48045,0.394531,445,7.41667,False,False
+Timiskaming (Urban),timiskaming-urban,2020,32968,13300,2.4788,0.394241,461,7.68333,False,False
+Timiskaming (Urban),timiskaming-urban,2021,33056,13300,2.48541,0.395399,587,9.78333,False,False
+Timiskaming (Urban),timiskaming-urban,2022,33328,13300,2.50586,0.398958,582,9.7,False,False
+Timiskaming (Urban),timiskaming-urban,2023,33328,13300,2.50586,0.398958,554,9.23333,False,False
+Toronto,toronto,2013,,,,,,,False,False
+Toronto,toronto,2014,,,,,,,False,False
+Toronto,toronto,2015,2.82723e+06,630,4487.67,3.65202,440,7.33333,True,False
+Toronto,toronto,2016,2.8761e+06,630,4565.23,3.65946,431,7.18333,True,False
+Toronto,toronto,2017,2.92989e+06,630,4650.61,3.66751,422,7.03333,True,False
+Toronto,toronto,2018,2.95602e+06,630,4692.1,3.67137,378,6.3,True,False
+Toronto,toronto,2019,2.95602e+06,630,4692.1,3.67137,393,6.55,True,False
+Toronto,toronto,2020,2.96571e+06,630,4707.48,3.67279,397,6.61667,True,False
+Toronto,toronto,2021,2.98841e+06,630,4743.5,3.6761,418,6.96667,True,False
+Toronto,toronto,2022,2.97429e+06,630,4721.1,3.67404,,,True,False
+Toronto,toronto,2023,2.97429e+06,630,4721.1,3.67404,,,True,False
+Waterloo,waterloo,2013,,,,,,,False,False
+Waterloo,waterloo,2014,,,,,,,False,False
+Waterloo,waterloo,2015,542259,1369,396.099,2.5978,410,6.83333,True,False
+Waterloo,waterloo,2016,548936,1369,400.976,2.60312,395,6.58333,True,False
+Waterloo,waterloo,2017,559714,1369,408.849,2.61156,391,6.51667,True,False
+Waterloo,waterloo,2018,579145,1369,423.042,2.62638,390,6.5,True,False
+Waterloo,waterloo,2019,579145,1369,423.042,2.62638,386,6.43333,True,False
+Waterloo,waterloo,2020,595465,1369,434.963,2.63845,386,6.43333,True,False
+Waterloo,waterloo,2021,605232,1369,442.098,2.64552,428,7.13333,True,False
+Waterloo,waterloo,2022,611493,1369,446.671,2.64999,442,7.36667,True,False
+Waterloo,waterloo,2023,611493,1369,446.671,2.64999,438,7.3,True,False
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2013,,,,,,,False,True
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2014,,,,,,,False,True
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2015,17500,15000,1.16667,0.0669468,339,5.65,False,True
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2016,17500,15000,1.16667,0.0669468,341,5.68333,False,True
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2017,17500,15000,1.16667,0.0669468,332,5.53333,False,True
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2018,17500,15000,1.16667,0.0669468,328,5.46667,False,True
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2019,17500,15000,1.16667,0.0669468,336,5.6,False,True
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2020,17500,15000,1.16667,0.0669468,345,5.75,False,True
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2021,17500,15000,1.16667,0.0669468,370,6.16667,False,True
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2022,17500,15000,1.16667,0.0669468,385,6.41667,False,True
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2023,17500,15000,1.16667,0.0669468,378,6.3,False,True
+Wellington,wellington,2013,,,,,,,False,False
+Wellington,wellington,2014,,,,,,,False,False
+Wellington,wellington,2015,223245,2660,83.9267,1.9239,422,7.03333,False,False
+Wellington,wellington,2016,226096,2660,84.9985,1.92941,405,6.75,False,False
+Wellington,wellington,2017,231260,2660,86.9398,1.93922,409,6.81667,False,False
+Wellington,wellington,2018,237028,2660,89.1083,1.94992,407,6.78333,False,False
+Wellington,wellington,2019,237028,2660,89.1083,1.94992,420,7,False,False
+Wellington,wellington,2020,241119,2660,90.6462,1.95735,422,7.03333,False,False
+Wellington,wellington,2021,243647,2660,91.5966,1.96188,466,7.76667,False,False
+Wellington,wellington,2022,247285,2660,92.9643,1.96832,491,8.18333,False,False
+Wellington,wellington,2023,247285,2660,92.9643,1.96832,466,7.76667,False,False
+York,york,2013,,,,,,,False,False
+York,york,2014,,,,,,,False,False
+York,york,2015,1.1379e+06,1762,645.8,2.8101,414,6.9,True,False
+York,york,2016,1.1577e+06,1762,657.04,2.81759,410,6.83333,True,False
+York,york,2017,1.16419e+06,1762,660.719,2.82002,412,6.86667,True,False
+York,york,2018,1.15096e+06,1762,653.21,2.81505,422,7.03333,True,False
+York,york,2019,1.15096e+06,1762,653.21,2.81505,407,6.78333,True,False
+York,york,2020,1.18148e+06,1762,670.536,2.82642,425,7.08333,True,False
+York,york,2021,1.20026e+06,1762,681.193,2.83327,520,8.66667,True,False
+York,york,2022,1.20991e+06,1762,686.671,2.83675,530,8.83333,True,False
+York,york,2023,1.20991e+06,1762,686.671,2.83675,497,8.28333,True,False

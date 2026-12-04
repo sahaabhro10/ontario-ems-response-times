@@ -1,0 +1,243 @@
+cacc,year,processing_sec,calls
+Cambridge,2013,,
+Cambridge,2014,,
+Cambridge,2015,151,148422
+Cambridge,2016,155,158271
+Cambridge,2017,158,170337
+Cambridge,2018,153,170404
+Cambridge,2019,165,169245
+Cambridge,2020,132,169239
+Cambridge,2021,127,178621
+Cambridge,2022,128,196710
+Cambridge,2023,140,138103
+Georgian,2013,,
+Georgian,2014,,
+Georgian,2015,138,124078
+Georgian,2016,146,129496
+Georgian,2017,156,136140
+Georgian,2018,160,144715
+Georgian,2019,160,146119
+Georgian,2020,124,146166
+Georgian,2021,141,146642
+Georgian,2022,150,154167
+Georgian,2023,156,155725
+Hamilton,2013,,
+Hamilton,2014,,
+Hamilton,2015,128,114458
+Hamilton,2016,134,120217
+Hamilton,2017,155,128593
+Hamilton,2018,144,130981
+Hamilton,2019,142,134673
+Hamilton,2020,124,134662
+Hamilton,2021,126,135861
+Hamilton,2022,132,154121
+Hamilton,2023,146,145278
+Kenora,2013,,
+Kenora,2014,,
+Kenora,2015,158,18581
+Kenora,2016,147,19102
+Kenora,2017,145,20577
+Kenora,2018,107,21173
+Kenora,2019,124,22829
+Kenora,2020,95,20893
+Kenora,2021,101,19137
+Kenora,2022,108,19882
+Kenora,2023,111,19292
+Kingston,2013,,
+Kingston,2014,,
+Kingston,2015,118,97960
+Kingston,2016,119,102546
+Kingston,2017,115,106307
+Kingston,2018,124,111348
+Kingston,2019,124,111916
+Kingston,2020,118,111913
+Kingston,2021,119,112056
+Kingston,2022,127,120577
+Kingston,2023,124,121491
+Lindsay,2013,,
+Lindsay,2014,,
+Lindsay,2015,120,66451
+Lindsay,2016,128,69550
+Lindsay,2017,129,72342
+Lindsay,2018,133,75443
+Lindsay,2019,127,78321
+Lindsay,2020,114,77954
+Lindsay,2021,124,85733
+Lindsay,2022,138,87320
+Lindsay,2023,135,87021
+London,2013,,
+London,2014,,
+London,2015,128,158221
+London,2016,132,169309
+London,2017,135,182790
+London,2018,139,185176
+London,2019,145,189593
+London,2020,123,189647
+London,2021,131,197646
+London,2022,139,213619
+London,2023,147,202295
+Mississauga,2013,,
+Mississauga,2014,,
+Mississauga,2015,143,125777
+Mississauga,2016,151,135119
+Mississauga,2017,144,143678
+Mississauga,2018,163,151853
+Mississauga,2019,153,157187
+Mississauga,2020,140,157083
+Mississauga,2021,153,159181
+Mississauga,2022,158,164874
+Mississauga,2023,164,152364
+Muskoka,2013,,
+Muskoka,2014,,
+Muskoka,2015,95,16685
+Muskoka,2016,98,15579
+Muskoka,2017,103,17129
+Muskoka,2018,104,16844
+Muskoka,2019,108,16412
+Muskoka,2020,106,16404
+Muskoka,2021,97,15775
+Muskoka,2022,94,16752
+Muskoka,2023,99,16293
+Niagara,2013,,
+Niagara,2014,,
+Niagara,2015,82,54582
+Niagara,2016,84,58084
+Niagara,2017,90,61826
+Niagara,2018,91,63457
+Niagara,2019,97,63528
+Niagara,2020,75,60408
+Niagara,2021,80,66862
+Niagara,2022,79,68867
+Niagara,2023,,
+North Bay,2013,,
+North Bay,2014,,
+North Bay,2015,107,32224
+North Bay,2016,106,30651
+North Bay,2017,108,28437
+North Bay,2018,108,30196
+North Bay,2019,107,30153
+North Bay,2020,101,29237
+North Bay,2021,105,24718
+North Bay,2022,102,27372
+North Bay,2023,115,25372
+Oshawa,2013,,
+Oshawa,2014,,
+Oshawa,2015,108,95648
+Oshawa,2016,116,105771
+Oshawa,2017,118,112713
+Oshawa,2018,123,121157
+Oshawa,2019,122,103000
+Oshawa,2020,111,102969
+Oshawa,2021,118,104988
+Oshawa,2022,137,117731
+Oshawa,2023,132,111798
+Ottawa,2013,,
+Ottawa,2014,,
+Ottawa,2015,135,128802
+Ottawa,2016,142,134000
+Ottawa,2017,154,132966
+Ottawa,2018,146,139221
+Ottawa,2019,152,142154
+Ottawa,2020,138,142125
+Ottawa,2021,134,129106
+Ottawa,2022,142,138705
+Ottawa,2023,141,148877
+Parry Sound,2013,,
+Parry Sound,2014,,
+Parry Sound,2015,126,5541
+Parry Sound,2016,117,6005
+Parry Sound,2017,109,6368
+Parry Sound,2018,113,6512
+Parry Sound,2019,119,6336
+Parry Sound,2020,124,6299
+Parry Sound,2021,122,6686
+Parry Sound,2022,125,7255
+Parry Sound,2023,108,7119
+Renfrew,2013,,
+Renfrew,2014,,
+Renfrew,2015,126,25974
+Renfrew,2016,126,26102
+Renfrew,2017,133,26320
+Renfrew,2018,134,27428
+Renfrew,2019,140,28478
+Renfrew,2020,120,26876
+Renfrew,2021,123,27475
+Renfrew,2022,134,30047
+Renfrew,2023,141,29345
+Sault Ste. Marie,2013,,
+Sault Ste. Marie,2014,,
+Sault Ste. Marie,2015,105,21107
+Sault Ste. Marie,2016,137,21848
+Sault Ste. Marie,2017,139,23539
+Sault Ste. Marie,2018,136,24136
+Sault Ste. Marie,2019,134,24385
+Sault Ste. Marie,2020,105,24017
+Sault Ste. Marie,2021,104,22743
+Sault Ste. Marie,2022,107,23486
+Sault Ste. Marie,2023,113,23986
+Sudbury,2013,,
+Sudbury,2014,,
+Sudbury,2015,125,65258
+Sudbury,2016,129,72496
+Sudbury,2017,118,73573
+Sudbury,2018,120,73020
+Sudbury,2019,120,74575
+Sudbury,2020,108,74326
+Sudbury,2021,111,71099
+Sudbury,2022,119,56128
+Sudbury,2023,128,55450
+Thunder Bay,2013,,
+Thunder Bay,2014,,
+Thunder Bay,2015,107,29459
+Thunder Bay,2016,109,30398
+Thunder Bay,2017,125,46522
+Thunder Bay,2018,119,46549
+Thunder Bay,2019,122,47126
+Thunder Bay,2020,122,46291
+Thunder Bay,2021,126,46395
+Thunder Bay,2022,147,45526
+Thunder Bay,2023,151,46180
+Timmins,2013,,
+Timmins,2014,,
+Timmins,2015,119,20322
+Timmins,2016,117,19198
+Timmins,2017,120,17016
+Timmins,2018,127,17130
+Timmins,2019,138,19071
+Timmins,2020,113,19071
+Timmins,2021,120,12937
+Timmins,2022,124,13898
+Timmins,2023,122,14148
+Toronto,2013,,
+Toronto,2014,,
+Toronto,2015,188,281899
+Toronto,2016,181,288613
+Toronto,2017,189,305047
+Toronto,2018,105,325140
+Toronto,2019,106,330546
+Toronto,2020,108,296956
+Toronto,2021,114,318766
+Toronto,2022,124,320324
+Toronto,2023,,
+Wallaceburg,2013,,
+Wallaceburg,2014,,
+Wallaceburg,2015,109,42413
+Wallaceburg,2016,113,44695
+Wallaceburg,2017,114,47831
+Wallaceburg,2018,118,51653
+Wallaceburg,2019,120,53474
+Wallaceburg,2020,107,52096
+Wallaceburg,2021,110,54845
+Wallaceburg,2022,116,57040
+Wallaceburg,2023,121,55317
+Windsor,2013,,
+Windsor,2014,,
+Windsor,2015,120,99314
+Windsor,2016,124,96580
+Windsor,2017,122,106197
+Windsor,2018,114,101612
+Windsor,2019,111,100394
+Windsor,2020,99,100262
+Windsor,2021,96,96858
+Windsor,2022,98,102473
+Windsor,2023,111,104299

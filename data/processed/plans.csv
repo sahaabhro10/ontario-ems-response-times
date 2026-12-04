@@ -1,0 +1,3733 @@
+area,slug,year,severity,plan_min,plan_pct,perf_pct,met
+Algoma,algoma,2013,CTAS 1,8,0.5,0.571,1
+Algoma,algoma,2013,CTAS 2,17,0.75,0.846,1
+Algoma,algoma,2013,CTAS 3,17,0.75,0.827,1
+Algoma,algoma,2013,CTAS 4,17,0.75,0.861,1
+Algoma,algoma,2013,CTAS 5,17,0.75,0.839,1
+Algoma,algoma,2013,SCA,6,0.35,0.516,1
+Algoma,algoma,2014,CTAS 1,8,0.5,0.679,1
+Algoma,algoma,2014,CTAS 2,17,0.75,0.801,1
+Algoma,algoma,2014,CTAS 3,17,0.75,0.807,1
+Algoma,algoma,2014,CTAS 4,17,0.75,0.865,1
+Algoma,algoma,2014,CTAS 5,17,0.75,0.831,1
+Algoma,algoma,2014,SCA,6,0.35,0.63,1
+Algoma,algoma,2015,CTAS 1,8,0.5,0.52,1
+Algoma,algoma,2015,CTAS 2,17,0.75,0.82,1
+Algoma,algoma,2015,CTAS 3,17,0.75,0.83,1
+Algoma,algoma,2015,CTAS 4,17,0.75,0.86,1
+Algoma,algoma,2015,CTAS 5,17,0.75,0.86,1
+Algoma,algoma,2015,SCA,6,0.35,0.48,1
+Algoma,algoma,2016,CTAS 1,8,0.5,0.632,1
+Algoma,algoma,2016,CTAS 2,15,0.7,0.793,1
+Algoma,algoma,2016,CTAS 3,17,0.75,0.838,1
+Algoma,algoma,2016,CTAS 4,20,0.8,0.917,1
+Algoma,algoma,2016,CTAS 5,25,0.85,0.927,1
+Algoma,algoma,2016,SCA,6,0.35,0.546,1
+Algoma,algoma,2017,CTAS 1,8,0.5,0.7119,1
+Algoma,algoma,2017,CTAS 2,15,0.7,0.8063,1
+Algoma,algoma,2017,CTAS 3,17,0.75,0.7732,1
+Algoma,algoma,2017,CTAS 4,20,0.8,0.9025,1
+Algoma,algoma,2017,CTAS 5,25,0.85,0.933,1
+Algoma,algoma,2017,SCA,6,0.35,0.3214,0
+Algoma,algoma,2018,CTAS 1,8,0.5,0.6275,1
+Algoma,algoma,2018,CTAS 2,15,0.7,0.797,1
+Algoma,algoma,2018,CTAS 3,17,0.75,0.8297,1
+Algoma,algoma,2018,CTAS 4,20,0.8,0.9069,1
+Algoma,algoma,2018,CTAS 5,25,0.85,0.9547,1
+Algoma,algoma,2018,SCA,6,0.35,0.56,1
+Algoma,algoma,2019,CTAS 1,8,0.5,0.6889,1
+Algoma,algoma,2019,CTAS 2,15,0.7,0.7955,1
+Algoma,algoma,2019,CTAS 3,17,0.75,0.8123,1
+Algoma,algoma,2019,CTAS 4,20,0.8,0.9027,1
+Algoma,algoma,2019,CTAS 5,25,0.85,0.9213,1
+Algoma,algoma,2019,SCA,6,0.35,0.55,1
+Algoma,algoma,2020,CTAS 1,8,0.5,0.5385,1
+Algoma,algoma,2020,CTAS 2,15,0.7,0.7988,1
+Algoma,algoma,2020,CTAS 3,17,0.75,0.8767,1
+Algoma,algoma,2020,CTAS 4,20,0.8,0.9055,1
+Algoma,algoma,2020,CTAS 5,25,0.85,0.9625,1
+Algoma,algoma,2020,SCA,6,0.35,0.3529,1
+Algoma,algoma,2021,CTAS 1,8,0.5,0.6515,1
+Algoma,algoma,2021,CTAS 2,15,0.7,0.7869,1
+Algoma,algoma,2021,CTAS 3,17,0.75,0.8282,1
+Algoma,algoma,2021,CTAS 4,20,0.8,0.897,1
+Algoma,algoma,2021,CTAS 5,25,0.85,0.9426,1
+Algoma,algoma,2021,SCA,6,0.35,0.3953,1
+Algoma,algoma,2022,CTAS 1,8,0.5,0.517,1
+Algoma,algoma,2022,CTAS 2,15,0.7,0.83,1
+Algoma,algoma,2022,CTAS 3,17,0.75,0.839,1
+Algoma,algoma,2022,CTAS 4,20,0.8,0.889,1
+Algoma,algoma,2022,CTAS 5,25,0.85,0.924,1
+Algoma,algoma,2022,SCA,6,0.35,0.4,1
+Algoma,algoma,2023,CTAS 1,8,0.5,,
+Algoma,algoma,2023,CTAS 2,15,0.7,,
+Algoma,algoma,2023,CTAS 3,17,0.75,,
+Algoma,algoma,2023,CTAS 4,20,0.8,,
+Algoma,algoma,2023,CTAS 5,25,0.85,,
+Algoma,algoma,2023,SCA,6,0.35,,
+Beausoleil First Nation,beausoleil-first-nation,2013,CTAS 1,8,0.9,1,1
+Beausoleil First Nation,beausoleil-first-nation,2013,CTAS 2,8,0.75,0.87,1
+Beausoleil First Nation,beausoleil-first-nation,2013,CTAS 3,15,0.75,0.89,1
+Beausoleil First Nation,beausoleil-first-nation,2013,CTAS 4,30,0.85,1,1
+Beausoleil First Nation,beausoleil-first-nation,2013,CTAS 5,20,0.9,1,1
+Beausoleil First Nation,beausoleil-first-nation,2013,SCA,6,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2014,CTAS 1,8,0.9,0.5,0
+Beausoleil First Nation,beausoleil-first-nation,2014,CTAS 2,8,0.75,0.8254,1
+Beausoleil First Nation,beausoleil-first-nation,2014,CTAS 3,15,0.75,0.8529,1
+Beausoleil First Nation,beausoleil-first-nation,2014,CTAS 4,30,0.85,0.9265,1
+Beausoleil First Nation,beausoleil-first-nation,2014,CTAS 5,30,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2014,SCA,6,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2015,CTAS 1,8,0.9,1,1
+Beausoleil First Nation,beausoleil-first-nation,2015,CTAS 2,8,0.75,0.7647,1
+Beausoleil First Nation,beausoleil-first-nation,2015,CTAS 3,15,0.75,0.8782,1
+Beausoleil First Nation,beausoleil-first-nation,2015,CTAS 4,30,0.85,0.8929,1
+Beausoleil First Nation,beausoleil-first-nation,2015,CTAS 5,30,0.9,1,1
+Beausoleil First Nation,beausoleil-first-nation,2015,SCA,6,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2016,CTAS 1,8,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2016,CTAS 2,8,0.75,0.775,1
+Beausoleil First Nation,beausoleil-first-nation,2016,CTAS 3,15,0.75,0.836,1
+Beausoleil First Nation,beausoleil-first-nation,2016,CTAS 4,30,0.85,0.927,1
+Beausoleil First Nation,beausoleil-first-nation,2016,CTAS 5,30,0.9,1,1
+Beausoleil First Nation,beausoleil-first-nation,2016,SCA,6,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2017,CTAS 1,8,0.9,1,1
+Beausoleil First Nation,beausoleil-first-nation,2017,CTAS 2,8,0.75,0.6883,0
+Beausoleil First Nation,beausoleil-first-nation,2017,CTAS 3,15,0.75,0.8187,1
+Beausoleil First Nation,beausoleil-first-nation,2017,CTAS 4,30,0.85,0.8333,0
+Beausoleil First Nation,beausoleil-first-nation,2017,CTAS 5,30,0.9,0.8824,0
+Beausoleil First Nation,beausoleil-first-nation,2017,SCA,6,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2018,CTAS 1,8,0.9,1,1
+Beausoleil First Nation,beausoleil-first-nation,2018,CTAS 2,8,0.75,0.7671,1
+Beausoleil First Nation,beausoleil-first-nation,2018,CTAS 3,15,0.75,0.7769,1
+Beausoleil First Nation,beausoleil-first-nation,2018,CTAS 4,30,0.85,0.9362,1
+Beausoleil First Nation,beausoleil-first-nation,2018,CTAS 5,30,0.9,0.9286,1
+Beausoleil First Nation,beausoleil-first-nation,2018,SCA,6,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2019,CTAS 1,8,0.9,0.93,1
+Beausoleil First Nation,beausoleil-first-nation,2019,CTAS 2,8,0.7,0.77,1
+Beausoleil First Nation,beausoleil-first-nation,2019,CTAS 3,15,0.75,0.78,1
+Beausoleil First Nation,beausoleil-first-nation,2019,CTAS 4,30,0.85,0.91,1
+Beausoleil First Nation,beausoleil-first-nation,2019,CTAS 5,30,0.9,0.95,1
+Beausoleil First Nation,beausoleil-first-nation,2019,SCA,6,0.9,0.95,1
+Beausoleil First Nation,beausoleil-first-nation,2020,CTAS 1,8,0.9,0.25,0
+Beausoleil First Nation,beausoleil-first-nation,2020,CTAS 2,8,0.7,0.7,1
+Beausoleil First Nation,beausoleil-first-nation,2020,CTAS 3,15,0.75,0.75,1
+Beausoleil First Nation,beausoleil-first-nation,2020,CTAS 4,30,0.85,0.83,0
+Beausoleil First Nation,beausoleil-first-nation,2020,CTAS 5,30,0.9,0.95,1
+Beausoleil First Nation,beausoleil-first-nation,2020,SCA,6,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2021,CTAS 1,8,0.45,1,1
+Beausoleil First Nation,beausoleil-first-nation,2021,CTAS 2,14,0.5,0.69,1
+Beausoleil First Nation,beausoleil-first-nation,2021,CTAS 3,18,0.6,0.65,1
+Beausoleil First Nation,beausoleil-first-nation,2021,CTAS 4,20,0.75,0.87,1
+Beausoleil First Nation,beausoleil-first-nation,2021,CTAS 5,25,0.75,1,1
+Beausoleil First Nation,beausoleil-first-nation,2021,SCA,6,0.45,0.5,1
+Beausoleil First Nation,beausoleil-first-nation,2022,CTAS 1,8,0.5,1,1
+Beausoleil First Nation,beausoleil-first-nation,2022,CTAS 2,8,0.65,0.6667,1
+Beausoleil First Nation,beausoleil-first-nation,2022,CTAS 3,15,0.75,0.78,1
+Beausoleil First Nation,beausoleil-first-nation,2022,CTAS 4,30,0.75,0.9091,1
+Beausoleil First Nation,beausoleil-first-nation,2022,CTAS 5,30,0.75,1,1
+Beausoleil First Nation,beausoleil-first-nation,2022,SCA,6,0.5,1,1
+Beausoleil First Nation,beausoleil-first-nation,2023,CTAS 1,8,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2023,CTAS 2,8,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2023,CTAS 3,14,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2023,CTAS 4,18,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2023,CTAS 5,25,0.9,,
+Beausoleil First Nation,beausoleil-first-nation,2023,SCA,6,0.8,,
+Brant,brant,2013,CTAS 1,8,0.65,0.71,1
+Brant,brant,2013,CTAS 2,15,0.9,0.96,1
+Brant,brant,2013,CTAS 3,15,0.9,0.96,1
+Brant,brant,2013,CTAS 4,15,0.9,0.96,1
+Brant,brant,2013,CTAS 5,15,0.9,0.96,1
+Brant,brant,2013,SCA,6,0.35,0.47,1
+Brant,brant,2014,CTAS 1,8,0.65,0.66,1
+Brant,brant,2014,CTAS 2,15,0.9,0.95,1
+Brant,brant,2014,CTAS 3,15,0.9,0.95,1
+Brant,brant,2014,CTAS 4,15,0.9,0.92,1
+Brant,brant,2014,CTAS 5,15,0.9,0.93,1
+Brant,brant,2014,SCA,6,0.35,0.39,1
+Brant,brant,2015,CTAS 1,8,0.65,0.68,1
+Brant,brant,2015,CTAS 2,15,0.9,0.95,1
+Brant,brant,2015,CTAS 3,15,0.9,0.94,1
+Brant,brant,2015,CTAS 4,15,0.9,0.93,1
+Brant,brant,2015,CTAS 5,15,0.9,0.92,1
+Brant,brant,2015,SCA,6,0.35,0.38,1
+Brant,brant,2016,CTAS 1,8,0.65,0.67,1
+Brant,brant,2016,CTAS 2,15,0.9,0.96,1
+Brant,brant,2016,CTAS 3,15,0.9,0.94,1
+Brant,brant,2016,CTAS 4,15,0.9,0.93,1
+Brant,brant,2016,CTAS 5,15,0.9,0.92,1
+Brant,brant,2016,SCA,6,0.35,0.39,1
+Brant,brant,2017,CTAS 1,8,0.65,0.69,1
+Brant,brant,2017,CTAS 2,15,0.9,0.95,1
+Brant,brant,2017,CTAS 3,15,0.9,0.94,1
+Brant,brant,2017,CTAS 4,15,0.9,0.93,1
+Brant,brant,2017,CTAS 5,15,0.9,0.93,1
+Brant,brant,2017,SCA,6,0.35,0.36,1
+Brant,brant,2018,CTAS 1,8,0.65,0.74,1
+Brant,brant,2018,CTAS 2,15,0.9,0.96,1
+Brant,brant,2018,CTAS 3,15,0.9,0.95,1
+Brant,brant,2018,CTAS 4,15,0.9,0.92,1
+Brant,brant,2018,CTAS 5,15,0.9,0.93,1
+Brant,brant,2018,SCA,6,0.35,0.56,1
+Brant,brant,2019,CTAS 1,8,0.65,0.78,1
+Brant,brant,2019,CTAS 2,15,0.9,0.96,1
+Brant,brant,2019,CTAS 3,15,0.9,0.94,1
+Brant,brant,2019,CTAS 4,15,0.9,0.93,1
+Brant,brant,2019,CTAS 5,15,0.9,0.93,1
+Brant,brant,2019,SCA,6,0.35,0.5,1
+Brant,brant,2020,CTAS 1,8,0.65,0.73,1
+Brant,brant,2020,CTAS 2,15,0.9,0.96,1
+Brant,brant,2020,CTAS 3,15,0.9,0.95,1
+Brant,brant,2020,CTAS 4,15,0.9,0.94,1
+Brant,brant,2020,CTAS 5,15,0.9,0.95,1
+Brant,brant,2020,SCA,6,0.35,0.52,1
+Brant,brant,2021,CTAS 1,8,0.65,0.66,1
+Brant,brant,2021,CTAS 2,15,0.9,0.96,1
+Brant,brant,2021,CTAS 3,15,0.9,0.94,1
+Brant,brant,2021,CTAS 4,15,0.9,0.93,1
+Brant,brant,2021,CTAS 5,15,0.9,0.94,1
+Brant,brant,2021,SCA,6,0.35,0.41,1
+Brant,brant,2022,CTAS 1,8,0.65,0.65,1
+Brant,brant,2022,CTAS 2,15,0.9,0.95,1
+Brant,brant,2022,CTAS 3,15,0.9,0.92,1
+Brant,brant,2022,CTAS 4,15,0.9,0.91,1
+Brant,brant,2022,CTAS 5,15,0.9,0.92,1
+Brant,brant,2022,SCA,6,0.35,0.4,1
+Brant,brant,2023,CTAS 1,8,0.65,,
+Brant,brant,2023,CTAS 2,15,0.9,,
+Brant,brant,2023,CTAS 3,15,0.9,,
+Brant,brant,2023,CTAS 4,15,0.9,,
+Brant,brant,2023,CTAS 5,15,0.9,,
+Brant,brant,2023,SCA,6,0.35,,
+Bruce,bruce,2013,CTAS 1,8,0.5,0.5213,1
+Bruce,bruce,2013,CTAS 2,10,0.55,0.5926,1
+Bruce,bruce,2013,CTAS 3,15,0.7,0.7104,1
+Bruce,bruce,2013,CTAS 4,20,0.75,0.8716,1
+Bruce,bruce,2013,CTAS 5,25,0.75,0.9522,1
+Bruce,bruce,2013,SCA,6,0.4,0.3095,0
+Bruce,bruce,2014,CTAS 1,8,0.5,0.466,0
+Bruce,bruce,2014,CTAS 2,10,0.55,0.512,0
+Bruce,bruce,2014,CTAS 3,15,0.7,0.7,1
+Bruce,bruce,2014,CTAS 4,20,0.75,0.867,1
+Bruce,bruce,2014,CTAS 5,25,0.75,0.93,1
+Bruce,bruce,2014,SCA,6,0.4,0.385,0
+Bruce,bruce,2015,CTAS 1,8,0.5,0.451,0
+Bruce,bruce,2015,CTAS 2,10,0.55,0.523,0
+Bruce,bruce,2015,CTAS 3,15,0.7,0.718,1
+Bruce,bruce,2015,CTAS 4,20,0.85,0.838,0
+Bruce,bruce,2015,CTAS 5,25,0.9,0.929,1
+Bruce,bruce,2015,SCA,6,0.35,0.361,1
+Bruce,bruce,2016,CTAS 1,8,0.5,0.387,0
+Bruce,bruce,2016,CTAS 2,10,0.55,0.537,0
+Bruce,bruce,2016,CTAS 3,15,0.7,0.709,1
+Bruce,bruce,2016,CTAS 4,20,0.85,0.867,1
+Bruce,bruce,2016,CTAS 5,25,0.9,0.929,1
+Bruce,bruce,2016,SCA,6,0.35,0.261,0
+Bruce,bruce,2017,CTAS 1,8,0.45,0.4198,0
+Bruce,bruce,2017,CTAS 2,10,0.5,0.5363,1
+Bruce,bruce,2017,CTAS 3,15,0.7,0.7061,1
+Bruce,bruce,2017,CTAS 4,20,0.85,0.867,1
+Bruce,bruce,2017,CTAS 5,25,0.9,0.9241,1
+Bruce,bruce,2017,SCA,6,0.3,0.2791,0
+Bruce,bruce,2018,CTAS 1,8,0.45,0.51,1
+Bruce,bruce,2018,CTAS 2,10,0.5,0.54,1
+Bruce,bruce,2018,CTAS 3,15,0.7,0.71,1
+Bruce,bruce,2018,CTAS 4,20,0.85,0.84,0
+Bruce,bruce,2018,CTAS 5,25,0.9,0.93,1
+Bruce,bruce,2018,SCA,6,0.3,0.43,1
+Bruce,bruce,2019,CTAS 1,8,0.45,0.43,0
+Bruce,bruce,2019,CTAS 2,10,0.5,0.55,1
+Bruce,bruce,2019,CTAS 3,15,0.7,0.71,1
+Bruce,bruce,2019,CTAS 4,20,0.85,0.87,1
+Bruce,bruce,2019,CTAS 5,25,0.9,0.93,1
+Bruce,bruce,2019,SCA,6,0.3,0.32,1
+Bruce,bruce,2020,CTAS 1,8,0.45,0.4226,0
+Bruce,bruce,2020,CTAS 2,10,0.5,0.4919,0
+Bruce,bruce,2020,CTAS 3,15,0.7,0.6961,0
+Bruce,bruce,2020,CTAS 4,20,0.85,0.8211,0
+Bruce,bruce,2020,CTAS 5,25,0.9,0.9107,1
+Bruce,bruce,2020,SCA,6,0.3,0.3276,1
+Bruce,bruce,2021,CTAS 1,8,0.45,0.5,1
+Bruce,bruce,2021,CTAS 2,10,0.5,0.56,1
+Bruce,bruce,2021,CTAS 3,15,0.7,0.7,1
+Bruce,bruce,2021,CTAS 4,20,0.85,0.83,0
+Bruce,bruce,2021,CTAS 5,25,0.9,0.91,1
+Bruce,bruce,2021,SCA,6,0.3,0.38,1
+Bruce,bruce,2022,CTAS 1,8,0.45,0.5,1
+Bruce,bruce,2022,CTAS 2,10,0.5,0.53,1
+Bruce,bruce,2022,CTAS 3,15,0.7,0.7,1
+Bruce,bruce,2022,CTAS 4,20,0.85,0.85,1
+Bruce,bruce,2022,CTAS 5,25,0.9,0.9,1
+Bruce,bruce,2022,SCA,6,0.3,0.44,1
+Bruce,bruce,2023,CTAS 1,8,0.45,,
+Bruce,bruce,2023,CTAS 2,10,0.5,,
+Bruce,bruce,2023,CTAS 3,15,0.7,,
+Bruce,bruce,2023,CTAS 4,20,0.85,,
+Bruce,bruce,2023,CTAS 5,25,0.9,,
+Bruce,bruce,2023,SCA,6,0.3,,
+Chatham-Kent,chatham-kent,2013,CTAS 1,8,0.6,0.8,1
+Chatham-Kent,chatham-kent,2013,CTAS 2,12,0.85,0.85,1
+Chatham-Kent,chatham-kent,2013,CTAS 3,15,0.9,0.9,1
+Chatham-Kent,chatham-kent,2013,CTAS 4,30,1,0.99,0
+Chatham-Kent,chatham-kent,2013,CTAS 5,30,1,1,1
+Chatham-Kent,chatham-kent,2013,SCA,6,0.45,0.5,1
+Chatham-Kent,chatham-kent,2014,CTAS 1,8,0.6,0.71,1
+Chatham-Kent,chatham-kent,2014,CTAS 2,12,0.8,0.83,1
+Chatham-Kent,chatham-kent,2014,CTAS 3,15,0.9,0.86,0
+Chatham-Kent,chatham-kent,2014,CTAS 4,30,0.95,0.99,1
+Chatham-Kent,chatham-kent,2014,CTAS 5,30,0.95,0.99,1
+Chatham-Kent,chatham-kent,2014,SCA,6,0.45,0.52,1
+Chatham-Kent,chatham-kent,2015,CTAS 1,8,0.6,0.593,0
+Chatham-Kent,chatham-kent,2015,CTAS 2,12,0.8,0.831,1
+Chatham-Kent,chatham-kent,2015,CTAS 3,15,0.9,0.8774,0
+Chatham-Kent,chatham-kent,2015,CTAS 4,30,0.95,0.993,1
+Chatham-Kent,chatham-kent,2015,CTAS 5,30,0.95,0.9929,1
+Chatham-Kent,chatham-kent,2015,SCA,6,0.45,0.4533,1
+Chatham-Kent,chatham-kent,2016,CTAS 1,8,0.6,0.66,1
+Chatham-Kent,chatham-kent,2016,CTAS 2,12,0.8,0.81,1
+Chatham-Kent,chatham-kent,2016,CTAS 3,15,0.9,0.77,0
+Chatham-Kent,chatham-kent,2016,CTAS 4,30,0.95,0.99,1
+Chatham-Kent,chatham-kent,2016,CTAS 5,30,0.95,0.99,1
+Chatham-Kent,chatham-kent,2016,SCA,6,0.45,0.48,1
+Chatham-Kent,chatham-kent,2017,CTAS 1,8,0.6,0.6649,1
+Chatham-Kent,chatham-kent,2017,CTAS 2,12,0.8,0.8239,1
+Chatham-Kent,chatham-kent,2017,CTAS 3,30,0.8,0.9965,1
+Chatham-Kent,chatham-kent,2017,CTAS 4,30,0.9,0.9946,1
+Chatham-Kent,chatham-kent,2017,CTAS 5,60,0.9,0.9995,1
+Chatham-Kent,chatham-kent,2017,SCA,6,0.55,0.4735,0
+Chatham-Kent,chatham-kent,2018,CTAS 1,8,0.6,0.6716,1
+Chatham-Kent,chatham-kent,2018,CTAS 2,12,0.8,0.8208,1
+Chatham-Kent,chatham-kent,2018,CTAS 3,30,0.8,0.9961,1
+Chatham-Kent,chatham-kent,2018,CTAS 4,30,0.8,0.9979,1
+Chatham-Kent,chatham-kent,2018,CTAS 5,60,0.9,1,1
+Chatham-Kent,chatham-kent,2018,SCA,6,0.55,0.5132,0
+Chatham-Kent,chatham-kent,2019,CTAS 1,8,0.6,0.7698,1
+Chatham-Kent,chatham-kent,2019,CTAS 2,12,0.8,0.8612,1
+Chatham-Kent,chatham-kent,2019,CTAS 3,30,0.8,0.9981,1
+Chatham-Kent,chatham-kent,2019,CTAS 4,30,0.8,1,1
+Chatham-Kent,chatham-kent,2019,CTAS 5,60,0.9,1,1
+Chatham-Kent,chatham-kent,2019,SCA,6,0.55,0.6552,1
+Chatham-Kent,chatham-kent,2020,CTAS 1,8,0.6,0.738,1
+Chatham-Kent,chatham-kent,2020,CTAS 2,12,0.8,0.8384,1
+Chatham-Kent,chatham-kent,2020,CTAS 3,30,0.8,0.9988,1
+Chatham-Kent,chatham-kent,2020,CTAS 4,30,0.8,0.9957,1
+Chatham-Kent,chatham-kent,2020,CTAS 5,60,0.9,0.9976,1
+Chatham-Kent,chatham-kent,2020,SCA,6,0.55,0.506,0
+Chatham-Kent,chatham-kent,2021,CTAS 1,8,0.6,0.6952,1
+Chatham-Kent,chatham-kent,2021,CTAS 2,12,0.8,0.8508,1
+Chatham-Kent,chatham-kent,2021,CTAS 3,30,0.8,0.9979,1
+Chatham-Kent,chatham-kent,2021,CTAS 4,30,0.8,0.9945,1
+Chatham-Kent,chatham-kent,2021,CTAS 5,60,0.9,0.9993,1
+Chatham-Kent,chatham-kent,2021,SCA,6,0.55,0.5278,0
+Chatham-Kent,chatham-kent,2022,CTAS 1,8,0.6,0.7241,1
+Chatham-Kent,chatham-kent,2022,CTAS 2,12,0.8,0.8281,1
+Chatham-Kent,chatham-kent,2022,CTAS 3,15,0.8,0.9933,1
+Chatham-Kent,chatham-kent,2022,CTAS 4,30,0.8,0.9907,1
+Chatham-Kent,chatham-kent,2022,CTAS 5,60,0.9,0.9982,1
+Chatham-Kent,chatham-kent,2022,SCA,6,0.55,0.5732,1
+Chatham-Kent,chatham-kent,2023,CTAS 1,8,0.6,,
+Chatham-Kent,chatham-kent,2023,CTAS 2,12,0.8,,
+Chatham-Kent,chatham-kent,2023,CTAS 3,15,0.8,,
+Chatham-Kent,chatham-kent,2023,CTAS 4,30,0.8,,
+Chatham-Kent,chatham-kent,2023,CTAS 5,60,0.9,,
+Chatham-Kent,chatham-kent,2023,SCA,6,0.55,,
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2013,CTAS 1,8,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2013,CTAS 2,10,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2013,CTAS 3,15,0.75,0.993,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2013,CTAS 4,20,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2013,CTAS 5,25,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2013,SCA,6,0.9,,
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2014,CTAS 1,8,0.75,0.6667,0
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2014,CTAS 2,10,0.75,0.8714,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2014,CTAS 3,15,0.75,0.9032,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2014,CTAS 4,20,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2014,CTAS 5,25,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2014,SCA,6,0.9,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2015,CTAS 1,8,0.75,0.8333,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2015,CTAS 2,10,0.75,0.9082,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2015,CTAS 3,15,0.75,0.9489,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2015,CTAS 4,20,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2015,CTAS 5,25,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2015,SCA,6,0.9,,
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2016,CTAS 1,8,0.5,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2016,CTAS 2,10,0.75,0.846,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2016,CTAS 3,15,0.75,0.973,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2016,CTAS 4,20,0.8,0.973,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2016,CTAS 5,25,0.85,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2016,SCA,6,0.5,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2017,CTAS 1,8,0.5,0.75,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2017,CTAS 2,10,0.7,0.9167,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2017,CTAS 3,15,0.75,0.939,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2017,CTAS 4,20,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2017,CTAS 5,25,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2017,SCA,6,0.5,0.5,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2018,CTAS 1,8,0.5,0.83,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2018,CTAS 2,10,0.7,0.89,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2018,CTAS 3,15,0.75,0.92,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2018,CTAS 4,20,0.75,0.97,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2018,CTAS 5,25,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2018,SCA,6,0.5,0.8,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2019,CTAS 1,8,0.5,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2019,CTAS 2,10,0.75,0.83,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2019,CTAS 3,15,0.75,0.89,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2019,CTAS 4,20,0.75,0.93,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2019,CTAS 5,25,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2019,SCA,6,0.5,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2020,CTAS 1,8,0.5,0.2,0
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2020,CTAS 2,10,0.75,0.35,0
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2020,CTAS 3,15,0.75,0.75,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2020,CTAS 4,20,0.75,0.85,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2020,CTAS 5,25,0.75,0.98,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2020,SCA,6,0.5,0.5,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2021,CTAS 1,8,0.5,0.33,0
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2021,CTAS 2,10,0.75,0.4,0
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2021,CTAS 3,15,0.75,0.55,0
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2021,CTAS 4,20,0.75,0.86,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2021,CTAS 5,25,0.75,1,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2021,SCA,6,0.5,0.4,0
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2022,CTAS 1,8,0.3,0.35,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2022,CTAS 2,10,0.3,0.3172,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2022,CTAS 3,15,0.6,0.6158,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2022,CTAS 4,20,0.85,0.8414,0
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2022,CTAS 5,25,0.9,0.9474,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2022,SCA,6,0.3,0.3636,1
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2023,CTAS 1,8,0.3,,
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2023,CTAS 2,10,0.3,,
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2023,CTAS 3,15,0.6,,
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2023,CTAS 4,20,0.85,,
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2023,CTAS 5,25,0.9,,
+Chippewas of Rama First Nation,chippewas-of-rama-first-nation,2023,SCA,6,0.3,,
+Cochrane,cochrane,2013,CTAS 1,8,0.6,0.721,1
+Cochrane,cochrane,2013,CTAS 2,10,0.75,0.826,1
+Cochrane,cochrane,2013,CTAS 3,15,0.75,0.896,1
+Cochrane,cochrane,2013,CTAS 4,20,0.75,0.946,1
+Cochrane,cochrane,2013,CTAS 5,30,0.75,0.98,1
+Cochrane,cochrane,2013,SCA,6,0.5,0.409,0
+Cochrane,cochrane,2014,CTAS 1,8,0.6,0.75,1
+Cochrane,cochrane,2014,CTAS 2,10,0.75,0.7986,1
+Cochrane,cochrane,2014,CTAS 3,15,0.75,0.878,1
+Cochrane,cochrane,2014,CTAS 4,20,0.75,0.9444,1
+Cochrane,cochrane,2014,CTAS 5,30,0.75,0.9519,1
+Cochrane,cochrane,2014,SCA,6,0.5,0.5686,1
+Cochrane,cochrane,2015,CTAS 1,8,0.6,0.7188,1
+Cochrane,cochrane,2015,CTAS 2,10,0.75,0.7869,1
+Cochrane,cochrane,2015,CTAS 3,15,0.75,0.8899,1
+Cochrane,cochrane,2015,CTAS 4,20,0.75,0.9477,1
+Cochrane,cochrane,2015,CTAS 5,30,0.75,0.9663,1
+Cochrane,cochrane,2015,SCA,6,0.5,0.5577,1
+Cochrane,cochrane,2016,CTAS 1,8,0.6,0.689,1
+Cochrane,cochrane,2016,CTAS 2,10,0.75,0.8,1
+Cochrane,cochrane,2016,CTAS 3,15,0.75,0.864,1
+Cochrane,cochrane,2016,CTAS 4,20,0.75,0.74,0
+Cochrane,cochrane,2016,CTAS 5,30,0.75,0.719,0
+Cochrane,cochrane,2016,SCA,6,0.5,0.47,0
+Cochrane,cochrane,2017,CTAS 1,8,0.6,0.7165,1
+Cochrane,cochrane,2017,CTAS 2,10,0.75,0.7942,1
+Cochrane,cochrane,2017,CTAS 3,15,0.75,0.9125,1
+Cochrane,cochrane,2017,CTAS 4,20,0.75,0.939,1
+Cochrane,cochrane,2017,CTAS 5,30,0.75,0.9727,1
+Cochrane,cochrane,2017,SCA,6,0.5,0.5806,1
+Cochrane,cochrane,2018,CTAS 1,8,0.6,0.7163,1
+Cochrane,cochrane,2018,CTAS 2,10,0.75,0.8326,1
+Cochrane,cochrane,2018,CTAS 3,15,0.75,0.8818,1
+Cochrane,cochrane,2018,CTAS 4,20,0.75,0.943,1
+Cochrane,cochrane,2018,CTAS 5,30,0.75,0.9751,1
+Cochrane,cochrane,2018,SCA,6,0.5,0.569,1
+Cochrane,cochrane,2019,CTAS 1,8,0.6,0.7455,1
+Cochrane,cochrane,2019,CTAS 2,10,0.75,0.8261,1
+Cochrane,cochrane,2019,CTAS 3,15,0.75,0.8898,1
+Cochrane,cochrane,2019,CTAS 4,20,0.75,0.9292,1
+Cochrane,cochrane,2019,CTAS 5,30,0.75,0.9831,1
+Cochrane,cochrane,2019,SCA,6,0.5,0.5529,1
+Cochrane,cochrane,2020,CTAS 1,8,0.6,0.7188,1
+Cochrane,cochrane,2020,CTAS 2,10,0.75,0.8123,1
+Cochrane,cochrane,2020,CTAS 3,15,0.75,0.8846,1
+Cochrane,cochrane,2020,CTAS 4,20,0.75,0.9281,1
+Cochrane,cochrane,2020,CTAS 5,30,0.75,0.9505,1
+Cochrane,cochrane,2020,SCA,6,0.5,0.5244,1
+Cochrane,cochrane,2021,CTAS 1,8,0.6,0.7969,1
+Cochrane,cochrane,2021,CTAS 2,10,0.75,0.7937,1
+Cochrane,cochrane,2021,CTAS 3,15,0.75,0.9096,1
+Cochrane,cochrane,2021,CTAS 4,20,0.75,0.9518,1
+Cochrane,cochrane,2021,CTAS 5,30,0.75,0.9807,1
+Cochrane,cochrane,2021,SCA,6,0.5,0.6094,1
+Cochrane,cochrane,2022,CTAS 1,8,0.6,0.7413,1
+Cochrane,cochrane,2022,CTAS 2,10,0.75,0.7937,1
+Cochrane,cochrane,2022,CTAS 3,15,0.75,0.9039,1
+Cochrane,cochrane,2022,CTAS 4,20,0.75,0.9514,1
+Cochrane,cochrane,2022,CTAS 5,30,0.75,0.9748,1
+Cochrane,cochrane,2022,SCA,6,0.5,0.6102,1
+Cochrane,cochrane,2023,CTAS 1,8,0.6,,
+Cochrane,cochrane,2023,CTAS 2,10,0.75,,
+Cochrane,cochrane,2023,CTAS 3,15,0.75,,
+Cochrane,cochrane,2023,CTAS 4,20,0.75,,
+Cochrane,cochrane,2023,CTAS 5,30,0.75,,
+Cochrane,cochrane,2023,SCA,6,0.5,,
+Cornwall,cornwall,2013,CTAS 1,8,0.68,0.64,0
+Cornwall,cornwall,2013,CTAS 2,10,0.65,0.74,1
+Cornwall,cornwall,2013,CTAS 3,10,0.65,0.71,1
+Cornwall,cornwall,2013,CTAS 4,10,0.65,0.74,1
+Cornwall,cornwall,2013,CTAS 5,10,0.65,0.78,1
+Cornwall,cornwall,2013,SCA,6,0.55,0.49,0
+Cornwall,cornwall,2014,CTAS 1,8,0.68,0.6,0
+Cornwall,cornwall,2014,CTAS 2,10,0.65,0.67,1
+Cornwall,cornwall,2014,CTAS 3,10,0.65,0.66,1
+Cornwall,cornwall,2014,CTAS 4,10,0.65,0.65,1
+Cornwall,cornwall,2014,CTAS 5,10,0.65,0.72,1
+Cornwall,cornwall,2014,SCA,6,0.55,0.43,0
+Cornwall,cornwall,2015,CTAS 1,8,0.68,0.62,0
+Cornwall,cornwall,2015,CTAS 2,10,0.65,0.67,1
+Cornwall,cornwall,2015,CTAS 3,10,0.65,0.64,0
+Cornwall,cornwall,2015,CTAS 4,10,0.65,0.65,1
+Cornwall,cornwall,2015,CTAS 5,10,0.65,0.59,0
+Cornwall,cornwall,2015,SCA,6,0.55,0.41,0
+Cornwall,cornwall,2016,CTAS 1,8,0.68,0.59,0
+Cornwall,cornwall,2016,CTAS 2,10,0.65,0.67,1
+Cornwall,cornwall,2016,CTAS 3,10,0.65,0.65,1
+Cornwall,cornwall,2016,CTAS 4,10,0.65,0.63,0
+Cornwall,cornwall,2016,CTAS 5,10,0.65,0.66,1
+Cornwall,cornwall,2016,SCA,6,0.55,0.53,0
+Cornwall,cornwall,2017,CTAS 1,8,0.68,0.59,0
+Cornwall,cornwall,2017,CTAS 2,10,0.65,0.71,1
+Cornwall,cornwall,2017,CTAS 3,10,0.65,0.67,1
+Cornwall,cornwall,2017,CTAS 4,10,0.65,0.66,1
+Cornwall,cornwall,2017,CTAS 5,10,0.65,0.73,1
+Cornwall,cornwall,2017,SCA,6,0.55,0.46,0
+Cornwall,cornwall,2018,CTAS 1,8,0.68,0.53,0
+Cornwall,cornwall,2018,CTAS 2,10,0.65,0.68,1
+Cornwall,cornwall,2018,CTAS 3,10,0.65,0.65,1
+Cornwall,cornwall,2018,CTAS 4,10,0.65,0.65,1
+Cornwall,cornwall,2018,CTAS 5,10,0.65,0.58,0
+Cornwall,cornwall,2018,SCA,6,0.55,0.44,0
+Cornwall,cornwall,2019,CTAS 1,8,0.68,0.55,0
+Cornwall,cornwall,2019,CTAS 2,10,0.65,0.63,0
+Cornwall,cornwall,2019,CTAS 3,10,0.65,0.59,0
+Cornwall,cornwall,2019,CTAS 4,10,0.65,0.56,0
+Cornwall,cornwall,2019,CTAS 5,10,0.65,0.53,0
+Cornwall,cornwall,2019,SCA,6,0.55,0.45,0
+Cornwall,cornwall,2020,CTAS 1,8,0.5,0.54,1
+Cornwall,cornwall,2020,CTAS 2,10,0.6,0.64,1
+Cornwall,cornwall,2020,CTAS 3,15,0.75,0.8,1
+Cornwall,cornwall,2020,CTAS 4,30,0.9,0.95,1
+Cornwall,cornwall,2020,CTAS 5,30,0.9,0.92,1
+Cornwall,cornwall,2020,SCA,6,0.3,0.43,1
+Cornwall,cornwall,2021,CTAS 1,8,0.5,0.5344,1
+Cornwall,cornwall,2021,CTAS 2,10,0.6,0.5863,0
+Cornwall,cornwall,2021,CTAS 3,15,0.75,0.7725,1
+Cornwall,cornwall,2021,CTAS 4,30,0.9,0.9371,1
+Cornwall,cornwall,2021,CTAS 5,30,0.9,0.9376,1
+Cornwall,cornwall,2021,SCA,6,0.3,0.434,1
+Cornwall,cornwall,2022,CTAS 1,8,0.5,0.5508,1
+Cornwall,cornwall,2022,CTAS 2,10,0.6,0.6154,1
+Cornwall,cornwall,2022,CTAS 3,15,0.75,0.7788,1
+Cornwall,cornwall,2022,CTAS 4,30,0.9,0.9403,1
+Cornwall,cornwall,2022,CTAS 5,30,0.9,0.9115,1
+Cornwall,cornwall,2022,SCA,6,0.3,0.1852,0
+Cornwall,cornwall,2023,CTAS 1,8,0.5,,
+Cornwall,cornwall,2023,CTAS 2,10,0.6,,
+Cornwall,cornwall,2023,CTAS 3,15,0.75,,
+Cornwall,cornwall,2023,CTAS 4,30,0.9,,
+Cornwall,cornwall,2023,CTAS 5,30,0.9,,
+Cornwall,cornwall,2023,SCA,6,0.3,,
+Dufferin,dufferin,2013,CTAS 1,8,0.6,0.7,1
+Dufferin,dufferin,2013,CTAS 2,15,0.9,0.918,1
+Dufferin,dufferin,2013,CTAS 3,30,0.9,0.997,1
+Dufferin,dufferin,2013,CTAS 4,30,0.9,0.998,1
+Dufferin,dufferin,2013,CTAS 5,30,0.9,0.9905,1
+Dufferin,dufferin,2013,SCA,6,0.35,0.5,1
+Dufferin,dufferin,2014,CTAS 1,8,0.6,0.6765,1
+Dufferin,dufferin,2014,CTAS 2,15,0.9,0.9147,1
+Dufferin,dufferin,2014,CTAS 3,30,0.9,0.9953,1
+Dufferin,dufferin,2014,CTAS 4,30,0.9,0.9899,1
+Dufferin,dufferin,2014,CTAS 5,30,0.9,1,1
+Dufferin,dufferin,2014,SCA,6,0.35,0.4074,1
+Dufferin,dufferin,2015,CTAS 1,8,0.6,0.6667,1
+Dufferin,dufferin,2015,CTAS 2,15,0.9,0.9519,1
+Dufferin,dufferin,2015,CTAS 3,30,0.9,0.9994,1
+Dufferin,dufferin,2015,CTAS 4,30,0.9,0.9919,1
+Dufferin,dufferin,2015,CTAS 5,30,0.9,0.9966,1
+Dufferin,dufferin,2015,SCA,6,0.35,0.25,0
+Dufferin,dufferin,2016,CTAS 1,8,0.6,0.6,1
+Dufferin,dufferin,2016,CTAS 2,15,0.9,0.934,1
+Dufferin,dufferin,2016,CTAS 3,30,0.9,0.996,1
+Dufferin,dufferin,2016,CTAS 4,30,0.9,0.996,1
+Dufferin,dufferin,2016,CTAS 5,30,0.9,0.985,1
+Dufferin,dufferin,2016,SCA,6,0.25,0.368,1
+Dufferin,dufferin,2017,CTAS 1,8,0.6,0.7818,1
+Dufferin,dufferin,2017,CTAS 2,15,0.9,0.9137,1
+Dufferin,dufferin,2017,CTAS 3,30,0.9,0.9919,1
+Dufferin,dufferin,2017,CTAS 4,30,0.9,0.9962,1
+Dufferin,dufferin,2017,CTAS 5,30,0.9,0.9864,1
+Dufferin,dufferin,2017,SCA,6,0.25,0.56,1
+Dufferin,dufferin,2018,CTAS 1,8,0.6,0.7903,1
+Dufferin,dufferin,2018,CTAS 2,15,0.9,0.9135,1
+Dufferin,dufferin,2018,CTAS 3,30,0.9,0.9959,1
+Dufferin,dufferin,2018,CTAS 4,30,0.9,1,1
+Dufferin,dufferin,2018,CTAS 5,30,0.9,0.9953,1
+Dufferin,dufferin,2018,SCA,6,0.25,0.619,1
+Dufferin,dufferin,2019,CTAS 1,8,0.6,0.7927,1
+Dufferin,dufferin,2019,CTAS 2,15,0.9,0.929,1
+Dufferin,dufferin,2019,CTAS 3,30,0.9,0.9953,1
+Dufferin,dufferin,2019,CTAS 4,30,0.9,1,1
+Dufferin,dufferin,2019,CTAS 5,30,0.9,0.9848,1
+Dufferin,dufferin,2019,SCA,6,0.25,0.5714,1
+Dufferin,dufferin,2020,CTAS 1,8,0.6,0.6479,1
+Dufferin,dufferin,2020,CTAS 2,15,0.8,0.9035,1
+Dufferin,dufferin,2020,CTAS 3,30,0.9,0.9915,1
+Dufferin,dufferin,2020,CTAS 4,30,0.9,0.9908,1
+Dufferin,dufferin,2020,CTAS 5,30,0.9,0.9947,1
+Dufferin,dufferin,2020,SCA,6,0.25,0.5,1
+Dufferin,dufferin,2021,CTAS 1,8,0.6,0.6866,1
+Dufferin,dufferin,2021,CTAS 2,15,0.8,0.903,1
+Dufferin,dufferin,2021,CTAS 3,30,0.9,0.993,1
+Dufferin,dufferin,2021,CTAS 4,30,0.9,0.9931,1
+Dufferin,dufferin,2021,CTAS 5,30,0.9,0.993,1
+Dufferin,dufferin,2021,SCA,6,0.25,0.5,1
+Dufferin,dufferin,2022,CTAS 1,8,0.6,0.6543,1
+Dufferin,dufferin,2022,CTAS 2,15,0.8,0.8928,1
+Dufferin,dufferin,2022,CTAS 3,30,0.9,0.9898,1
+Dufferin,dufferin,2022,CTAS 4,30,0.9,0.9893,1
+Dufferin,dufferin,2022,CTAS 5,30,0.9,0.9974,1
+Dufferin,dufferin,2022,SCA,6,0.25,0.4211,1
+Dufferin,dufferin,2023,CTAS 1,8,0.6,,
+Dufferin,dufferin,2023,CTAS 2,15,0.8,,
+Dufferin,dufferin,2023,CTAS 3,30,0.9,,
+Dufferin,dufferin,2023,CTAS 4,30,0.9,,
+Dufferin,dufferin,2023,CTAS 5,30,0.9,,
+Dufferin,dufferin,2023,SCA,6,0.25,,
+Durham,durham,2013,CTAS 1,8,0.75,0.777,1
+Durham,durham,2013,CTAS 2,10,0.75,0.914,1
+Durham,durham,2013,CTAS 3,15,0.75,0.971,1
+Durham,durham,2013,CTAS 4,20,0.75,0.994,1
+Durham,durham,2013,CTAS 5,25,0.75,0.996,1
+Durham,durham,2013,SCA,6,0.6,0.614,1
+Durham,durham,2014,CTAS 1,8,0.75,0.765,1
+Durham,durham,2014,CTAS 2,10,0.75,0.8898,1
+Durham,durham,2014,CTAS 3,15,0.75,0.954,1
+Durham,durham,2014,CTAS 4,20,0.75,0.9879,1
+Durham,durham,2014,CTAS 5,25,0.75,0.9946,1
+Durham,durham,2014,SCA,6,0.6,0.6322,1
+Durham,durham,2015,CTAS 1,8,0.75,0.7862,1
+Durham,durham,2015,CTAS 2,10,0.75,0.8846,1
+Durham,durham,2015,CTAS 3,15,0.75,0.9538,1
+Durham,durham,2015,CTAS 4,20,0.75,0.9837,1
+Durham,durham,2015,CTAS 5,25,0.75,0.9936,1
+Durham,durham,2015,SCA,6,0.6,0.6655,1
+Durham,durham,2016,CTAS 1,8,0.75,0.772,1
+Durham,durham,2016,CTAS 2,10,0.75,0.884,1
+Durham,durham,2016,CTAS 3,15,0.75,0.951,1
+Durham,durham,2016,CTAS 4,20,0.75,0.986,1
+Durham,durham,2016,CTAS 5,25,0.75,0.992,1
+Durham,durham,2016,SCA,6,0.6,0.64,1
+Durham,durham,2017,CTAS 1,8,0.75,0.8413,1
+Durham,durham,2017,CTAS 2,10,0.75,0.8867,1
+Durham,durham,2017,CTAS 3,15,0.75,0.9518,1
+Durham,durham,2017,CTAS 4,20,0.75,0.9839,1
+Durham,durham,2017,CTAS 5,25,0.75,0.9902,1
+Durham,durham,2017,SCA,6,0.6,0.6412,1
+Durham,durham,2018,CTAS 1,8,0.75,0.8182,1
+Durham,durham,2018,CTAS 2,10,0.75,0.877,1
+Durham,durham,2018,CTAS 3,15,0.75,0.9483,1
+Durham,durham,2018,CTAS 4,20,0.75,0.9793,1
+Durham,durham,2018,CTAS 5,25,0.75,0.9898,1
+Durham,durham,2018,SCA,6,0.6,0.6341,1
+Durham,durham,2019,CTAS 1,8,0.75,0.8148,1
+Durham,durham,2019,CTAS 2,10,0.75,0.856,1
+Durham,durham,2019,CTAS 3,15,0.75,0.9433,1
+Durham,durham,2019,CTAS 4,20,0.75,0.9747,1
+Durham,durham,2019,CTAS 5,25,0.75,0.9884,1
+Durham,durham,2019,SCA,6,0.6,0.5773,0
+Durham,durham,2020,CTAS 1,8,0.75,0.7907,1
+Durham,durham,2020,CTAS 2,10,0.75,0.879,1
+Durham,durham,2020,CTAS 3,15,0.75,0.951,1
+Durham,durham,2020,CTAS 4,20,0.75,0.9834,1
+Durham,durham,2020,CTAS 5,25,0.75,0.9918,1
+Durham,durham,2020,SCA,6,0.6,0.6297,1
+Durham,durham,2021,CTAS 1,8,0.75,0.7478,0
+Durham,durham,2021,CTAS 2,10,0.75,0.8144,1
+Durham,durham,2021,CTAS 3,15,0.75,0.9309,1
+Durham,durham,2021,CTAS 4,20,0.75,0.9707,1
+Durham,durham,2021,CTAS 5,25,0.75,0.9814,1
+Durham,durham,2021,SCA,6,0.6,0.546,0
+Durham,durham,2022,CTAS 1,8,0.75,0.6366,0
+Durham,durham,2022,CTAS 2,10,0.75,0.7198,0
+Durham,durham,2022,CTAS 3,15,0.75,0.8761,1
+Durham,durham,2022,CTAS 4,20,0.75,0.9353,1
+Durham,durham,2022,CTAS 5,25,0.75,0.962,1
+Durham,durham,2022,SCA,6,0.6,0.448,0
+Durham,durham,2023,CTAS 1,8,0.75,,
+Durham,durham,2023,CTAS 2,10,0.75,,
+Durham,durham,2023,CTAS 3,15,0.75,,
+Durham,durham,2023,CTAS 4,20,0.75,,
+Durham,durham,2023,CTAS 5,25,0.75,,
+Durham,durham,2023,SCA,6,0.6,,
+Elgin,elgin,2013,CTAS 1,8,0.6,0.761,1
+Elgin,elgin,2013,CTAS 2,10,0.75,0.827,1
+Elgin,elgin,2013,CTAS 3,14,0.85,0.909,1
+Elgin,elgin,2013,CTAS 4,20,0.9,0.969,1
+Elgin,elgin,2013,CTAS 5,20,0.9,0.98,1
+Elgin,elgin,2013,SCA,6,0.45,0.638,1
+Elgin,elgin,2014,CTAS 1,8,0.6,0.67,1
+Elgin,elgin,2014,CTAS 2,10,0.75,0.84,1
+Elgin,elgin,2014,CTAS 3,14,0.85,0.91,1
+Elgin,elgin,2014,CTAS 4,20,0.9,0.96,1
+Elgin,elgin,2014,CTAS 5,20,0.9,0.96,1
+Elgin,elgin,2014,SCA,6,0.45,0.49,1
+Elgin,elgin,2015,CTAS 1,8,0.6,0.74,1
+Elgin,elgin,2015,CTAS 2,10,0.75,0.82,1
+Elgin,elgin,2015,CTAS 3,14,0.85,0.92,1
+Elgin,elgin,2015,CTAS 4,20,0.9,0.98,1
+Elgin,elgin,2015,CTAS 5,20,0.9,0.98,1
+Elgin,elgin,2015,SCA,6,0.45,0.6,1
+Elgin,elgin,2016,CTAS 1,8,0.6,0.69,1
+Elgin,elgin,2016,CTAS 2,10,0.75,0.79,1
+Elgin,elgin,2016,CTAS 3,14,0.85,0.94,1
+Elgin,elgin,2016,CTAS 4,20,0.9,0.98,1
+Elgin,elgin,2016,CTAS 5,20,0.9,0.97,1
+Elgin,elgin,2016,SCA,6,0.45,0.68,1
+Elgin,elgin,2017,CTAS 1,8,0.6,0.67,1
+Elgin,elgin,2017,CTAS 2,10,0.75,0.8,1
+Elgin,elgin,2017,CTAS 3,14,0.85,0.91,1
+Elgin,elgin,2017,CTAS 4,20,0.9,0.98,1
+Elgin,elgin,2017,CTAS 5,20,0.9,0.98,1
+Elgin,elgin,2017,SCA,6,0.45,0.54,1
+Elgin,elgin,2018,CTAS 1,8,0.6,0.675,1
+Elgin,elgin,2018,CTAS 2,10,0.75,0.8139,1
+Elgin,elgin,2018,CTAS 3,14,0.85,0.9065,1
+Elgin,elgin,2018,CTAS 4,20,0.9,0.9641,1
+Elgin,elgin,2018,CTAS 5,20,0.9,0.9643,1
+Elgin,elgin,2018,SCA,6,0.45,0.5775,1
+Elgin,elgin,2019,CTAS 1,8,0.6,0.6885,1
+Elgin,elgin,2019,CTAS 2,10,0.75,0.804,1
+Elgin,elgin,2019,CTAS 3,14,0.85,0.9039,1
+Elgin,elgin,2019,CTAS 4,20,0.9,0.9688,1
+Elgin,elgin,2019,CTAS 5,20,0.9,0.9777,1
+Elgin,elgin,2019,SCA,6,0.45,0.654,1
+Elgin,elgin,2020,CTAS 1,8,0.6,0.7126,1
+Elgin,elgin,2020,CTAS 2,10,0.75,0.7895,1
+Elgin,elgin,2020,CTAS 3,14,0.95,0.8978,0
+Elgin,elgin,2020,CTAS 4,20,0.9,0.9623,1
+Elgin,elgin,2020,CTAS 5,20,0.9,0.965,1
+Elgin,elgin,2020,SCA,6,0.45,0.629,1
+Elgin,elgin,2021,CTAS 1,8,0.6,0.6557,1
+Elgin,elgin,2021,CTAS 2,10,0.75,0.8038,1
+Elgin,elgin,2021,CTAS 3,14,0.85,0.9103,1
+Elgin,elgin,2021,CTAS 4,20,0.9,0.9702,1
+Elgin,elgin,2021,CTAS 5,20,0.9,0.9698,1
+Elgin,elgin,2021,SCA,6,0.45,0.4645,1
+Elgin,elgin,2022,CTAS 1,8,0.6,0.6991,1
+Elgin,elgin,2022,CTAS 2,10,0.75,0.7741,1
+Elgin,elgin,2022,CTAS 3,14,0.85,0.8985,1
+Elgin,elgin,2022,CTAS 4,20,0.9,0.9641,1
+Elgin,elgin,2022,CTAS 5,20,0.9,0.9597,1
+Elgin,elgin,2022,SCA,6,0.45,0.5897,1
+Elgin,elgin,2023,CTAS 1,8,0.6,,
+Elgin,elgin,2023,CTAS 2,10,0.75,,
+Elgin,elgin,2023,CTAS 3,14,0.85,,
+Elgin,elgin,2023,CTAS 4,20,0.9,,
+Elgin,elgin,2023,CTAS 5,20,0.9,,
+Elgin,elgin,2023,SCA,6,0.45,,
+Essex,essex,2013,CTAS 1,8,0.75,0.8,1
+Essex,essex,2013,CTAS 2,10,0.9,0.894,0
+Essex,essex,2013,CTAS 3,12,0.9,0.952,1
+Essex,essex,2013,CTAS 4,14,0.9,0.978,1
+Essex,essex,2013,CTAS 5,14,0.9,0.974,1
+Essex,essex,2013,SCA,6,0.55,0.51,0
+Essex,essex,2014,CTAS 1,8,0.75,0.7658,1
+Essex,essex,2014,CTAS 2,10,0.9,0.8636,0
+Essex,essex,2014,CTAS 3,12,0.9,0.8786,0
+Essex,essex,2014,CTAS 4,14,0.9,0.9222,1
+Essex,essex,2014,CTAS 5,14,0.9,0.925,1
+Essex,essex,2014,SCA,6,0.55,0.5847,1
+Essex,essex,2015,CTAS 1,8,0.75,0.75,1
+Essex,essex,2015,CTAS 2,10,0.9,0.86,0
+Essex,essex,2015,CTAS 3,12,0.9,0.87,0
+Essex,essex,2015,CTAS 4,14,0.9,0.92,1
+Essex,essex,2015,CTAS 5,14,0.9,0.91,1
+Essex,essex,2015,SCA,6,0.55,0.54,0
+Essex,essex,2016,CTAS 1,8,0.75,0.777,1
+Essex,essex,2016,CTAS 2,10,0.9,0.835,0
+Essex,essex,2016,CTAS 3,12,0.9,0.863,0
+Essex,essex,2016,CTAS 4,14,0.9,0.906,1
+Essex,essex,2016,CTAS 5,14,0.9,0.895,0
+Essex,essex,2016,SCA,6,0.55,0.621,1
+Essex,essex,2017,CTAS 1,8,0.75,0.75,1
+Essex,essex,2017,CTAS 2,10,0.9,0.84,0
+Essex,essex,2017,CTAS 3,12,0.9,0.87,0
+Essex,essex,2017,CTAS 4,14,0.9,0.91,1
+Essex,essex,2017,CTAS 5,14,0.9,0.9,1
+Essex,essex,2017,SCA,6,0.55,0.59,1
+Essex,essex,2018,CTAS 1,8,0.75,0.8023,1
+Essex,essex,2018,CTAS 2,10,0.9,0.8572,0
+Essex,essex,2018,CTAS 3,12,0.9,0.8683,0
+Essex,essex,2018,CTAS 4,14,0.9,0.9006,1
+Essex,essex,2018,CTAS 5,14,0.9,0.9011,1
+Essex,essex,2018,SCA,6,0.55,0.6314,1
+Essex,essex,2019,CTAS 1,8,0.75,0.7681,1
+Essex,essex,2019,CTAS 2,10,0.9,0.8512,0
+Essex,essex,2019,CTAS 3,12,0.9,0.8633,0
+Essex,essex,2019,CTAS 4,14,0.9,0.9063,1
+Essex,essex,2019,CTAS 5,14,0.9,0.8913,0
+Essex,essex,2019,SCA,6,0.55,0.5981,1
+Essex,essex,2020,CTAS 1,8,0.75,0.7489,0
+Essex,essex,2020,CTAS 2,10,0.9,0.8258,0
+Essex,essex,2020,CTAS 3,12,0.9,0.8499,0
+Essex,essex,2020,CTAS 4,14,0.9,0.8961,0
+Essex,essex,2020,CTAS 5,14,0.9,0.8822,0
+Essex,essex,2020,SCA,6,0.55,0.5319,0
+Essex,essex,2021,CTAS 1,8,0.75,0.68,0
+Essex,essex,2021,CTAS 2,10,0.9,0.79,0
+Essex,essex,2021,CTAS 3,12,0.9,0.83,0
+Essex,essex,2021,CTAS 4,14,0.9,0.87,0
+Essex,essex,2021,CTAS 5,14,0.9,0.85,0
+Essex,essex,2021,SCA,6,0.55,0.48,0
+Essex,essex,2022,CTAS 1,8,0.75,0.6892,0
+Essex,essex,2022,CTAS 2,10,0.9,0.7683,0
+Essex,essex,2022,CTAS 3,12,0.9,0.7966,0
+Essex,essex,2022,CTAS 4,14,0.9,0.8557,0
+Essex,essex,2022,CTAS 5,14,0.9,0.8241,0
+Essex,essex,2022,SCA,6,0.55,0.5122,0
+Essex,essex,2023,CTAS 1,8,0.75,,
+Essex,essex,2023,CTAS 2,10,0.9,,
+Essex,essex,2023,CTAS 3,12,0.9,,
+Essex,essex,2023,CTAS 4,14,0.9,,
+Essex,essex,2023,CTAS 5,14,0.9,,
+Essex,essex,2023,SCA,6,0.55,,
+Frontenac,frontenac,2013,CTAS 1,8,0.68,0.725,1
+Frontenac,frontenac,2013,CTAS 2,10,0.65,0.835,1
+Frontenac,frontenac,2013,CTAS 3,10,0.65,0.8337,1
+Frontenac,frontenac,2013,CTAS 4,10,0.65,0.871,1
+Frontenac,frontenac,2013,CTAS 5,10,0.65,0.8566,1
+Frontenac,frontenac,2013,SCA,6,0.48,0.584,1
+Frontenac,frontenac,2014,CTAS 1,8,0.68,0.7107,1
+Frontenac,frontenac,2014,CTAS 2,10,0.65,0.8108,1
+Frontenac,frontenac,2014,CTAS 3,10,0.65,0.7946,1
+Frontenac,frontenac,2014,CTAS 4,10,0.65,0.7902,1
+Frontenac,frontenac,2014,CTAS 5,10,0.65,0.7878,1
+Frontenac,frontenac,2014,SCA,6,0.48,0.5192,1
+Frontenac,frontenac,2015,CTAS 1,8,0.68,0.6829,1
+Frontenac,frontenac,2015,CTAS 2,10,0.65,0.8063,1
+Frontenac,frontenac,2015,CTAS 3,10,0.65,0.796,1
+Frontenac,frontenac,2015,CTAS 4,10,0.65,0.7977,1
+Frontenac,frontenac,2015,CTAS 5,10,0.65,0.8043,1
+Frontenac,frontenac,2015,SCA,6,0.48,0.4935,1
+Frontenac,frontenac,2016,CTAS 1,8,0.68,0.737,1
+Frontenac,frontenac,2016,CTAS 2,10,0.65,0.803,1
+Frontenac,frontenac,2016,CTAS 3,10,0.65,0.798,1
+Frontenac,frontenac,2016,CTAS 4,10,0.65,0.787,1
+Frontenac,frontenac,2016,CTAS 5,10,0.65,0.761,1
+Frontenac,frontenac,2016,SCA,6,0.48,0.487,1
+Frontenac,frontenac,2017,CTAS 1,8,0.68,0.7188,1
+Frontenac,frontenac,2017,CTAS 2,10,0.65,0.8072,1
+Frontenac,frontenac,2017,CTAS 3,10,0.65,0.8015,1
+Frontenac,frontenac,2017,CTAS 4,10,0.65,0.8008,1
+Frontenac,frontenac,2017,CTAS 5,10,0.65,0.7776,1
+Frontenac,frontenac,2017,SCA,6,0.48,0.4124,0
+Frontenac,frontenac,2018,CTAS 1,8,0.68,0.6996,1
+Frontenac,frontenac,2018,CTAS 2,10,0.65,0.807,1
+Frontenac,frontenac,2018,CTAS 3,10,0.65,0.7866,1
+Frontenac,frontenac,2018,CTAS 4,10,0.65,0.7701,1
+Frontenac,frontenac,2018,CTAS 5,10,0.65,0.7376,1
+Frontenac,frontenac,2018,SCA,6,0.48,0.5,1
+Frontenac,frontenac,2019,CTAS 1,8,0.7,0.734,1
+Frontenac,frontenac,2019,CTAS 2,10,0.75,0.8136,1
+Frontenac,frontenac,2019,CTAS 3,10,0.75,0.7846,1
+Frontenac,frontenac,2019,CTAS 4,10,0.75,0.7695,1
+Frontenac,frontenac,2019,CTAS 5,10,0.75,0.7534,1
+Frontenac,frontenac,2019,SCA,6,0.48,0.531,1
+Frontenac,frontenac,2020,CTAS 1,8,0.7,0.691,0
+Frontenac,frontenac,2020,CTAS 2,10,0.75,0.7897,1
+Frontenac,frontenac,2020,CTAS 3,10,0.75,0.7702,1
+Frontenac,frontenac,2020,CTAS 4,10,0.75,0.7537,1
+Frontenac,frontenac,2020,CTAS 5,10,0.75,0.7186,0
+Frontenac,frontenac,2020,SCA,6,0.48,0.5868,1
+Frontenac,frontenac,2021,CTAS 1,8,0.7,0.7017,1
+Frontenac,frontenac,2021,CTAS 2,10,0.75,0.7817,1
+Frontenac,frontenac,2021,CTAS 3,10,0.75,0.7539,1
+Frontenac,frontenac,2021,CTAS 4,10,0.75,0.7395,0
+Frontenac,frontenac,2021,CTAS 5,10,0.75,0.7033,0
+Frontenac,frontenac,2021,SCA,6,0.48,0.4722,0
+Frontenac,frontenac,2022,CTAS 1,8,0.7,0.66,0
+Frontenac,frontenac,2022,CTAS 2,10,0.75,0.69,0
+Frontenac,frontenac,2022,CTAS 3,10,0.75,0.65,0
+Frontenac,frontenac,2022,CTAS 4,10,0.75,0.61,0
+Frontenac,frontenac,2022,CTAS 5,10,0.75,0.57,0
+Frontenac,frontenac,2022,SCA,6,0.48,0.38,0
+Frontenac,frontenac,2023,CTAS 1,8,0.7,,
+Frontenac,frontenac,2023,CTAS 2,10,0.75,,
+Frontenac,frontenac,2023,CTAS 3,10,0.75,,
+Frontenac,frontenac,2023,CTAS 4,10,0.75,,
+Frontenac,frontenac,2023,CTAS 5,10,0.75,,
+Frontenac,frontenac,2023,SCA,6,0.48,,
+Grey,grey,2013,CTAS 1,8,0.5,0.583,1
+Grey,grey,2013,CTAS 2,15,0.9,0.903,1
+Grey,grey,2013,CTAS 3,30,0.9,0.9988,1
+Grey,grey,2013,CTAS 4,30,0.9,1,1
+Grey,grey,2013,CTAS 5,30,0.9,0.993,1
+Grey,grey,2013,SCA,6,0.4,0.49,1
+Grey,grey,2014,CTAS 1,8,0.5,0.6689,1
+Grey,grey,2014,CTAS 2,15,0.9,0.9013,1
+Grey,grey,2014,CTAS 3,30,0.9,0.9974,1
+Grey,grey,2014,CTAS 4,30,0.9,0.9883,1
+Grey,grey,2014,CTAS 5,30,0.9,0.9954,1
+Grey,grey,2014,SCA,6,0.4,0.56,1
+Grey,grey,2015,CTAS 1,8,0.5,0.6096,1
+Grey,grey,2015,CTAS 2,15,0.9,0.9046,1
+Grey,grey,2015,CTAS 3,30,0.9,0.9995,1
+Grey,grey,2015,CTAS 4,30,0.9,1,1
+Grey,grey,2015,CTAS 5,30,0.9,0.9959,1
+Grey,grey,2015,SCA,6,0.4,0.4545,1
+Grey,grey,2016,CTAS 1,8,0.6,0.632,1
+Grey,grey,2016,CTAS 2,15,0.9,0.895,0
+Grey,grey,2016,CTAS 3,30,0.9,0.979,1
+Grey,grey,2016,CTAS 4,30,0.9,0.975,1
+Grey,grey,2016,CTAS 5,30,0.9,0.975,1
+Grey,grey,2016,SCA,6,0.4,0.421,1
+Grey,grey,2017,CTAS 1,8,0.6,0.6842,1
+Grey,grey,2017,CTAS 2,15,0.9,0.8887,0
+Grey,grey,2017,CTAS 3,20,0.9,0.9664,1
+Grey,grey,2017,CTAS 4,20,0.9,0.9635,1
+Grey,grey,2017,CTAS 5,20,0.9,0.9458,1
+Grey,grey,2017,SCA,6,0.4,0.3833,0
+Grey,grey,2018,CTAS 1,8,0.6,0.6121,1
+Grey,grey,2018,CTAS 2,15,0.9,0.8939,0
+Grey,grey,2018,CTAS 3,20,0.9,0.9687,1
+Grey,grey,2018,CTAS 4,20,0.9,0.969,1
+Grey,grey,2018,CTAS 5,20,0.9,0.9716,1
+Grey,grey,2018,SCA,6,0.4,0.3824,0
+Grey,grey,2019,CTAS 1,8,0.6,0.726,1
+Grey,grey,2019,CTAS 2,15,0.9,0.8871,0
+Grey,grey,2019,CTAS 3,20,0.9,0.9716,1
+Grey,grey,2019,CTAS 4,20,0.9,0.973,1
+Grey,grey,2019,CTAS 5,20,0.9,0.9634,1
+Grey,grey,2019,SCA,6,0.4,0.5781,1
+Grey,grey,2020,CTAS 1,8,0.6,0.6149,1
+Grey,grey,2020,CTAS 2,15,0.9,0.9034,1
+Grey,grey,2020,CTAS 3,20,0.9,0.9701,1
+Grey,grey,2020,CTAS 4,20,0.9,0.9762,1
+Grey,grey,2020,CTAS 5,20,0.9,0.9565,1
+Grey,grey,2020,SCA,6,0.4,0.4359,1
+Grey,grey,2021,CTAS 1,8,0.6,0.6082,1
+Grey,grey,2021,CTAS 2,15,0.9,0.8877,0
+Grey,grey,2021,CTAS 3,20,0.9,0.9758,1
+Grey,grey,2021,CTAS 4,20,0.9,0.9583,1
+Grey,grey,2021,CTAS 5,20,0.9,0.9448,1
+Grey,grey,2021,SCA,6,0.4,0.5057,1
+Grey,grey,2022,CTAS 1,8,0.6,0.6223,1
+Grey,grey,2022,CTAS 2,15,0.9,0.8783,0
+Grey,grey,2022,CTAS 3,20,0.9,0.9674,1
+Grey,grey,2022,CTAS 4,20,0.9,0.9727,1
+Grey,grey,2022,CTAS 5,20,0.9,0.966,1
+Grey,grey,2022,SCA,6,0.4,0.4945,1
+Grey,grey,2023,CTAS 1,8,0.6,,
+Grey,grey,2023,CTAS 2,15,0.9,,
+Grey,grey,2023,CTAS 3,20,0.9,,
+Grey,grey,2023,CTAS 4,20,0.9,,
+Grey,grey,2023,CTAS 5,20,0.9,,
+Grey,grey,2023,SCA,6,0.4,,
+Haldimand,haldimand,2013,CTAS 1,8,0.5,0.56,1
+Haldimand,haldimand,2013,CTAS 2,17,0.9,0.923,1
+Haldimand,haldimand,2013,CTAS 3,17,0.9,0.909,1
+Haldimand,haldimand,2013,CTAS 4,20,0.9,0.953,1
+Haldimand,haldimand,2013,CTAS 5,20,0.9,0.958,1
+Haldimand,haldimand,2013,SCA,6,0.4,0.433,1
+Haldimand,haldimand,2014,CTAS 1,8,0.5,0.573,1
+Haldimand,haldimand,2014,CTAS 2,17,0.9,0.906,1
+Haldimand,haldimand,2014,CTAS 3,17,0.9,0.937,1
+Haldimand,haldimand,2014,CTAS 4,20,0.9,0.951,1
+Haldimand,haldimand,2014,CTAS 5,20,0.9,0.943,1
+Haldimand,haldimand,2014,SCA,6,0.4,0.419,1
+Haldimand,haldimand,2015,CTAS 1,8,0.5,0.4928,0
+Haldimand,haldimand,2015,CTAS 2,17,0.9,0.9148,1
+Haldimand,haldimand,2015,CTAS 3,17,0.9,0.9059,1
+Haldimand,haldimand,2015,CTAS 4,20,0.9,0.9588,1
+Haldimand,haldimand,2015,CTAS 5,20,0.9,0.9522,1
+Haldimand,haldimand,2015,SCA,6,0.4,0.45,1
+Haldimand,haldimand,2016,CTAS 1,8,0.5,0.554,1
+Haldimand,haldimand,2016,CTAS 2,17,0.9,0.926,1
+Haldimand,haldimand,2016,CTAS 3,17,0.9,0.898,0
+Haldimand,haldimand,2016,CTAS 4,20,0.9,0.951,1
+Haldimand,haldimand,2016,CTAS 5,20,0.9,0.974,1
+Haldimand,haldimand,2016,SCA,6,0.4,0.435,1
+Haldimand,haldimand,2017,CTAS 1,8,0.5,0.561,1
+Haldimand,haldimand,2017,CTAS 2,17,0.9,0.9104,1
+Haldimand,haldimand,2017,CTAS 3,17,0.9,0.9022,1
+Haldimand,haldimand,2017,CTAS 4,20,0.9,0.9311,1
+Haldimand,haldimand,2017,CTAS 5,20,0.9,0.9384,1
+Haldimand,haldimand,2017,SCA,6,0.4,0.4109,1
+Haldimand,haldimand,2018,CTAS 1,8,0.5,0.5915,1
+Haldimand,haldimand,2018,CTAS 2,17,0.9,0.89,0
+Haldimand,haldimand,2018,CTAS 3,17,0.9,0.8939,0
+Haldimand,haldimand,2018,CTAS 4,20,0.9,0.9429,1
+Haldimand,haldimand,2018,CTAS 5,20,0.9,0.9178,1
+Haldimand,haldimand,2018,SCA,6,0.4,0.4483,1
+Haldimand,haldimand,2019,CTAS 1,8,0.5,0.6935,1
+Haldimand,haldimand,2019,CTAS 2,17,0.9,0.9141,1
+Haldimand,haldimand,2019,CTAS 3,17,0.9,0.8987,0
+Haldimand,haldimand,2019,CTAS 4,20,0.9,0.9426,1
+Haldimand,haldimand,2019,CTAS 5,20,0.9,0.9483,1
+Haldimand,haldimand,2019,SCA,6,0.4,0.6452,1
+Haldimand,haldimand,2020,CTAS 1,8,0.5,0.5441,1
+Haldimand,haldimand,2020,CTAS 2,17,0.9,0.8888,0
+Haldimand,haldimand,2020,CTAS 3,17,0.9,0.861,0
+Haldimand,haldimand,2020,CTAS 4,20,0.9,0.9183,1
+Haldimand,haldimand,2020,CTAS 5,20,0.9,0.9298,1
+Haldimand,haldimand,2020,SCA,6,0.4,0.3529,0
+Haldimand,haldimand,2021,CTAS 1,8,0.5,0.4688,0
+Haldimand,haldimand,2021,CTAS 2,17,0.9,0.9,1
+Haldimand,haldimand,2021,CTAS 3,17,0.9,0.8567,0
+Haldimand,haldimand,2021,CTAS 4,20,0.9,0.9157,1
+Haldimand,haldimand,2021,CTAS 5,20,0.9,0.9043,1
+Haldimand,haldimand,2021,SCA,6,0.4,0.3333,0
+Haldimand,haldimand,2022,CTAS 1,8,0.5,0.4054,0
+Haldimand,haldimand,2022,CTAS 2,17,0.9,0.8946,0
+Haldimand,haldimand,2022,CTAS 3,17,0.9,0.8532,0
+Haldimand,haldimand,2022,CTAS 4,20,0.9,0.913,1
+Haldimand,haldimand,2022,CTAS 5,20,0.9,0.9192,1
+Haldimand,haldimand,2022,SCA,6,0.4,0.3846,0
+Haldimand,haldimand,2023,CTAS 1,8,0.5,,
+Haldimand,haldimand,2023,CTAS 2,17,0.9,,
+Haldimand,haldimand,2023,CTAS 3,17,0.9,,
+Haldimand,haldimand,2023,CTAS 4,20,0.9,,
+Haldimand,haldimand,2023,CTAS 5,20,0.9,,
+Haldimand,haldimand,2023,SCA,6,0.4,,
+Haliburton,haliburton,2013,CTAS 1,8,0.4,0.29,0
+Haliburton,haliburton,2013,CTAS 2,15,0.65,0.69,1
+Haliburton,haliburton,2013,CTAS 3,15,0.65,0.73,1
+Haliburton,haliburton,2013,CTAS 4,15,0.65,0.89,1
+Haliburton,haliburton,2013,CTAS 5,15,0.65,0.8,1
+Haliburton,haliburton,2013,SCA,6,0.33,0.13,0
+Haliburton,haliburton,2014,CTAS 1,8,0.4,0.21,0
+Haliburton,haliburton,2014,CTAS 2,15,0.65,0.59,0
+Haliburton,haliburton,2014,CTAS 3,15,0.65,0.62,0
+Haliburton,haliburton,2014,CTAS 4,15,0.65,0.63,0
+Haliburton,haliburton,2014,CTAS 5,15,0.65,0.57,0
+Haliburton,haliburton,2014,SCA,6,0.33,,
+Haliburton,haliburton,2015,CTAS 1,8,0.3,0.3,1
+Haliburton,haliburton,2015,CTAS 2,15,0.65,0.69,1
+Haliburton,haliburton,2015,CTAS 3,15,0.65,0.63,0
+Haliburton,haliburton,2015,CTAS 4,15,0.65,0.67,1
+Haliburton,haliburton,2015,CTAS 5,15,0.65,0.66,1
+Haliburton,haliburton,2015,SCA,6,0.2,0.2,1
+Haliburton,haliburton,2016,CTAS 1,8,0.3,0.41,1
+Haliburton,haliburton,2016,CTAS 2,15,0.65,0.65,1
+Haliburton,haliburton,2016,CTAS 3,15,0.65,0.64,0
+Haliburton,haliburton,2016,CTAS 4,15,0.65,0.74,1
+Haliburton,haliburton,2016,CTAS 5,15,0.65,0.62,0
+Haliburton,haliburton,2016,SCA,6,0.2,0.3,1
+Haliburton,haliburton,2017,CTAS 1,8,0.3,0.38,1
+Haliburton,haliburton,2017,CTAS 2,15,0.65,0.67,1
+Haliburton,haliburton,2017,CTAS 3,20,0.65,0.79,1
+Haliburton,haliburton,2017,CTAS 4,25,0.65,0.92,1
+Haliburton,haliburton,2017,CTAS 5,30,0.65,0.96,1
+Haliburton,haliburton,2017,SCA,6,0.2,0.31,1
+Haliburton,haliburton,2018,CTAS 1,8,0.3,0.37,1
+Haliburton,haliburton,2018,CTAS 2,15,0.65,0.68,1
+Haliburton,haliburton,2018,CTAS 3,20,0.65,0.8,1
+Haliburton,haliburton,2018,CTAS 4,25,0.65,0.91,1
+Haliburton,haliburton,2018,CTAS 5,30,0.65,0.98,1
+Haliburton,haliburton,2018,SCA,6,0.2,0.19,0
+Haliburton,haliburton,2019,CTAS 1,8,0.3,0.32,1
+Haliburton,haliburton,2019,CTAS 2,15,0.65,0.71,1
+Haliburton,haliburton,2019,CTAS 3,20,0.65,0.81,1
+Haliburton,haliburton,2019,CTAS 4,25,0.65,0.93,1
+Haliburton,haliburton,2019,CTAS 5,30,0.65,0.97,1
+Haliburton,haliburton,2019,SCA,6,0.2,0.26,1
+Haliburton,haliburton,2020,CTAS 1,8,0.3,0.21,0
+Haliburton,haliburton,2020,CTAS 2,15,0.65,0.64,0
+Haliburton,haliburton,2020,CTAS 3,20,0.65,0.8,1
+Haliburton,haliburton,2020,CTAS 4,25,0.65,0.88,1
+Haliburton,haliburton,2020,CTAS 5,30,0.65,0.96,1
+Haliburton,haliburton,2020,SCA,6,0.2,0.23,1
+Haliburton,haliburton,2021,CTAS 1,8,0.3,0.36,1
+Haliburton,haliburton,2021,CTAS 2,15,0.65,0.71,1
+Haliburton,haliburton,2021,CTAS 3,20,0.65,0.8,1
+Haliburton,haliburton,2021,CTAS 4,25,0.65,0.85,1
+Haliburton,haliburton,2021,CTAS 5,30,0.65,0.96,1
+Haliburton,haliburton,2021,SCA,6,0.2,0.29,1
+Haliburton,haliburton,2022,CTAS 1,8,0.3,0.3,1
+Haliburton,haliburton,2022,CTAS 2,15,0.65,0.66,1
+Haliburton,haliburton,2022,CTAS 3,20,0.65,0.79,1
+Haliburton,haliburton,2022,CTAS 4,25,0.65,0.92,1
+Haliburton,haliburton,2022,CTAS 5,30,0.65,0.96,1
+Haliburton,haliburton,2022,SCA,6,0.2,0.27,1
+Haliburton,haliburton,2023,CTAS 1,8,0.3,,
+Haliburton,haliburton,2023,CTAS 2,15,0.65,,
+Haliburton,haliburton,2023,CTAS 3,20,0.65,,
+Haliburton,haliburton,2023,CTAS 4,25,0.65,,
+Haliburton,haliburton,2023,CTAS 5,30,0.65,,
+Haliburton,haliburton,2023,SCA,6,0.2,,
+Halton,halton,2013,CTAS 1,8,0.75,0.795,1
+Halton,halton,2013,CTAS 2,10,0.75,0.897,1
+Halton,halton,2013,CTAS 3,15,0.75,0.979,1
+Halton,halton,2013,CTAS 4,20,0.75,0.996,1
+Halton,halton,2013,CTAS 5,25,0.75,1,1
+Halton,halton,2013,SCA,6,0.55,0.644,1
+Halton,halton,2014,CTAS 1,8,0.75,0.735,0
+Halton,halton,2014,CTAS 2,10,0.75,0.886,1
+Halton,halton,2014,CTAS 3,15,0.75,0.983,1
+Halton,halton,2014,CTAS 4,20,0.75,0.997,1
+Halton,halton,2014,CTAS 5,25,0.75,1,1
+Halton,halton,2014,SCA,6,0.55,0.529,0
+Halton,halton,2015,CTAS 1,8,0.75,0.76,1
+Halton,halton,2015,CTAS 2,10,0.75,0.86,1
+Halton,halton,2015,CTAS 3,15,0.75,0.93,1
+Halton,halton,2015,CTAS 4,20,0.75,0.98,1
+Halton,halton,2015,CTAS 5,25,0.75,0.99,1
+Halton,halton,2015,SCA,6,0.55,0.71,1
+Halton,halton,2016,CTAS 1,8,0.75,0.75,1
+Halton,halton,2016,CTAS 2,10,0.75,0.86,1
+Halton,halton,2016,CTAS 3,15,0.75,0.94,1
+Halton,halton,2016,CTAS 4,20,0.75,0.97,1
+Halton,halton,2016,CTAS 5,25,0.75,0.99,1
+Halton,halton,2016,SCA,6,0.55,0.68,1
+Halton,halton,2017,CTAS 1,8,0.75,0.72,0
+Halton,halton,2017,CTAS 2,10,0.75,0.84,1
+Halton,halton,2017,CTAS 3,15,0.75,0.93,1
+Halton,halton,2017,CTAS 4,20,0.75,0.96,1
+Halton,halton,2017,CTAS 5,25,0.75,0.99,1
+Halton,halton,2017,SCA,6,0.55,0.66,1
+Halton,halton,2018,CTAS 1,8,0.75,0.73,0
+Halton,halton,2018,CTAS 2,10,0.75,0.83,1
+Halton,halton,2018,CTAS 3,15,0.75,0.91,1
+Halton,halton,2018,CTAS 4,20,0.75,0.95,1
+Halton,halton,2018,CTAS 5,25,0.75,0.96,1
+Halton,halton,2018,SCA,6,0.55,0.71,1
+Halton,halton,2019,CTAS 1,8,0.75,0.76,1
+Halton,halton,2019,CTAS 2,10,0.75,0.84,1
+Halton,halton,2019,CTAS 3,15,0.75,0.9,1
+Halton,halton,2019,CTAS 4,20,0.75,0.94,1
+Halton,halton,2019,CTAS 5,25,0.75,0.97,1
+Halton,halton,2019,SCA,6,0.55,0.67,1
+Halton,halton,2020,CTAS 1,8,0.75,0.72,0
+Halton,halton,2020,CTAS 2,10,0.75,0.84,1
+Halton,halton,2020,CTAS 3,15,0.75,0.91,1
+Halton,halton,2020,CTAS 4,20,0.75,0.94,1
+Halton,halton,2020,CTAS 5,25,0.75,0.97,1
+Halton,halton,2020,SCA,6,0.55,0.52,0
+Halton,halton,2021,CTAS 1,8,0.75,0.722,0
+Halton,halton,2021,CTAS 2,10,0.75,0.8,1
+Halton,halton,2021,CTAS 3,15,0.75,0.889,1
+Halton,halton,2021,CTAS 4,20,0.75,0.947,1
+Halton,halton,2021,CTAS 5,25,0.75,0.972,1
+Halton,halton,2021,SCA,6,0.55,0.518,0
+Halton,halton,2022,CTAS 1,8,0.75,0.7,0
+Halton,halton,2022,CTAS 2,10,0.75,0.77,1
+Halton,halton,2022,CTAS 3,15,0.75,0.87,1
+Halton,halton,2022,CTAS 4,20,0.75,0.94,1
+Halton,halton,2022,CTAS 5,25,0.75,0.96,1
+Halton,halton,2022,SCA,6,0.55,0.52,0
+Halton,halton,2023,CTAS 1,8,0.75,,
+Halton,halton,2023,CTAS 2,10,0.75,,
+Halton,halton,2023,CTAS 3,15,0.75,,
+Halton,halton,2023,CTAS 4,20,0.75,,
+Halton,halton,2023,CTAS 5,25,0.75,,
+Halton,halton,2023,SCA,6,0.55,,
+Hamilton,hamilton,2013,CTAS 1,8,0.75,0.766,1
+Hamilton,hamilton,2013,CTAS 2,10,0.75,0.822,1
+Hamilton,hamilton,2013,CTAS 3,15,0.75,0.887,1
+Hamilton,hamilton,2013,CTAS 4,20,0.75,0.949,1
+Hamilton,hamilton,2013,CTAS 5,25,0.75,0.975,1
+Hamilton,hamilton,2013,SCA,6,0.75,0.77,1
+Hamilton,hamilton,2014,CTAS 1,8,0.75,0.755,1
+Hamilton,hamilton,2014,CTAS 2,10,0.75,0.802,1
+Hamilton,hamilton,2014,CTAS 3,15,0.75,0.884,1
+Hamilton,hamilton,2014,CTAS 4,20,0.75,0.941,1
+Hamilton,hamilton,2014,CTAS 5,25,0.75,0.935,1
+Hamilton,hamilton,2014,SCA,6,0.75,0.742,0
+Hamilton,hamilton,2015,CTAS 1,8,0.75,0.78,1
+Hamilton,hamilton,2015,CTAS 2,10,0.75,0.81,1
+Hamilton,hamilton,2015,CTAS 3,15,0.75,0.89,1
+Hamilton,hamilton,2015,CTAS 4,20,0.75,0.94,1
+Hamilton,hamilton,2015,CTAS 5,25,0.75,0.97,1
+Hamilton,hamilton,2015,SCA,6,0.75,0.75,1
+Hamilton,hamilton,2016,CTAS 1,8,0.75,0.78,1
+Hamilton,hamilton,2016,CTAS 2,10,0.75,0.82,1
+Hamilton,hamilton,2016,CTAS 3,15,0.75,0.9,1
+Hamilton,hamilton,2016,CTAS 4,20,0.75,0.94,1
+Hamilton,hamilton,2016,CTAS 5,25,0.75,0.97,1
+Hamilton,hamilton,2016,SCA,6,0.75,0.79,1
+Hamilton,hamilton,2017,CTAS 1,8,0.75,0.79,1
+Hamilton,hamilton,2017,CTAS 2,10,0.75,0.86,1
+Hamilton,hamilton,2017,CTAS 3,15,0.75,0.92,1
+Hamilton,hamilton,2017,CTAS 4,20,0.75,0.97,1
+Hamilton,hamilton,2017,CTAS 5,25,0.75,0.99,1
+Hamilton,hamilton,2017,SCA,6,0.75,0.88,1
+Hamilton,hamilton,2018,CTAS 1,8,0.75,0.82,1
+Hamilton,hamilton,2018,CTAS 2,10,0.75,0.86,1
+Hamilton,hamilton,2018,CTAS 3,15,0.75,0.93,1
+Hamilton,hamilton,2018,CTAS 4,20,0.75,0.97,1
+Hamilton,hamilton,2018,CTAS 5,25,0.75,0.99,1
+Hamilton,hamilton,2018,SCA,6,0.75,0.88,1
+Hamilton,hamilton,2019,CTAS 1,8,0.75,0.83,1
+Hamilton,hamilton,2019,CTAS 2,10,0.75,0.86,1
+Hamilton,hamilton,2019,CTAS 3,15,0.75,0.91,1
+Hamilton,hamilton,2019,CTAS 4,20,0.75,0.96,1
+Hamilton,hamilton,2019,CTAS 5,25,0.75,0.97,1
+Hamilton,hamilton,2019,SCA,6,0.75,0.86,1
+Hamilton,hamilton,2020,CTAS 1,8,0.75,0.81,1
+Hamilton,hamilton,2020,CTAS 2,10,0.75,0.86,1
+Hamilton,hamilton,2020,CTAS 3,15,0.75,0.92,1
+Hamilton,hamilton,2020,CTAS 4,20,0.75,0.98,1
+Hamilton,hamilton,2020,CTAS 5,25,0.75,0.99,1
+Hamilton,hamilton,2020,SCA,6,0.75,0.88,1
+Hamilton,hamilton,2021,CTAS 1,8,0.75,0.75,1
+Hamilton,hamilton,2021,CTAS 2,10,0.75,0.84,1
+Hamilton,hamilton,2021,CTAS 3,15,0.75,0.92,1
+Hamilton,hamilton,2021,CTAS 4,20,0.75,0.97,1
+Hamilton,hamilton,2021,CTAS 5,25,0.75,0.99,1
+Hamilton,hamilton,2021,SCA,6,0.75,0.82,1
+Hamilton,hamilton,2022,CTAS 1,8,0.75,0.78,1
+Hamilton,hamilton,2022,CTAS 2,10,0.75,0.81,1
+Hamilton,hamilton,2022,CTAS 3,15,0.75,0.9,1
+Hamilton,hamilton,2022,CTAS 4,20,0.75,0.98,1
+Hamilton,hamilton,2022,CTAS 5,25,0.75,0.99,1
+Hamilton,hamilton,2022,SCA,6,0.75,0.87,1
+Hamilton,hamilton,2023,CTAS 1,8,0.75,,
+Hamilton,hamilton,2023,CTAS 2,10,0.75,,
+Hamilton,hamilton,2023,CTAS 3,15,0.75,,
+Hamilton,hamilton,2023,CTAS 4,20,0.75,,
+Hamilton,hamilton,2023,CTAS 5,25,0.75,,
+Hamilton,hamilton,2023,SCA,6,0.75,,
+Hastings,hastings,2013,CTAS 1,8,0.55,0.62,1
+Hastings,hastings,2013,CTAS 2,10,0.65,0.8,1
+Hastings,hastings,2013,CTAS 3,15,0.65,0.89,1
+Hastings,hastings,2013,CTAS 4,20,0.65,0.95,1
+Hastings,hastings,2013,CTAS 5,25,0.65,0.97,1
+Hastings,hastings,2013,SCA,6,0.5,0.4,0
+Hastings,hastings,2014,CTAS 1,8,0.55,0.6,1
+Hastings,hastings,2014,CTAS 2,10,0.65,0.78,1
+Hastings,hastings,2014,CTAS 3,15,0.65,0.89,1
+Hastings,hastings,2014,CTAS 4,20,0.65,0.94,1
+Hastings,hastings,2014,CTAS 5,25,0.65,0.97,1
+Hastings,hastings,2014,SCA,6,0.45,0.18,0
+Hastings,hastings,2015,CTAS 1,8,0.55,0.66,1
+Hastings,hastings,2015,CTAS 2,10,0.65,0.77,1
+Hastings,hastings,2015,CTAS 3,15,0.65,0.89,1
+Hastings,hastings,2015,CTAS 4,20,0.65,0.94,1
+Hastings,hastings,2015,CTAS 5,25,0.65,0.98,1
+Hastings,hastings,2015,SCA,6,0.45,0.43,0
+Hastings,hastings,2016,CTAS 1,8,0.5,0.6,1
+Hastings,hastings,2016,CTAS 2,10,0.65,0.69,1
+Hastings,hastings,2016,CTAS 3,15,0.65,0.84,1
+Hastings,hastings,2016,CTAS 4,20,0.65,0.93,1
+Hastings,hastings,2016,CTAS 5,25,0.65,0.96,1
+Hastings,hastings,2016,SCA,6,0.35,0.39,1
+Hastings,hastings,2017,CTAS 1,8,0.4,0.59,1
+Hastings,hastings,2017,CTAS 2,17,0.65,0.7,1
+Hastings,hastings,2017,CTAS 3,17,0.5,0.86,1
+Hastings,hastings,2017,CTAS 4,30,0.65,0.94,1
+Hastings,hastings,2017,CTAS 5,30,0.5,0.96,1
+Hastings,hastings,2017,SCA,6,0.4,0.43,1
+Hastings,hastings,2018,CTAS 1,8,0.5,0.59,1
+Hastings,hastings,2018,CTAS 2,10,0.65,0.7,1
+Hastings,hastings,2018,CTAS 3,15,0.65,0.86,1
+Hastings,hastings,2018,CTAS 4,20,0.65,0.94,1
+Hastings,hastings,2018,CTAS 5,25,0.65,0.96,1
+Hastings,hastings,2018,SCA,6,0.35,0.43,1
+Hastings,hastings,2019,CTAS 1,8,0.5,0.6,1
+Hastings,hastings,2019,CTAS 2,10,0.65,0.68,1
+Hastings,hastings,2019,CTAS 3,15,0.65,0.84,1
+Hastings,hastings,2019,CTAS 4,20,0.65,0.92,1
+Hastings,hastings,2019,CTAS 5,25,0.65,0.96,1
+Hastings,hastings,2019,SCA,6,0.35,0.39,1
+Hastings,hastings,2020,CTAS 1,8,0.5,0.58,1
+Hastings,hastings,2020,CTAS 2,10,0.65,0.69,1
+Hastings,hastings,2020,CTAS 3,15,0.65,0.84,1
+Hastings,hastings,2020,CTAS 4,20,0.65,0.93,1
+Hastings,hastings,2020,CTAS 5,25,0.65,0.97,1
+Hastings,hastings,2020,SCA,6,0.35,0.39,1
+Hastings,hastings,2021,CTAS 1,8,0.5,0.59,1
+Hastings,hastings,2021,CTAS 2,10,0.65,0.69,1
+Hastings,hastings,2021,CTAS 3,15,0.65,0.83,1
+Hastings,hastings,2021,CTAS 4,20,0.65,0.92,1
+Hastings,hastings,2021,CTAS 5,25,0.65,0.98,1
+Hastings,hastings,2021,SCA,6,0.35,0.37,1
+Hastings,hastings,2022,CTAS 1,8,0.5,0.5,1
+Hastings,hastings,2022,CTAS 2,10,0.65,0.65,1
+Hastings,hastings,2022,CTAS 3,15,0.65,0.8,1
+Hastings,hastings,2022,CTAS 4,20,0.65,0.9,1
+Hastings,hastings,2022,CTAS 5,25,0.65,0.96,1
+Hastings,hastings,2022,SCA,6,0.35,0.32,0
+Hastings,hastings,2023,CTAS 1,8,0.5,,
+Hastings,hastings,2023,CTAS 2,10,0.65,,
+Hastings,hastings,2023,CTAS 3,15,0.65,,
+Hastings,hastings,2023,CTAS 4,20,0.65,,
+Hastings,hastings,2023,CTAS 5,25,0.65,,
+Hastings,hastings,2023,SCA,6,0.35,,
+Huron,huron,2013,CTAS 1,8,0.35,0.49,1
+Huron,huron,2013,CTAS 2,17,0.5,0.88,1
+Huron,huron,2013,CTAS 3,17,0.5,0.84,1
+Huron,huron,2013,CTAS 4,120,0.5,1,1
+Huron,huron,2013,CTAS 5,240,0.5,1,1
+Huron,huron,2013,SCA,6,,0.29,
+Huron,huron,2014,CTAS 1,8,0.4,0.4138,1
+Huron,huron,2014,CTAS 2,17,0.65,0.9129,1
+Huron,huron,2014,CTAS 3,17,0.5,0.9247,1
+Huron,huron,2014,CTAS 4,30,0.65,1,1
+Huron,huron,2014,CTAS 5,30,0.5,1,1
+Huron,huron,2014,SCA,6,0.4,0.4211,1
+Huron,huron,2015,CTAS 1,8,0.4,0.4545,1
+Huron,huron,2015,CTAS 2,17,0.65,0.9072,1
+Huron,huron,2015,CTAS 3,17,0.5,0.8949,1
+Huron,huron,2015,CTAS 4,30,0.65,0.9808,1
+Huron,huron,2015,CTAS 5,30,0.5,1,1
+Huron,huron,2015,SCA,6,0.4,0.0952,0
+Huron,huron,2016,CTAS 1,8,0.4,0.4,1
+Huron,huron,2016,CTAS 2,17,0.65,0.909,1
+Huron,huron,2016,CTAS 3,17,0.5,0.871,1
+Huron,huron,2016,CTAS 4,30,0.65,0.994,1
+Huron,huron,2016,CTAS 5,30,0.5,1,1
+Huron,huron,2016,SCA,6,0.4,0.207,0
+Huron,huron,2017,CTAS 1,8,0.4,0.4762,1
+Huron,huron,2017,CTAS 2,17,0.65,0.9161,1
+Huron,huron,2017,CTAS 3,17,0.5,0.8888,1
+Huron,huron,2017,CTAS 4,30,0.65,0.9929,1
+Huron,huron,2017,CTAS 5,30,0.5,1,1
+Huron,huron,2017,SCA,6,0.4,0.4,1
+Huron,huron,2018,CTAS 1,8,0.4,0.4364,1
+Huron,huron,2018,CTAS 2,17,0.65,0.9107,1
+Huron,huron,2018,CTAS 3,17,0.5,0.8981,1
+Huron,huron,2018,CTAS 4,30,0.65,1,1
+Huron,huron,2018,CTAS 5,30,0.5,1,1
+Huron,huron,2018,SCA,6,0.4,0.3125,0
+Huron,huron,2019,CTAS 1,8,0.4,0.46,1
+Huron,huron,2019,CTAS 2,17,0.65,0.8834,1
+Huron,huron,2019,CTAS 3,17,0.5,0.8938,1
+Huron,huron,2019,CTAS 4,30,0.65,0.9926,1
+Huron,huron,2019,CTAS 5,30,0.5,1,1
+Huron,huron,2019,SCA,6,0.4,0.2941,0
+Huron,huron,2020,CTAS 1,8,0.4,0.5072,1
+Huron,huron,2020,CTAS 2,17,0.65,0.9037,1
+Huron,huron,2020,CTAS 3,17,0.5,0.8776,1
+Huron,huron,2020,CTAS 4,30,0.65,0.9882,1
+Huron,huron,2020,CTAS 5,30,0.5,1,1
+Huron,huron,2020,SCA,6,0.4,0.3636,0
+Huron,huron,2021,CTAS 1,8,0.4,0.494,1
+Huron,huron,2021,CTAS 2,17,0.65,0.8848,1
+Huron,huron,2021,CTAS 3,17,0.5,0.867,1
+Huron,huron,2021,CTAS 4,30,0.65,0.9936,1
+Huron,huron,2021,CTAS 5,30,0.5,0.9947,1
+Huron,huron,2021,SCA,6,0.4,0.2258,0
+Huron,huron,2022,CTAS 1,8,0.4,0.4085,1
+Huron,huron,2022,CTAS 2,17,0.65,0.8664,1
+Huron,huron,2022,CTAS 3,17,0.5,0.8678,1
+Huron,huron,2022,CTAS 4,30,0.65,0.9939,1
+Huron,huron,2022,CTAS 5,30,0.5,0.9917,1
+Huron,huron,2022,SCA,6,0.4,0.2308,0
+Huron,huron,2023,CTAS 1,8,0.4,,
+Huron,huron,2023,CTAS 2,17,0.65,,
+Huron,huron,2023,CTAS 3,17,0.5,,
+Huron,huron,2023,CTAS 4,30,0.65,,
+Huron,huron,2023,CTAS 5,30,0.5,,
+Huron,huron,2023,SCA,6,0.4,,
+Kawartha Lakes,kawartha-lakes,2013,CTAS 1,8,0.55,0.557,1
+Kawartha Lakes,kawartha-lakes,2013,CTAS 2,,0.52,0.906,1
+Kawartha Lakes,kawartha-lakes,2013,CTAS 3,,0.53,0.886,1
+Kawartha Lakes,kawartha-lakes,2013,CTAS 4,19,0.57,0.908,1
+Kawartha Lakes,kawartha-lakes,2013,CTAS 5,,0.62,0.831,1
+Kawartha Lakes,kawartha-lakes,2013,SCA,6,0.45,0.302,0
+Kawartha Lakes,kawartha-lakes,2014,CTAS 1,8,0.55,0.5,0
+Kawartha Lakes,kawartha-lakes,2014,CTAS 2,10,0.7,0.6693,0
+Kawartha Lakes,kawartha-lakes,2014,CTAS 3,15,0.75,0.8574,1
+Kawartha Lakes,kawartha-lakes,2014,CTAS 4,20,0.75,0.9281,1
+Kawartha Lakes,kawartha-lakes,2014,CTAS 5,25,0.75,0.9492,1
+Kawartha Lakes,kawartha-lakes,2014,SCA,6,0.3,0.2571,0
+Kawartha Lakes,kawartha-lakes,2015,CTAS 1,8,0.5,0.596,1
+Kawartha Lakes,kawartha-lakes,2015,CTAS 2,10,0.6,0.7009,1
+Kawartha Lakes,kawartha-lakes,2015,CTAS 3,20,0.75,0.849,1
+Kawartha Lakes,kawartha-lakes,2015,CTAS 4,25,0.75,0.9301,1
+Kawartha Lakes,kawartha-lakes,2015,CTAS 5,30,0.75,0.9261,1
+Kawartha Lakes,kawartha-lakes,2015,SCA,6,0.3,0.4667,1
+Kawartha Lakes,kawartha-lakes,2016,CTAS 1,8,0.5,0.59,1
+Kawartha Lakes,kawartha-lakes,2016,CTAS 2,10,0.6,0.68,1
+Kawartha Lakes,kawartha-lakes,2016,CTAS 3,20,0.75,0.92,1
+Kawartha Lakes,kawartha-lakes,2016,CTAS 4,25,0.75,0.97,1
+Kawartha Lakes,kawartha-lakes,2016,CTAS 5,30,0.75,0.99,1
+Kawartha Lakes,kawartha-lakes,2016,SCA,6,0.25,0.41,1
+Kawartha Lakes,kawartha-lakes,2017,CTAS 1,8,0.5,0.708,1
+Kawartha Lakes,kawartha-lakes,2017,CTAS 2,10,0.6,0.7078,1
+Kawartha Lakes,kawartha-lakes,2017,CTAS 3,20,0.75,0.9158,1
+Kawartha Lakes,kawartha-lakes,2017,CTAS 4,25,0.75,0.9563,1
+Kawartha Lakes,kawartha-lakes,2017,CTAS 5,30,0.75,0.9865,1
+Kawartha Lakes,kawartha-lakes,2017,SCA,6,0.25,0.617,1
+Kawartha Lakes,kawartha-lakes,2018,CTAS 1,8,0.5,0.59,1
+Kawartha Lakes,kawartha-lakes,2018,CTAS 2,10,0.6,0.69,1
+Kawartha Lakes,kawartha-lakes,2018,CTAS 3,20,0.75,0.92,1
+Kawartha Lakes,kawartha-lakes,2018,CTAS 4,25,0.75,0.96,1
+Kawartha Lakes,kawartha-lakes,2018,CTAS 5,30,0.75,0.98,1
+Kawartha Lakes,kawartha-lakes,2018,SCA,6,0.25,0.44,1
+Kawartha Lakes,kawartha-lakes,2019,CTAS 1,8,0.5,0.5478,1
+Kawartha Lakes,kawartha-lakes,2019,CTAS 2,10,0.6,0.7067,1
+Kawartha Lakes,kawartha-lakes,2019,CTAS 3,20,0.75,0.9236,1
+Kawartha Lakes,kawartha-lakes,2019,CTAS 4,25,0.75,0.9647,1
+Kawartha Lakes,kawartha-lakes,2019,CTAS 5,30,0.75,0.9811,1
+Kawartha Lakes,kawartha-lakes,2019,SCA,6,0.25,0.4182,1
+Kawartha Lakes,kawartha-lakes,2020,CTAS 1,8,0.5,0.5566,1
+Kawartha Lakes,kawartha-lakes,2020,CTAS 2,10,0.6,0.6717,1
+Kawartha Lakes,kawartha-lakes,2020,CTAS 3,20,0.75,0.9146,1
+Kawartha Lakes,kawartha-lakes,2020,CTAS 4,25,0.75,0.952,1
+Kawartha Lakes,kawartha-lakes,2020,CTAS 5,30,0.75,0.9822,1
+Kawartha Lakes,kawartha-lakes,2020,SCA,6,0.25,0.4464,1
+Kawartha Lakes,kawartha-lakes,2021,CTAS 1,8,0.5,0.539,1
+Kawartha Lakes,kawartha-lakes,2021,CTAS 2,10,0.6,0.659,1
+Kawartha Lakes,kawartha-lakes,2021,CTAS 3,20,0.75,0.9111,1
+Kawartha Lakes,kawartha-lakes,2021,CTAS 4,25,0.75,0.9521,1
+Kawartha Lakes,kawartha-lakes,2021,CTAS 5,30,0.75,0.9902,1
+Kawartha Lakes,kawartha-lakes,2021,SCA,6,0.25,0.2623,1
+Kawartha Lakes,kawartha-lakes,2022,CTAS 1,8,0.5,0.5259,1
+Kawartha Lakes,kawartha-lakes,2022,CTAS 2,10,0.6,0.6243,1
+Kawartha Lakes,kawartha-lakes,2022,CTAS 3,20,0.75,0.8898,1
+Kawartha Lakes,kawartha-lakes,2022,CTAS 4,25,0.75,0.9402,1
+Kawartha Lakes,kawartha-lakes,2022,CTAS 5,30,0.75,0.9629,1
+Kawartha Lakes,kawartha-lakes,2022,SCA,6,0.25,0.3103,1
+Kawartha Lakes,kawartha-lakes,2023,CTAS 1,8,0.5,,
+Kawartha Lakes,kawartha-lakes,2023,CTAS 2,10,0.6,,
+Kawartha Lakes,kawartha-lakes,2023,CTAS 3,20,0.75,,
+Kawartha Lakes,kawartha-lakes,2023,CTAS 4,25,0.75,,
+Kawartha Lakes,kawartha-lakes,2023,CTAS 5,30,0.75,,
+Kawartha Lakes,kawartha-lakes,2023,SCA,6,0.25,,
+Kenora,kenora,2013,CTAS 1,8,0.6,0.46,0
+Kenora,kenora,2013,CTAS 2,15,0.7,0.744,1
+Kenora,kenora,2013,CTAS 3,15,0.75,0.738,0
+Kenora,kenora,2013,CTAS 4,20,0.75,0.8,1
+Kenora,kenora,2013,CTAS 5,25,0.75,0.865,1
+Kenora,kenora,2013,SCA,6,0.45,0.345,0
+Kenora,kenora,2014,CTAS 1,8,0.55,0.43,0
+Kenora,kenora,2014,CTAS 2,15,0.7,0.745,1
+Kenora,kenora,2014,CTAS 3,15,0.75,0.742,0
+Kenora,kenora,2014,CTAS 4,20,0.75,0.777,1
+Kenora,kenora,2014,CTAS 5,25,0.75,0.827,1
+Kenora,kenora,2014,SCA,6,0.35,0.312,0
+Kenora,kenora,2015,CTAS 1,8,0.4,0.524,1
+Kenora,kenora,2015,CTAS 2,15,0.7,0.749,1
+Kenora,kenora,2015,CTAS 3,15,0.75,0.739,0
+Kenora,kenora,2015,CTAS 4,20,0.75,0.791,1
+Kenora,kenora,2015,CTAS 5,25,0.75,0.828,1
+Kenora,kenora,2015,SCA,6,0.3,0.413,1
+Kenora,kenora,2016,CTAS 1,8,0.4,0.407,1
+Kenora,kenora,2016,CTAS 2,15,0.7,0.754,1
+Kenora,kenora,2016,CTAS 3,15,0.75,0.741,0
+Kenora,kenora,2016,CTAS 4,20,0.75,0.829,1
+Kenora,kenora,2016,CTAS 5,25,0.75,0.868,1
+Kenora,kenora,2016,SCA,6,0.3,0.275,0
+Kenora,kenora,2017,CTAS 1,8,0.4,0.537,1
+Kenora,kenora,2017,CTAS 2,15,0.7,0.746,1
+Kenora,kenora,2017,CTAS 3,15,0.75,0.759,1
+Kenora,kenora,2017,CTAS 4,20,0.75,0.829,1
+Kenora,kenora,2017,CTAS 5,25,0.75,0.838,1
+Kenora,kenora,2017,SCA,6,0.3,0.273,0
+Kenora,kenora,2018,CTAS 1,8,0.4,0.49,1
+Kenora,kenora,2018,CTAS 2,10,0.65,0.638,0
+Kenora,kenora,2018,CTAS 3,15,0.75,0.769,1
+Kenora,kenora,2018,CTAS 4,20,0.8,0.848,1
+Kenora,kenora,2018,CTAS 5,25,0.85,0.864,1
+Kenora,kenora,2018,SCA,6,0.3,0.353,1
+Kenora,kenora,2019,CTAS 1,8,0.4,0.494,1
+Kenora,kenora,2019,CTAS 2,10,0.65,0.668,1
+Kenora,kenora,2019,CTAS 3,15,0.75,0.776,1
+Kenora,kenora,2019,CTAS 4,20,0.8,0.857,1
+Kenora,kenora,2019,CTAS 5,25,0.85,0.863,1
+Kenora,kenora,2019,SCA,6,0.3,0.207,0
+Kenora,kenora,2020,CTAS 1,8,0.4,0.4675,1
+Kenora,kenora,2020,CTAS 2,10,0.65,0.6108,0
+Kenora,kenora,2020,CTAS 3,15,0.75,0.7382,0
+Kenora,kenora,2020,CTAS 4,20,0.8,0.8179,1
+Kenora,kenora,2020,CTAS 5,25,0.85,0.8283,0
+Kenora,kenora,2020,SCA,6,0.3,0.3111,1
+Kenora,kenora,2021,CTAS 1,8,0.4,0.434,1
+Kenora,kenora,2021,CTAS 2,10,0.65,0.645,0
+Kenora,kenora,2021,CTAS 3,15,0.75,0.763,1
+Kenora,kenora,2021,CTAS 4,20,0.8,0.829,1
+Kenora,kenora,2021,CTAS 5,25,0.85,0.802,0
+Kenora,kenora,2021,SCA,6,0.3,0.26,0
+Kenora,kenora,2022,CTAS 1,8,0.4,0.51,1
+Kenora,kenora,2022,CTAS 2,10,0.65,0.65,1
+Kenora,kenora,2022,CTAS 3,15,0.75,0.76,1
+Kenora,kenora,2022,CTAS 4,20,0.8,0.82,1
+Kenora,kenora,2022,CTAS 5,25,0.85,0.82,0
+Kenora,kenora,2022,SCA,6,0.3,0.35,1
+Kenora,kenora,2023,CTAS 1,8,0.4,,
+Kenora,kenora,2023,CTAS 2,10,0.65,,
+Kenora,kenora,2023,CTAS 3,15,0.75,,
+Kenora,kenora,2023,CTAS 4,20,0.8,,
+Kenora,kenora,2023,CTAS 5,25,0.85,,
+Kenora,kenora,2023,SCA,6,0.3,,
+Lambton (Rural),lambton-rural,2013,CTAS 1,8,0.6,0.65,1
+Lambton (Rural),lambton-rural,2013,CTAS 2,10,0.7,0.72,1
+Lambton (Rural),lambton-rural,2013,CTAS 3,10,0.65,0.69,1
+Lambton (Rural),lambton-rural,2013,CTAS 4,12,0.8,0.82,1
+Lambton (Rural),lambton-rural,2013,CTAS 5,15,0.9,0.9,1
+Lambton (Rural),lambton-rural,2013,SCA,6,0.45,0.57,1
+Lambton (Rural),lambton-rural,2014,CTAS 1,8,0.6,0.58,0
+Lambton (Rural),lambton-rural,2014,CTAS 2,10,0.7,0.72,1
+Lambton (Rural),lambton-rural,2014,CTAS 3,10,0.65,0.69,1
+Lambton (Rural),lambton-rural,2014,CTAS 4,12,0.8,0.78,0
+Lambton (Rural),lambton-rural,2014,CTAS 5,15,0.9,0.9,1
+Lambton (Rural),lambton-rural,2014,SCA,6,0.45,0.84,1
+Lambton (Rural),lambton-rural,2015,CTAS 1,8,0.6,0.77,1
+Lambton (Rural),lambton-rural,2015,CTAS 2,10,0.7,0.8,1
+Lambton (Rural),lambton-rural,2015,CTAS 3,10,0.65,0.81,1
+Lambton (Rural),lambton-rural,2015,CTAS 4,12,0.8,0.88,1
+Lambton (Rural),lambton-rural,2015,CTAS 5,15,0.9,0.94,1
+Lambton (Rural),lambton-rural,2015,SCA,6,0.45,0.61,1
+Lambton (Rural),lambton-rural,2016,CTAS 1,8,0.6,0.715,1
+Lambton (Rural),lambton-rural,2016,CTAS 2,10,0.7,0.84,1
+Lambton (Rural),lambton-rural,2016,CTAS 3,10,0.65,0.808,1
+Lambton (Rural),lambton-rural,2016,CTAS 4,12,0.7,0.867,1
+Lambton (Rural),lambton-rural,2016,CTAS 5,15,0.8,0.918,1
+Lambton (Rural),lambton-rural,2016,SCA,6,0.45,0.542,1
+Lambton (Urban),lambton-urban,2013,CTAS 1,8,0.85,0.81,0
+Lambton (Urban),lambton-urban,2013,CTAS 2,10,0.9,0.93,1
+Lambton (Urban),lambton-urban,2013,CTAS 3,10,0.85,0.88,1
+Lambton (Urban),lambton-urban,2013,CTAS 4,12,0.9,0.92,1
+Lambton (Urban),lambton-urban,2013,CTAS 5,15,0.95,0.97,1
+Lambton (Urban),lambton-urban,2013,SCA,6,0.6,0.73,1
+Lambton (Urban),lambton-urban,2014,CTAS 1,8,0.85,0.88,1
+Lambton (Urban),lambton-urban,2014,CTAS 2,10,0.9,0.92,1
+Lambton (Urban),lambton-urban,2014,CTAS 3,10,0.85,0.86,1
+Lambton (Urban),lambton-urban,2014,CTAS 4,12,0.9,0.93,1
+Lambton (Urban),lambton-urban,2014,CTAS 5,15,0.95,0.97,1
+Lambton (Urban),lambton-urban,2014,SCA,6,0.6,0.57,0
+Lambton (Urban),lambton-urban,2015,CTAS 1,8,0.85,0.77,0
+Lambton (Urban),lambton-urban,2015,CTAS 2,10,0.9,0.85,0
+Lambton (Urban),lambton-urban,2015,CTAS 3,10,0.85,0.81,0
+Lambton (Urban),lambton-urban,2015,CTAS 4,12,0.9,0.88,0
+Lambton (Urban),lambton-urban,2015,CTAS 5,15,0.95,0.94,0
+Lambton (Urban),lambton-urban,2015,SCA,6,0.6,0.61,1
+Lambton (Urban),lambton-urban,2016,CTAS 1,8,0.85,0.715,0
+Lambton (Urban),lambton-urban,2016,CTAS 2,10,0.9,0.84,0
+Lambton (Urban),lambton-urban,2016,CTAS 3,10,0.85,0.808,0
+Lambton (Urban),lambton-urban,2016,CTAS 4,12,0.85,0.867,1
+Lambton (Urban),lambton-urban,2016,CTAS 5,15,0.85,0.918,1
+Lambton (Urban),lambton-urban,2016,SCA,6,0.6,0.542,0
+Lambton (Urban),lambton-urban,2017,CTAS 1,8,0.6,0.81,1
+Lambton (Urban),lambton-urban,2017,CTAS 2,10,0.7,0.835,1
+Lambton (Urban),lambton-urban,2017,CTAS 3,10,0.65,0.807,1
+Lambton (Urban),lambton-urban,2017,CTAS 4,12,0.7,0.884,1
+Lambton (Urban),lambton-urban,2017,CTAS 5,15,0.8,0.92,1
+Lambton (Urban),lambton-urban,2017,SCA,6,0.45,0.5641,1
+Lambton (Urban),lambton-urban,2018,CTAS 1,8,0.6,0.77,1
+Lambton (Urban),lambton-urban,2018,CTAS 2,10,0.7,0.84,1
+Lambton (Urban),lambton-urban,2018,CTAS 3,10,0.65,0.8,1
+Lambton (Urban),lambton-urban,2018,CTAS 4,12,0.7,0.87,1
+Lambton (Urban),lambton-urban,2018,CTAS 5,15,0.8,0.93,1
+Lambton (Urban),lambton-urban,2018,SCA,6,0.45,0.6,1
+Lambton (Urban),lambton-urban,2019,CTAS 1,8,0.6,0.768,1
+Lambton (Urban),lambton-urban,2019,CTAS 2,10,0.7,0.843,1
+Lambton (Urban),lambton-urban,2019,CTAS 3,10,0.65,0.802,1
+Lambton (Urban),lambton-urban,2019,CTAS 4,12,0.7,0.875,1
+Lambton (Urban),lambton-urban,2019,CTAS 5,15,0.8,0.931,1
+Lambton (Urban),lambton-urban,2019,SCA,6,0.45,0.605,1
+Lambton (Urban),lambton-urban,2020,CTAS 1,8,0.6,0.7769,1
+Lambton (Urban),lambton-urban,2020,CTAS 2,10,0.7,0.8263,1
+Lambton (Urban),lambton-urban,2020,CTAS 3,10,0.65,0.7668,1
+Lambton (Urban),lambton-urban,2020,CTAS 4,12,0.7,0.8595,1
+Lambton (Urban),lambton-urban,2020,CTAS 5,15,0.8,0.9365,1
+Lambton (Urban),lambton-urban,2020,SCA,6,0.45,0.5889,1
+Lambton (Urban),lambton-urban,2021,CTAS 1,8,0.6,0.776,1
+Lambton (Urban),lambton-urban,2021,CTAS 2,10,0.7,0.8072,1
+Lambton (Urban),lambton-urban,2021,CTAS 3,10,0.65,0.7599,1
+Lambton (Urban),lambton-urban,2021,CTAS 4,12,0.7,0.8287,1
+Lambton (Urban),lambton-urban,2021,CTAS 5,15,0.8,0.9245,1
+Lambton (Urban),lambton-urban,2021,SCA,6,0.45,0.5439,1
+Lambton (Urban),lambton-urban,2022,CTAS 1,8,0.6,0.75,1
+Lambton (Urban),lambton-urban,2022,CTAS 2,10,0.7,0.79,1
+Lambton (Urban),lambton-urban,2022,CTAS 3,10,0.65,0.75,1
+Lambton (Urban),lambton-urban,2022,CTAS 4,12,0.7,0.83,1
+Lambton (Urban),lambton-urban,2022,CTAS 5,15,0.8,0.91,1
+Lambton (Urban),lambton-urban,2022,SCA,6,0.45,0.54,1
+Lambton (Urban),lambton-urban,2023,CTAS 1,8,0.6,,
+Lambton (Urban),lambton-urban,2023,CTAS 2,10,0.7,,
+Lambton (Urban),lambton-urban,2023,CTAS 3,10,0.65,,
+Lambton (Urban),lambton-urban,2023,CTAS 4,12,0.7,,
+Lambton (Urban),lambton-urban,2023,CTAS 5,15,0.8,,
+Lambton (Urban),lambton-urban,2023,SCA,6,0.45,,
+Lanark,lanark,2013,CTAS 1,8,0.55,0.698,1
+Lanark,lanark,2013,CTAS 2,10,0.55,0.734,1
+Lanark,lanark,2013,CTAS 3,10,0.55,0.72,1
+Lanark,lanark,2013,CTAS 4,10,0.55,0.723,1
+Lanark,lanark,2013,CTAS 5,10,0.55,0.745,1
+Lanark,lanark,2013,SCA,6,0.55,0.621,1
+Lanark,lanark,2014,CTAS 1,8,0.55,0.6242,1
+Lanark,lanark,2014,CTAS 2,10,0.55,0.7294,1
+Lanark,lanark,2014,CTAS 3,10,0.55,0.7389,1
+Lanark,lanark,2014,CTAS 4,10,0.55,0.7913,1
+Lanark,lanark,2014,CTAS 5,10,0.55,0.7594,1
+Lanark,lanark,2014,SCA,6,0.55,0.469,0
+Lanark,lanark,2015,CTAS 1,8,0.55,0.67,1
+Lanark,lanark,2015,CTAS 2,10,0.55,0.7,1
+Lanark,lanark,2015,CTAS 3,10,0.55,0.7,1
+Lanark,lanark,2015,CTAS 4,10,0.55,0.72,1
+Lanark,lanark,2015,CTAS 5,10,0.55,0.76,1
+Lanark,lanark,2015,SCA,6,0.55,0.46,0
+Lanark,lanark,2016,CTAS 1,8,0.55,0.656,1
+Lanark,lanark,2016,CTAS 2,10,0.55,0.781,1
+Lanark,lanark,2016,CTAS 3,10,0.55,0.737,1
+Lanark,lanark,2016,CTAS 4,10,0.55,0.732,1
+Lanark,lanark,2016,CTAS 5,10,0.55,0.756,1
+Lanark,lanark,2016,SCA,6,0.5,0.496,0
+Lanark,lanark,2017,CTAS 1,8,0.55,0.5774,1
+Lanark,lanark,2017,CTAS 2,10,0.55,0.7135,1
+Lanark,lanark,2017,CTAS 3,10,0.55,0.7171,1
+Lanark,lanark,2017,CTAS 4,10,0.55,0.7507,1
+Lanark,lanark,2017,CTAS 5,10,0.55,0.7302,1
+Lanark,lanark,2017,SCA,6,0.5,0.4665,0
+Lanark,lanark,2018,CTAS 1,8,0.55,0.566,1
+Lanark,lanark,2018,CTAS 2,10,0.55,0.63,1
+Lanark,lanark,2018,CTAS 3,10,0.55,0.733,1
+Lanark,lanark,2018,CTAS 4,10,0.55,0.77,1
+Lanark,lanark,2018,CTAS 5,10,0.55,0.733,1
+Lanark,lanark,2018,SCA,6,0.5,0.46,0
+Lanark,lanark,2019,CTAS 1,8,0.55,0.6,1
+Lanark,lanark,2019,CTAS 2,10,0.55,0.6772,1
+Lanark,lanark,2019,CTAS 3,10,0.55,0.7053,1
+Lanark,lanark,2019,CTAS 4,10,0.55,0.7429,1
+Lanark,lanark,2019,CTAS 5,10,0.55,0.7018,1
+Lanark,lanark,2019,SCA,6,0.5,0.4643,0
+Lanark,lanark,2020,CTAS 1,8,0.55,0.623,1
+Lanark,lanark,2020,CTAS 2,10,0.55,0.709,1
+Lanark,lanark,2020,CTAS 3,10,0.55,0.712,1
+Lanark,lanark,2020,CTAS 4,10,0.55,0.69,1
+Lanark,lanark,2020,CTAS 5,10,0.55,0.681,1
+Lanark,lanark,2020,SCA,6,0.5,0.348,0
+Lanark,lanark,2021,CTAS 1,8,0.55,0.442,0
+Lanark,lanark,2021,CTAS 2,10,0.55,0.673,1
+Lanark,lanark,2021,CTAS 3,10,0.55,0.69,1
+Lanark,lanark,2021,CTAS 4,10,0.55,0.704,1
+Lanark,lanark,2021,CTAS 5,10,0.55,0.672,1
+Lanark,lanark,2021,SCA,6,0.5,0.3,0
+Lanark,lanark,2022,CTAS 1,8,0.55,0.4865,0
+Lanark,lanark,2022,CTAS 2,10,0.55,0.6559,1
+Lanark,lanark,2022,CTAS 3,10,0.55,0.6549,1
+Lanark,lanark,2022,CTAS 4,10,0.55,0.6682,1
+Lanark,lanark,2022,CTAS 5,10,0.55,0.6727,1
+Lanark,lanark,2022,SCA,6,0.5,0.2917,0
+Lanark,lanark,2023,CTAS 1,8,0.55,,
+Lanark,lanark,2023,CTAS 2,10,0.55,,
+Lanark,lanark,2023,CTAS 3,10,0.55,,
+Lanark,lanark,2023,CTAS 4,10,0.55,,
+Lanark,lanark,2023,CTAS 5,10,0.55,,
+Lanark,lanark,2023,SCA,6,0.5,,
+Leeds and Grenville,leeds-and-grenville,2013,CTAS 1,8,0.52,0.441,0
+Leeds and Grenville,leeds-and-grenville,2013,CTAS 2,10,0.65,0.609,0
+Leeds and Grenville,leeds-and-grenville,2013,CTAS 3,10,0.65,0.603,0
+Leeds and Grenville,leeds-and-grenville,2013,CTAS 4,10,0.65,0.639,0
+Leeds and Grenville,leeds-and-grenville,2013,CTAS 5,10,0.65,0.622,0
+Leeds and Grenville,leeds-and-grenville,2013,SCA,6,0.42,0.379,0
+Leeds and Grenville,leeds-and-grenville,2014,CTAS 1,8,0.45,0.5294,1
+Leeds and Grenville,leeds-and-grenville,2014,CTAS 2,10,0.6,0.6298,1
+Leeds and Grenville,leeds-and-grenville,2014,CTAS 3,15,0.65,0.778,1
+Leeds and Grenville,leeds-and-grenville,2014,CTAS 4,20,0.65,0.9163,1
+Leeds and Grenville,leeds-and-grenville,2014,CTAS 5,30,0.65,0.99,1
+Leeds and Grenville,leeds-and-grenville,2014,SCA,6,0.3,0.4096,1
+Leeds and Grenville,leeds-and-grenville,2015,CTAS 1,8,0.45,0.4362,0
+Leeds and Grenville,leeds-and-grenville,2015,CTAS 2,10,0.6,0.609,1
+Leeds and Grenville,leeds-and-grenville,2015,CTAS 3,15,0.65,0.708,1
+Leeds and Grenville,leeds-and-grenville,2015,CTAS 4,20,0.65,0.9031,1
+Leeds and Grenville,leeds-and-grenville,2015,CTAS 5,30,0.65,0.9882,1
+Leeds and Grenville,leeds-and-grenville,2015,SCA,6,0.3,0.3333,1
+Leeds and Grenville,leeds-and-grenville,2016,CTAS 1,8,0.45,0.393,0
+Leeds and Grenville,leeds-and-grenville,2016,CTAS 2,10,0.6,0.57,0
+Leeds and Grenville,leeds-and-grenville,2016,CTAS 3,15,0.65,0.778,1
+Leeds and Grenville,leeds-and-grenville,2016,CTAS 4,20,0.65,0.917,1
+Leeds and Grenville,leeds-and-grenville,2016,CTAS 5,30,0.65,0.987,1
+Leeds and Grenville,leeds-and-grenville,2016,SCA,6,0.3,0.256,0
+Leeds and Grenville,leeds-and-grenville,2017,CTAS 1,8,0.45,0.6,1
+Leeds and Grenville,leeds-and-grenville,2017,CTAS 2,10,0.6,0.62,1
+Leeds and Grenville,leeds-and-grenville,2017,CTAS 3,15,0.65,0.79,1
+Leeds and Grenville,leeds-and-grenville,2017,CTAS 4,20,0.65,0.92,1
+Leeds and Grenville,leeds-and-grenville,2017,CTAS 5,30,0.65,0.99,1
+Leeds and Grenville,leeds-and-grenville,2017,SCA,6,0.3,0.41,1
+Leeds and Grenville,leeds-and-grenville,2018,CTAS 1,8,0.45,0.5148,1
+Leeds and Grenville,leeds-and-grenville,2018,CTAS 2,10,0.6,0.6495,1
+Leeds and Grenville,leeds-and-grenville,2018,CTAS 3,15,0.65,0.805,1
+Leeds and Grenville,leeds-and-grenville,2018,CTAS 4,20,0.65,0.9203,1
+Leeds and Grenville,leeds-and-grenville,2018,CTAS 5,30,0.65,0.9866,1
+Leeds and Grenville,leeds-and-grenville,2018,SCA,6,0.3,0.3523,1
+Leeds and Grenville,leeds-and-grenville,2019,CTAS 1,8,0.45,0.487,1
+Leeds and Grenville,leeds-and-grenville,2019,CTAS 2,10,0.6,0.629,1
+Leeds and Grenville,leeds-and-grenville,2019,CTAS 3,15,0.65,0.823,1
+Leeds and Grenville,leeds-and-grenville,2019,CTAS 4,20,0.65,0.934,1
+Leeds and Grenville,leeds-and-grenville,2019,CTAS 5,30,0.65,0.983,1
+Leeds and Grenville,leeds-and-grenville,2019,SCA,6,0.3,0.333,1
+Leeds and Grenville,leeds-and-grenville,2020,CTAS 1,8,0.45,0.524,1
+Leeds and Grenville,leeds-and-grenville,2020,CTAS 2,10,0.6,0.639,1
+Leeds and Grenville,leeds-and-grenville,2020,CTAS 3,15,0.75,0.847,1
+Leeds and Grenville,leeds-and-grenville,2020,CTAS 4,20,0.9,0.941,1
+Leeds and Grenville,leeds-and-grenville,2020,CTAS 5,30,0.9,0.998,1
+Leeds and Grenville,leeds-and-grenville,2020,SCA,6,0.3,0.354,1
+Leeds and Grenville,leeds-and-grenville,2021,CTAS 1,8,0.45,0.554,1
+Leeds and Grenville,leeds-and-grenville,2021,CTAS 2,10,0.6,0.64,1
+Leeds and Grenville,leeds-and-grenville,2021,CTAS 3,15,0.75,0.829,1
+Leeds and Grenville,leeds-and-grenville,2021,CTAS 4,20,0.9,0.942,1
+Leeds and Grenville,leeds-and-grenville,2021,CTAS 5,30,0.95,0.989,1
+Leeds and Grenville,leeds-and-grenville,2021,SCA,6,0.3,0.371,1
+Leeds and Grenville,leeds-and-grenville,2022,CTAS 1,8,0.45,0.46,1
+Leeds and Grenville,leeds-and-grenville,2022,CTAS 2,10,0.6,0.61,1
+Leeds and Grenville,leeds-and-grenville,2022,CTAS 3,15,0.75,0.81,1
+Leeds and Grenville,leeds-and-grenville,2022,CTAS 4,20,0.9,0.93,1
+Leeds and Grenville,leeds-and-grenville,2022,CTAS 5,30,0.95,0.99,1
+Leeds and Grenville,leeds-and-grenville,2022,SCA,6,0.3,0.273,0
+Leeds and Grenville,leeds-and-grenville,2023,CTAS 1,8,0.45,,
+Leeds and Grenville,leeds-and-grenville,2023,CTAS 2,10,0.6,,
+Leeds and Grenville,leeds-and-grenville,2023,CTAS 3,15,0.75,,
+Leeds and Grenville,leeds-and-grenville,2023,CTAS 4,20,0.9,,
+Leeds and Grenville,leeds-and-grenville,2023,CTAS 5,30,0.95,,
+Leeds and Grenville,leeds-and-grenville,2023,SCA,6,0.3,,
+Lennox and Addington,lennox-and-addington,2013,CTAS 1,8,0.5,0.442,0
+Lennox and Addington,lennox-and-addington,2013,CTAS 2,10,0.55,0.572,1
+Lennox and Addington,lennox-and-addington,2013,CTAS 3,15,0.55,0.752,1
+Lennox and Addington,lennox-and-addington,2013,CTAS 4,20,0.55,0.845,1
+Lennox and Addington,lennox-and-addington,2013,CTAS 5,25,0.55,0.872,1
+Lennox and Addington,lennox-and-addington,2013,SCA,6,,0.393,
+Lennox and Addington,lennox-and-addington,2014,CTAS 1,8,0.5,0.4386,0
+Lennox and Addington,lennox-and-addington,2014,CTAS 2,10,0.6,0.5526,0
+Lennox and Addington,lennox-and-addington,2014,CTAS 3,15,0.6,0.7482,1
+Lennox and Addington,lennox-and-addington,2014,CTAS 4,20,0.6,0.8604,1
+Lennox and Addington,lennox-and-addington,2014,CTAS 5,25,0.6,0.8519,1
+Lennox and Addington,lennox-and-addington,2014,SCA,6,,0.125,
+Lennox and Addington,lennox-and-addington,2015,CTAS 1,8,0.5,0.4266,0
+Lennox and Addington,lennox-and-addington,2015,CTAS 2,10,0.6,0.5481,0
+Lennox and Addington,lennox-and-addington,2015,CTAS 3,15,0.6,0.7477,1
+Lennox and Addington,lennox-and-addington,2015,CTAS 4,20,0.6,0.876,1
+Lennox and Addington,lennox-and-addington,2015,CTAS 5,25,0.6,0.9344,1
+Lennox and Addington,lennox-and-addington,2015,SCA,6,,0.3636,
+Lennox and Addington,lennox-and-addington,2016,CTAS 1,8,0.5,0.397,0
+Lennox and Addington,lennox-and-addington,2016,CTAS 2,10,0.6,0.544,0
+Lennox and Addington,lennox-and-addington,2016,CTAS 3,15,0.6,0.73,1
+Lennox and Addington,lennox-and-addington,2016,CTAS 4,20,0.6,0.88,1
+Lennox and Addington,lennox-and-addington,2016,CTAS 5,25,0.6,0.95,1
+Lennox and Addington,lennox-and-addington,2016,SCA,6,,0.387,
+Lennox and Addington,lennox-and-addington,2017,CTAS 1,8,0.5,0.5223,1
+Lennox and Addington,lennox-and-addington,2017,CTAS 2,10,0.6,0.5233,0
+Lennox and Addington,lennox-and-addington,2017,CTAS 3,15,0.6,0.7569,1
+Lennox and Addington,lennox-and-addington,2017,CTAS 4,20,0.6,0.8432,1
+Lennox and Addington,lennox-and-addington,2017,CTAS 5,25,0.6,0.8594,1
+Lennox and Addington,lennox-and-addington,2017,SCA,6,,0.4138,
+Lennox and Addington,lennox-and-addington,2018,CTAS 1,8,0.5,0.4328,0
+Lennox and Addington,lennox-and-addington,2018,CTAS 2,10,0.6,0.5359,0
+Lennox and Addington,lennox-and-addington,2018,CTAS 3,15,0.6,0.7744,1
+Lennox and Addington,lennox-and-addington,2018,CTAS 4,20,0.6,0.8788,1
+Lennox and Addington,lennox-and-addington,2018,CTAS 5,25,0.6,0.9305,1
+Lennox and Addington,lennox-and-addington,2018,SCA,6,,0.3158,
+Lennox and Addington,lennox-and-addington,2019,CTAS 1,8,0.5,0.4658,0
+Lennox and Addington,lennox-and-addington,2019,CTAS 2,10,0.6,0.5579,0
+Lennox and Addington,lennox-and-addington,2019,CTAS 3,15,0.6,0.7725,1
+Lennox and Addington,lennox-and-addington,2019,CTAS 4,20,0.6,0.8849,1
+Lennox and Addington,lennox-and-addington,2019,CTAS 5,25,0.6,0.9171,1
+Lennox and Addington,lennox-and-addington,2019,SCA,6,,0.2258,
+Lennox and Addington,lennox-and-addington,2020,CTAS 1,8,0.5,0.4507,0
+Lennox and Addington,lennox-and-addington,2020,CTAS 2,10,0.6,0.5741,0
+Lennox and Addington,lennox-and-addington,2020,CTAS 3,15,0.6,0.7886,1
+Lennox and Addington,lennox-and-addington,2020,CTAS 4,20,0.6,0.8709,1
+Lennox and Addington,lennox-and-addington,2020,CTAS 5,25,0.6,0.9093,1
+Lennox and Addington,lennox-and-addington,2020,SCA,6,,0.25,
+Lennox and Addington,lennox-and-addington,2021,CTAS 1,8,0.5,0.4167,0
+Lennox and Addington,lennox-and-addington,2021,CTAS 2,10,0.6,0.5307,0
+Lennox and Addington,lennox-and-addington,2021,CTAS 3,15,0.6,0.7792,1
+Lennox and Addington,lennox-and-addington,2021,CTAS 4,20,0.6,0.8603,1
+Lennox and Addington,lennox-and-addington,2021,CTAS 5,25,0.6,0.8928,1
+Lennox and Addington,lennox-and-addington,2021,SCA,6,,0.25,
+Lennox and Addington,lennox-and-addington,2022,CTAS 1,8,0.4,0.397,0
+Lennox and Addington,lennox-and-addington,2022,CTAS 2,15,0.6,0.76,1
+Lennox and Addington,lennox-and-addington,2022,CTAS 3,15,0.6,0.73,1
+Lennox and Addington,lennox-and-addington,2022,CTAS 4,20,0.6,0.82,1
+Lennox and Addington,lennox-and-addington,2022,CTAS 5,25,0.6,0.88,1
+Lennox and Addington,lennox-and-addington,2022,SCA,6,,0.21,
+Lennox and Addington,lennox-and-addington,2023,CTAS 1,8,0.4,,
+Lennox and Addington,lennox-and-addington,2023,CTAS 2,15,0.6,,
+Lennox and Addington,lennox-and-addington,2023,CTAS 3,15,0.6,,
+Lennox and Addington,lennox-and-addington,2023,CTAS 4,20,0.6,,
+Lennox and Addington,lennox-and-addington,2023,CTAS 5,25,0.6,,
+Lennox and Addington,lennox-and-addington,2023,SCA,6,,,
+Manitoulin-Sudbury,manitoulin-sudbury,2013,CTAS 1,8,0.25,0.321,1
+Manitoulin-Sudbury,manitoulin-sudbury,2013,CTAS 2,25,0.8,0.855,1
+Manitoulin-Sudbury,manitoulin-sudbury,2013,CTAS 3,25,0.8,0.877,1
+Manitoulin-Sudbury,manitoulin-sudbury,2013,CTAS 4,25,0.8,0.885,1
+Manitoulin-Sudbury,manitoulin-sudbury,2013,CTAS 5,25,0.8,0.935,1
+Manitoulin-Sudbury,manitoulin-sudbury,2013,SCA,6,0.15,0.168,1
+Manitoulin-Sudbury,manitoulin-sudbury,2014,CTAS 1,8,0.25,0.283,1
+Manitoulin-Sudbury,manitoulin-sudbury,2014,CTAS 2,25,0.8,0.836,1
+Manitoulin-Sudbury,manitoulin-sudbury,2014,CTAS 3,25,0.8,0.84,1
+Manitoulin-Sudbury,manitoulin-sudbury,2014,CTAS 4,25,0.8,0.836,1
+Manitoulin-Sudbury,manitoulin-sudbury,2014,CTAS 5,25,0.8,0.887,1
+Manitoulin-Sudbury,manitoulin-sudbury,2014,SCA,6,0.15,0.217,1
+Manitoulin-Sudbury,manitoulin-sudbury,2015,CTAS 1,8,0.25,0.357,1
+Manitoulin-Sudbury,manitoulin-sudbury,2015,CTAS 2,25,0.8,0.861,1
+Manitoulin-Sudbury,manitoulin-sudbury,2015,CTAS 3,25,0.8,0.893,1
+Manitoulin-Sudbury,manitoulin-sudbury,2015,CTAS 4,25,0.8,0.889,1
+Manitoulin-Sudbury,manitoulin-sudbury,2015,CTAS 5,25,0.8,0.889,1
+Manitoulin-Sudbury,manitoulin-sudbury,2015,SCA,6,0.2,0.321,1
+Manitoulin-Sudbury,manitoulin-sudbury,2016,CTAS 1,8,0.3,0.295,0
+Manitoulin-Sudbury,manitoulin-sudbury,2016,CTAS 2,15,0.65,0.664,1
+Manitoulin-Sudbury,manitoulin-sudbury,2016,CTAS 3,20,0.75,0.823,1
+Manitoulin-Sudbury,manitoulin-sudbury,2016,CTAS 4,25,0.85,0.895,1
+Manitoulin-Sudbury,manitoulin-sudbury,2016,CTAS 5,25,0.85,0.906,1
+Manitoulin-Sudbury,manitoulin-sudbury,2016,SCA,6,0.25,0.25,1
+Manitoulin-Sudbury,manitoulin-sudbury,2017,CTAS 1,8,0.3,0.305,1
+Manitoulin-Sudbury,manitoulin-sudbury,2017,CTAS 2,15,0.65,0.662,1
+Manitoulin-Sudbury,manitoulin-sudbury,2017,CTAS 3,20,0.75,0.837,1
+Manitoulin-Sudbury,manitoulin-sudbury,2017,CTAS 4,25,0.85,0.914,1
+Manitoulin-Sudbury,manitoulin-sudbury,2017,CTAS 5,25,0.85,0.867,1
+Manitoulin-Sudbury,manitoulin-sudbury,2017,SCA,6,0.25,0.379,1
+Manitoulin-Sudbury,manitoulin-sudbury,2018,CTAS 1,8,0.3,0.3333,1
+Manitoulin-Sudbury,manitoulin-sudbury,2018,CTAS 2,15,0.65,0.662,1
+Manitoulin-Sudbury,manitoulin-sudbury,2018,CTAS 3,20,0.8,0.8284,1
+Manitoulin-Sudbury,manitoulin-sudbury,2018,CTAS 4,25,0.85,0.856,1
+Manitoulin-Sudbury,manitoulin-sudbury,2018,CTAS 5,25,0.85,0.864,1
+Manitoulin-Sudbury,manitoulin-sudbury,2018,SCA,6,0.25,0.416,1
+Manitoulin-Sudbury,manitoulin-sudbury,2019,CTAS 1,8,0.3,0.305,1
+Manitoulin-Sudbury,manitoulin-sudbury,2019,CTAS 2,15,0.65,0.727,1
+Manitoulin-Sudbury,manitoulin-sudbury,2019,CTAS 3,20,0.8,0.78,0
+Manitoulin-Sudbury,manitoulin-sudbury,2019,CTAS 4,25,0.85,0.856,1
+Manitoulin-Sudbury,manitoulin-sudbury,2019,CTAS 5,25,0.85,0.863,1
+Manitoulin-Sudbury,manitoulin-sudbury,2019,SCA,6,0.3,0.385,1
+Manitoulin-Sudbury,manitoulin-sudbury,2020,CTAS 1,8,0.3,0.346,1
+Manitoulin-Sudbury,manitoulin-sudbury,2020,CTAS 2,15,0.65,0.6827,1
+Manitoulin-Sudbury,manitoulin-sudbury,2020,CTAS 3,20,0.75,0.8285,1
+Manitoulin-Sudbury,manitoulin-sudbury,2020,CTAS 4,25,0.85,0.9001,1
+Manitoulin-Sudbury,manitoulin-sudbury,2020,CTAS 5,25,0.85,0.9077,1
+Manitoulin-Sudbury,manitoulin-sudbury,2020,SCA,6,0.3,0.3854,1
+Manitoulin-Sudbury,manitoulin-sudbury,2021,CTAS 1,8,0.3,0.28,0
+Manitoulin-Sudbury,manitoulin-sudbury,2021,CTAS 2,15,0.65,0.62,0
+Manitoulin-Sudbury,manitoulin-sudbury,2021,CTAS 3,20,0.75,0.9,1
+Manitoulin-Sudbury,manitoulin-sudbury,2021,CTAS 4,25,0.85,0.83,0
+Manitoulin-Sudbury,manitoulin-sudbury,2021,CTAS 5,25,0.85,0.83,0
+Manitoulin-Sudbury,manitoulin-sudbury,2021,SCA,6,0.3,0.27,0
+Manitoulin-Sudbury,manitoulin-sudbury,2022,CTAS 1,8,0.3,0.35,1
+Manitoulin-Sudbury,manitoulin-sudbury,2022,CTAS 2,15,0.65,0.65,1
+Manitoulin-Sudbury,manitoulin-sudbury,2022,CTAS 3,20,0.75,0.77,1
+Manitoulin-Sudbury,manitoulin-sudbury,2022,CTAS 4,25,0.85,0.85,1
+Manitoulin-Sudbury,manitoulin-sudbury,2022,CTAS 5,25,0.85,0.88,1
+Manitoulin-Sudbury,manitoulin-sudbury,2022,SCA,6,0.3,0.24,0
+Manitoulin-Sudbury,manitoulin-sudbury,2023,CTAS 1,8,0.3,,
+Manitoulin-Sudbury,manitoulin-sudbury,2023,CTAS 2,15,0.65,,
+Manitoulin-Sudbury,manitoulin-sudbury,2023,CTAS 3,20,0.75,,
+Manitoulin-Sudbury,manitoulin-sudbury,2023,CTAS 4,25,0.85,,
+Manitoulin-Sudbury,manitoulin-sudbury,2023,CTAS 5,25,0.85,,
+Manitoulin-Sudbury,manitoulin-sudbury,2023,SCA,6,0.3,,
+Middlesex,middlesex,2013,CTAS 1,8,0.5,0.856,1
+Middlesex,middlesex,2013,CTAS 2,8,0.5,0.806,1
+Middlesex,middlesex,2013,CTAS 3,8,0.5,0.802,1
+Middlesex,middlesex,2013,CTAS 4,12,0.5,0.965,1
+Middlesex,middlesex,2013,CTAS 5,12,0.5,0.968,1
+Middlesex,middlesex,2013,SCA,6,0.5,0.771,1
+Middlesex,middlesex,2014,CTAS 1,8,0.5,0.8259,1
+Middlesex,middlesex,2014,CTAS 2,8,0.5,0.7741,1
+Middlesex,middlesex,2014,CTAS 3,8,0.5,0.6676,1
+Middlesex,middlesex,2014,CTAS 4,12,0.5,0.8833,1
+Middlesex,middlesex,2014,CTAS 5,12,0.5,0.8808,1
+Middlesex,middlesex,2014,SCA,6,0.5,0.7925,1
+Middlesex,middlesex,2015,CTAS 1,8,0.5,0.8378,1
+Middlesex,middlesex,2015,CTAS 2,8,0.5,0.7579,1
+Middlesex,middlesex,2015,CTAS 3,8,0.5,0.6509,1
+Middlesex,middlesex,2015,CTAS 4,12,0.5,0.8677,1
+Middlesex,middlesex,2015,CTAS 5,12,0.5,0.8507,1
+Middlesex,middlesex,2015,SCA,6,0.5,0.7882,1
+Middlesex,middlesex,2016,CTAS 1,8,0.75,0.791,1
+Middlesex,middlesex,2016,CTAS 2,8,0.75,0.728,0
+Middlesex,middlesex,2016,CTAS 3,10,0.75,0.794,1
+Middlesex,middlesex,2016,CTAS 4,12,0.75,0.857,1
+Middlesex,middlesex,2016,CTAS 5,12,0.75,0.84,1
+Middlesex,middlesex,2016,SCA,6,0.75,0.719,0
+Middlesex,middlesex,2017,CTAS 1,8,0.75,0.8122,1
+Middlesex,middlesex,2017,CTAS 2,8,0.75,0.7134,0
+Middlesex,middlesex,2017,CTAS 3,10,0.75,0.7818,1
+Middlesex,middlesex,2017,CTAS 4,12,0.75,0.84,1
+Middlesex,middlesex,2017,CTAS 5,12,0.75,0.8278,1
+Middlesex,middlesex,2017,SCA,6,0.75,0.7485,0
+Middlesex,middlesex,2018,CTAS 1,8,0.75,0.8017,1
+Middlesex,middlesex,2018,CTAS 2,8,0.75,0.7071,0
+Middlesex,middlesex,2018,CTAS 3,10,0.75,0.7696,1
+Middlesex,middlesex,2018,CTAS 4,12,0.75,0.829,1
+Middlesex,middlesex,2018,CTAS 5,12,0.75,0.8121,1
+Middlesex,middlesex,2018,SCA,6,0.75,0.7476,0
+Middlesex,middlesex,2019,CTAS 1,8,0.75,0.8022,1
+Middlesex,middlesex,2019,CTAS 2,8,0.75,0.6986,0
+Middlesex,middlesex,2019,CTAS 3,10,0.75,0.769,1
+Middlesex,middlesex,2019,CTAS 4,12,0.75,0.8231,1
+Middlesex,middlesex,2019,CTAS 5,12,0.75,0.8146,1
+Middlesex,middlesex,2019,SCA,6,0.75,0.7531,1
+Middlesex,middlesex,2020,CTAS 1,8,0.75,0.7761,1
+Middlesex,middlesex,2020,CTAS 2,8,0.75,0.6918,0
+Middlesex,middlesex,2020,CTAS 3,10,0.75,0.7719,1
+Middlesex,middlesex,2020,CTAS 4,12,0.75,0.8302,1
+Middlesex,middlesex,2020,CTAS 5,12,0.75,0.8391,1
+Middlesex,middlesex,2020,SCA,6,0.75,0.663,0
+Middlesex,middlesex,2021,CTAS 1,8,0.75,0.7766,1
+Middlesex,middlesex,2021,CTAS 2,8,0.75,0.6723,0
+Middlesex,middlesex,2021,CTAS 3,10,0.75,0.7473,0
+Middlesex,middlesex,2021,CTAS 4,12,0.75,0.8074,1
+Middlesex,middlesex,2021,CTAS 5,12,0.75,0.8123,1
+Middlesex,middlesex,2021,SCA,6,0.75,0.6642,0
+Middlesex,middlesex,2022,CTAS 1,8,0.7,0.7254,1
+Middlesex,middlesex,2022,CTAS 2,10,0.75,0.7804,1
+Middlesex,middlesex,2022,CTAS 3,15,0.8,0.8992,1
+Middlesex,middlesex,2022,CTAS 4,20,0.9,0.9586,1
+Middlesex,middlesex,2022,CTAS 5,20,0.9,0.9592,1
+Middlesex,middlesex,2022,SCA,6,0.6,0.6593,1
+Middlesex,middlesex,2023,CTAS 1,8,0.7,,
+Middlesex,middlesex,2023,CTAS 2,10,0.75,,
+Middlesex,middlesex,2023,CTAS 3,15,0.8,,
+Middlesex,middlesex,2023,CTAS 4,20,0.9,,
+Middlesex,middlesex,2023,CTAS 5,20,0.9,,
+Middlesex,middlesex,2023,SCA,6,0.6,,
+Muskoka,muskoka,2013,CTAS 1,8,0.45,0.51,1
+Muskoka,muskoka,2013,CTAS 2,14,0.75,0.8,1
+Muskoka,muskoka,2013,CTAS 3,14,0.75,0.8,1
+Muskoka,muskoka,2013,CTAS 4,16,0.75,0.86,1
+Muskoka,muskoka,2013,CTAS 5,16,0.75,0.82,1
+Muskoka,muskoka,2013,SCA,6,0.25,0.425,1
+Muskoka,muskoka,2014,CTAS 1,8,0.6,0.57,0
+Muskoka,muskoka,2014,CTAS 2,14,0.8,0.77,0
+Muskoka,muskoka,2014,CTAS 3,14,0.75,0.77,1
+Muskoka,muskoka,2014,CTAS 4,16,0.75,0.89,1
+Muskoka,muskoka,2014,CTAS 5,16,0.75,0.81,1
+Muskoka,muskoka,2014,SCA,6,0.65,0.57,0
+Muskoka,muskoka,2015,CTAS 1,8,0.45,0.5,1
+Muskoka,muskoka,2015,CTAS 2,14,0.75,0.79,1
+Muskoka,muskoka,2015,CTAS 3,14,0.75,0.81,1
+Muskoka,muskoka,2015,CTAS 4,16,0.75,0.87,1
+Muskoka,muskoka,2015,CTAS 5,16,0.75,0.82,1
+Muskoka,muskoka,2015,SCA,6,0.25,0.355,1
+Muskoka,muskoka,2016,CTAS 1,8,0.45,0.619,1
+Muskoka,muskoka,2016,CTAS 2,14,0.75,0.758,1
+Muskoka,muskoka,2016,CTAS 3,14,0.75,0.789,1
+Muskoka,muskoka,2016,CTAS 4,16,0.75,0.856,1
+Muskoka,muskoka,2016,CTAS 5,16,0.75,0.866,1
+Muskoka,muskoka,2016,SCA,6,0.25,0.292,1
+Muskoka,muskoka,2017,CTAS 1,8,0.45,0.6316,1
+Muskoka,muskoka,2017,CTAS 2,14,0.75,0.8013,1
+Muskoka,muskoka,2017,CTAS 3,14,0.75,0.7924,1
+Muskoka,muskoka,2017,CTAS 4,16,0.75,0.8325,1
+Muskoka,muskoka,2017,CTAS 5,16,0.75,0.8588,1
+Muskoka,muskoka,2017,SCA,6,0.25,0.3158,1
+Muskoka,muskoka,2018,CTAS 1,8,0.45,0.521,1
+Muskoka,muskoka,2018,CTAS 2,14,0.75,0.812,1
+Muskoka,muskoka,2018,CTAS 3,14,0.75,0.78,1
+Muskoka,muskoka,2018,CTAS 4,16,0.75,0.856,1
+Muskoka,muskoka,2018,CTAS 5,16,0.75,0.864,1
+Muskoka,muskoka,2018,SCA,6,0.25,0.309,1
+Muskoka,muskoka,2019,CTAS 1,8,0.45,0.6025,1
+Muskoka,muskoka,2019,CTAS 2,14,0.75,0.7502,1
+Muskoka,muskoka,2019,CTAS 3,14,0.75,0.7919,1
+Muskoka,muskoka,2019,CTAS 4,16,0.75,0.8492,1
+Muskoka,muskoka,2019,CTAS 5,16,0.75,0.8368,1
+Muskoka,muskoka,2019,SCA,6,0.25,0.422,1
+Muskoka,muskoka,2020,CTAS 1,8,0.45,0.5789,1
+Muskoka,muskoka,2020,CTAS 2,14,0.75,0.7483,0
+Muskoka,muskoka,2020,CTAS 3,14,0.75,0.8001,1
+Muskoka,muskoka,2020,CTAS 4,16,0.75,0.8383,1
+Muskoka,muskoka,2020,CTAS 5,16,0.75,0.8496,1
+Muskoka,muskoka,2020,SCA,6,0.25,0.375,1
+Muskoka,muskoka,2021,CTAS 1,8,0.45,0.6634,1
+Muskoka,muskoka,2021,CTAS 2,14,0.75,0.7742,1
+Muskoka,muskoka,2021,CTAS 3,14,0.75,0.7674,1
+Muskoka,muskoka,2021,CTAS 4,16,0.75,0.8225,1
+Muskoka,muskoka,2021,CTAS 5,16,0.75,0.8475,1
+Muskoka,muskoka,2021,SCA,6,0.25,0.475,1
+Muskoka,muskoka,2022,CTAS 1,8,0.45,0.54,1
+Muskoka,muskoka,2022,CTAS 2,14,0.75,0.75,1
+Muskoka,muskoka,2022,CTAS 3,14,0.75,0.76,1
+Muskoka,muskoka,2022,CTAS 4,16,0.75,0.82,1
+Muskoka,muskoka,2022,CTAS 5,16,0.75,0.8,1
+Muskoka,muskoka,2022,SCA,6,0.25,0.32,1
+Muskoka,muskoka,2023,CTAS 1,8,0.45,,
+Muskoka,muskoka,2023,CTAS 2,14,0.75,,
+Muskoka,muskoka,2023,CTAS 3,14,0.75,,
+Muskoka,muskoka,2023,CTAS 4,16,0.75,,
+Muskoka,muskoka,2023,CTAS 5,16,0.75,,
+Muskoka,muskoka,2023,SCA,6,0.25,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2013,CTAS 1,8,0.6,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2013,CTAS 2,8,0.6,1,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2013,CTAS 3,8,0.6,0.5,0
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2013,CTAS 4,8,0.6,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2013,CTAS 5,8,0.6,0.5,0
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2013,SCA,6,0.6,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2014,CTAS 1,8,0.6,0.1667,0
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2014,CTAS 2,8,0.6,0.6154,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2014,CTAS 3,8,0.6,0.7226,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2014,CTAS 4,8,0.6,0.6327,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2014,CTAS 5,8,0.6,0.6387,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2014,SCA,6,0.6,0.25,0
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2015,CTAS 1,8,0.45,0.5,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2015,CTAS 2,12,0.6,0.8333,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2015,CTAS 3,12,0.6,0.7606,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2015,CTAS 4,12,0.6,0.875,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2015,CTAS 5,12,0.6,0.8794,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2015,SCA,6,0.45,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2016,CTAS 1,8,0.45,0.417,0
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2016,CTAS 2,12,0.6,0.728,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2016,CTAS 3,12,0.6,0.785,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2016,CTAS 4,12,0.6,0.817,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2016,CTAS 5,12,0.6,0.821,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2016,SCA,6,0.45,0.333,0
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2017,CTAS 1,8,0.45,0.75,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2017,CTAS 2,12,0.6,0.71,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2017,CTAS 3,12,0.6,0.79,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2017,CTAS 4,12,0.6,0.79,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2017,CTAS 5,12,0.6,0.85,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2017,SCA,6,0.45,0.5,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2018,CTAS 1,8,0.45,1,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2018,CTAS 2,12,0.6,0.5918,0
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2018,CTAS 3,12,0.6,0.8359,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2018,CTAS 4,12,0.6,0.8462,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2018,CTAS 5,12,0.6,0.8548,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2018,SCA,6,0.45,1,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2019,CTAS 1,8,0.45,1,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2019,CTAS 2,12,0.6,0.7442,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2019,CTAS 3,12,0.6,0.7956,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2019,CTAS 4,12,0.6,0.8615,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2019,CTAS 5,12,0.6,0.863,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2019,SCA,6,0.45,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2020,CTAS 1,8,0.45,0.3333,0
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2020,CTAS 2,12,0.7,0.7576,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2020,CTAS 3,12,0.7,0.7938,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2020,CTAS 4,12,0.7,0.8388,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2020,CTAS 5,12,0.7,0.8359,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2020,SCA,6,0.45,0.5,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2021,CTAS 1,8,0.45,0.8,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2021,CTAS 2,12,0.75,0.6585,0
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2021,CTAS 3,12,0.75,0.79,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2021,CTAS 4,12,0.75,0.86,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2021,CTAS 5,12,0.75,0.84,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2021,SCA,6,0.45,1,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2022,CTAS 1,8,0.45,0.75,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2022,CTAS 2,12,0.75,0.8222,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2022,CTAS 3,12,0.75,0.8013,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2022,CTAS 4,12,0.75,0.7897,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2022,CTAS 5,12,0.75,0.7836,1
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2022,SCA,6,0.45,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2023,CTAS 1,8,0.45,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2023,CTAS 2,12,0.75,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2023,CTAS 3,12,0.75,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2023,CTAS 4,12,0.75,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2023,CTAS 5,12,0.75,,
+Naotkamegwanning First Nations (Whitefish Bay),naotkamegwanning-first-nations-whitefish-bay,2023,SCA,6,0.45,,
+Niagara,niagara,2013,CTAS 1,8,0.8,0.777,0
+Niagara,niagara,2013,CTAS 2,11,0.9,0.8595,0
+Niagara,niagara,2013,CTAS 3,15,0.9,0.931,1
+Niagara,niagara,2013,CTAS 4,20,0.9,0.973,1
+Niagara,niagara,2013,CTAS 5,30,0.9,0.998,1
+Niagara,niagara,2013,SCA,6,0.55,0.591,1
+Niagara,niagara,2014,CTAS 1,8,0.8,0.721,0
+Niagara,niagara,2014,CTAS 2,11,0.9,0.851,0
+Niagara,niagara,2014,CTAS 3,15,0.9,0.913,1
+Niagara,niagara,2014,CTAS 4,20,0.9,0.966,1
+Niagara,niagara,2014,CTAS 5,30,0.9,0.997,1
+Niagara,niagara,2014,SCA,6,0.55,0.588,1
+Niagara,niagara,2015,CTAS 1,8,0.8,0.761,0
+Niagara,niagara,2015,CTAS 2,11,0.9,0.839,0
+Niagara,niagara,2015,CTAS 3,15,0.9,0.899,0
+Niagara,niagara,2015,CTAS 4,20,0.9,0.942,1
+Niagara,niagara,2015,CTAS 5,30,0.9,0.994,1
+Niagara,niagara,2015,SCA,6,0.55,0.59,1
+Niagara,niagara,2016,CTAS 1,8,0.8,0.755,0
+Niagara,niagara,2016,CTAS 2,11,0.9,0.836,0
+Niagara,niagara,2016,CTAS 3,15,0.9,0.887,0
+Niagara,niagara,2016,CTAS 4,20,0.9,0.953,1
+Niagara,niagara,2016,CTAS 5,30,0.9,0.993,1
+Niagara,niagara,2016,SCA,6,0.55,0.531,0
+Niagara,niagara,2017,CTAS 1,8,0.8,0.7692,0
+Niagara,niagara,2017,CTAS 2,11,0.9,0.8246,0
+Niagara,niagara,2017,CTAS 3,15,0.9,0.8542,0
+Niagara,niagara,2017,CTAS 4,20,0.9,0.9195,1
+Niagara,niagara,2017,CTAS 5,30,0.9,0.9898,1
+Niagara,niagara,2017,SCA,6,0.55,0.6064,1
+Niagara,niagara,2018,CTAS 1,8,0.8,0.7617,0
+Niagara,niagara,2018,CTAS 2,11,0.9,0.8176,0
+Niagara,niagara,2018,CTAS 3,15,0.9,0.8279,0
+Niagara,niagara,2018,CTAS 4,20,0.9,0.8943,0
+Niagara,niagara,2018,CTAS 5,30,0.9,0.988,1
+Niagara,niagara,2018,SCA,6,0.55,0.5904,1
+Niagara,niagara,2019,CTAS 1,8,0.8,0.7259,0
+Niagara,niagara,2019,CTAS 2,11,0.9,0.9122,1
+Niagara,niagara,2019,CTAS 3,15,0.9,0.9241,1
+Niagara,niagara,2019,CTAS 4,20,0.9,0.9778,1
+Niagara,niagara,2019,CTAS 5,30,0.9,0.9968,1
+Niagara,niagara,2019,SCA,6,0.55,0.5874,1
+Niagara,niagara,2020,CTAS 1,8,0.8,0.7101,0
+Niagara,niagara,2020,CTAS 2,15,0.9,0.9025,1
+Niagara,niagara,2020,CTAS 3,30,0.9,0.8897,0
+Niagara,niagara,2020,CTAS 4,60,0.9,0.9611,1
+Niagara,niagara,2020,CTAS 5,,0.9,0.9975,1
+Niagara,niagara,2020,SCA,6,0.55,0.551,1
+Niagara,niagara,2021,CTAS 1,8,0.8,0.7081,0
+Niagara,niagara,2021,CTAS 2,15,0.9,0.8856,0
+Niagara,niagara,2021,CTAS 3,30,0.9,0.8445,0
+Niagara,niagara,2021,CTAS 4,60,0.9,0.9328,1
+Niagara,niagara,2021,CTAS 5,12,0.9,0.9897,1
+Niagara,niagara,2021,SCA,6,0.55,0.5486,0
+Niagara,niagara,2022,CTAS 1,8,0.8,0.692,0
+Niagara,niagara,2022,CTAS 2,15,0.9,0.865,0
+Niagara,niagara,2022,CTAS 3,30,0.9,0.819,0
+Niagara,niagara,2022,CTAS 4,60,0.9,0.907,1
+Niagara,niagara,2022,CTAS 5,12,0.9,0.976,1
+Niagara,niagara,2022,SCA,6,0.55,0.485,0
+Niagara,niagara,2023,CTAS 1,8,0.8,,
+Niagara,niagara,2023,CTAS 2,11,0.9,,
+Niagara,niagara,2023,CTAS 3,15,0.9,,
+Niagara,niagara,2023,CTAS 4,20,0.9,,
+Niagara,niagara,2023,CTAS 5,30,0.9,,
+Niagara,niagara,2023,SCA,6,0.55,,
+Nipissing,nipissing,2013,CTAS 1,8,0.7,0.728,1
+Nipissing,nipissing,2013,CTAS 2,,0.9,0.871,0
+Nipissing,nipissing,2013,CTAS 3,,0.9,0.888,0
+Nipissing,nipissing,2013,CTAS 4,,0.9,0.915,1
+Nipissing,nipissing,2013,CTAS 5,,0.9,0.9553,1
+Nipissing,nipissing,2013,SCA,6,0.7,0.5,0
+Nipissing,nipissing,2014,CTAS 1,8,0.7,0.6959,0
+Nipissing,nipissing,2014,CTAS 2,,0.9,0.8914,0
+Nipissing,nipissing,2014,CTAS 3,,0.9,0.8726,0
+Nipissing,nipissing,2014,CTAS 4,,0.9,0.9135,1
+Nipissing,nipissing,2014,CTAS 5,,0.9,0.9211,1
+Nipissing,nipissing,2014,SCA,6,0.6,0.425,0
+Nipissing,nipissing,2015,CTAS 1,8,0.7,0.6158,0
+Nipissing,nipissing,2015,CTAS 2,,0.9,0.8774,0
+Nipissing,nipissing,2015,CTAS 3,,0.9,0.8863,0
+Nipissing,nipissing,2015,CTAS 4,,0.9,0.9074,1
+Nipissing,nipissing,2015,CTAS 5,,0.9,0.9186,1
+Nipissing,nipissing,2015,SCA,6,0.4,0.4677,1
+Nipissing,nipissing,2016,CTAS 1,8,0.7,0.722,1
+Nipissing,nipissing,2016,CTAS 2,,0.9,0.883,0
+Nipissing,nipissing,2016,CTAS 3,,0.9,0.886,0
+Nipissing,nipissing,2016,CTAS 4,,0.9,0.907,1
+Nipissing,nipissing,2016,CTAS 5,,0.9,0.914,1
+Nipissing,nipissing,2016,SCA,6,0.4,0.34,0
+Nipissing,nipissing,2017,CTAS 1,8,0.7,0.6395,0
+Nipissing,nipissing,2017,CTAS 2,,0.9,0.8893,0
+Nipissing,nipissing,2017,CTAS 3,,0.9,0.8801,0
+Nipissing,nipissing,2017,CTAS 4,,0.9,0.9008,1
+Nipissing,nipissing,2017,CTAS 5,,0.9,0.9192,1
+Nipissing,nipissing,2017,SCA,6,0.4,0.377,0
+Nipissing,nipissing,2018,CTAS 1,8,0.7,0.6105,0
+Nipissing,nipissing,2018,CTAS 2,,0.9,0.8789,0
+Nipissing,nipissing,2018,CTAS 3,,0.9,0.8676,0
+Nipissing,nipissing,2018,CTAS 4,,0.9,0.8954,0
+Nipissing,nipissing,2018,CTAS 5,,0.9,0.8984,0
+Nipissing,nipissing,2018,SCA,6,0.4,0.3607,0
+Nipissing,nipissing,2019,CTAS 1,8,0.3,0.6919,1
+Nipissing,nipissing,2019,CTAS 2,16,0.8,0.8862,1
+Nipissing,nipissing,2019,CTAS 3,16,0.8,0.8827,1
+Nipissing,nipissing,2019,CTAS 4,16,0.8,0.8951,1
+Nipissing,nipissing,2019,CTAS 5,16,0.8,0.9098,1
+Nipissing,nipissing,2019,SCA,6,0.3,0.3913,1
+Nipissing,nipissing,2020,CTAS 1,8,0.7,0.7087,1
+Nipissing,nipissing,2020,CTAS 2,16,0.9,0.9054,1
+Nipissing,nipissing,2020,CTAS 3,16,0.9,0.9032,1
+Nipissing,nipissing,2020,CTAS 4,16,0.9,0.9255,1
+Nipissing,nipissing,2020,CTAS 5,16,0.9,0.9313,1
+Nipissing,nipissing,2020,SCA,6,0.4,0.533,1
+Nipissing,nipissing,2021,CTAS 1,8,0.7,0.702,1
+Nipissing,nipissing,2021,CTAS 2,15,0.9,0.9037,1
+Nipissing,nipissing,2021,CTAS 3,15,0.9,0.9098,1
+Nipissing,nipissing,2021,CTAS 4,15,0.9,0.9197,1
+Nipissing,nipissing,2021,CTAS 5,15,0.9,0.9188,1
+Nipissing,nipissing,2021,SCA,6,0.4,0.439,1
+Nipissing,nipissing,2022,CTAS 1,8,0.7,0.7492,1
+Nipissing,nipissing,2022,CTAS 2,15,0.9,0.892,0
+Nipissing,nipissing,2022,CTAS 3,15,0.9,0.8904,0
+Nipissing,nipissing,2022,CTAS 4,15,0.9,0.9161,1
+Nipissing,nipissing,2022,CTAS 5,15,0.9,0.9128,1
+Nipissing,nipissing,2022,SCA,6,0.4,0.5333,1
+Nipissing,nipissing,2023,CTAS 1,8,0.72,,
+Nipissing,nipissing,2023,CTAS 2,11,0.72,,
+Nipissing,nipissing,2023,CTAS 3,12,0.72,,
+Nipissing,nipissing,2023,CTAS 4,20,0.9,,
+Nipissing,nipissing,2023,CTAS 5,25,0.9,,
+Nipissing,nipissing,2023,SCA,6,0.42,,
+Norfolk,norfolk,2013,CTAS 1,8,0.5,0.658,1
+Norfolk,norfolk,2013,CTAS 2,13,0.9,0.901,1
+Norfolk,norfolk,2013,CTAS 3,13,0.9,0.865,0
+Norfolk,norfolk,2013,CTAS 4,20,0.9,0.976,1
+Norfolk,norfolk,2013,CTAS 5,30,0.9,0.992,1
+Norfolk,norfolk,2013,SCA,6,0.5,0.385,0
+Norfolk,norfolk,2014,CTAS 1,8,0.5,0.6142,1
+Norfolk,norfolk,2014,CTAS 2,13,0.9,0.8734,0
+Norfolk,norfolk,2014,CTAS 3,13,0.9,0.8694,0
+Norfolk,norfolk,2014,CTAS 4,20,0.9,0.9779,1
+Norfolk,norfolk,2014,CTAS 5,30,0.9,1,1
+Norfolk,norfolk,2014,SCA,6,0.4,0.4024,1
+Norfolk,norfolk,2015,CTAS 1,8,0.5,0.7042,1
+Norfolk,norfolk,2015,CTAS 2,13,0.9,0.8931,0
+Norfolk,norfolk,2015,CTAS 3,13,0.9,0.855,0
+Norfolk,norfolk,2015,CTAS 4,20,0.9,0.9708,1
+Norfolk,norfolk,2015,CTAS 5,30,0.9,1,1
+Norfolk,norfolk,2015,SCA,6,0.5,0.625,1
+Norfolk,norfolk,2016,CTAS 1,8,0.5,0.766,1
+Norfolk,norfolk,2016,CTAS 2,13,0.85,0.896,1
+Norfolk,norfolk,2016,CTAS 3,13,0.85,0.869,1
+Norfolk,norfolk,2016,CTAS 4,20,0.9,0.967,1
+Norfolk,norfolk,2016,CTAS 5,30,0.9,1,1
+Norfolk,norfolk,2016,SCA,6,0.5,0.625,1
+Norfolk,norfolk,2017,CTAS 1,8,0.5,0.6796,1
+Norfolk,norfolk,2017,CTAS 2,13,0.85,0.8554,1
+Norfolk,norfolk,2017,CTAS 3,13,0.85,0.8382,0
+Norfolk,norfolk,2017,CTAS 4,20,0.9,0.969,1
+Norfolk,norfolk,2017,CTAS 5,30,0.9,0.9972,1
+Norfolk,norfolk,2017,SCA,6,0.5,0.2941,0
+Norfolk,norfolk,2018,CTAS 1,8,0.5,0.56,1
+Norfolk,norfolk,2018,CTAS 2,13,0.85,0.8648,1
+Norfolk,norfolk,2018,CTAS 3,13,0.85,0.8476,0
+Norfolk,norfolk,2018,CTAS 4,20,0.9,0.9727,1
+Norfolk,norfolk,2018,CTAS 5,30,0.9,0.9974,1
+Norfolk,norfolk,2018,SCA,6,0.5,0.4,0
+Norfolk,norfolk,2019,CTAS 1,8,0.5,0.6449,1
+Norfolk,norfolk,2019,CTAS 2,13,0.85,0.8586,1
+Norfolk,norfolk,2019,CTAS 3,13,0.85,0.8491,0
+Norfolk,norfolk,2019,CTAS 4,20,0.9,0.9678,1
+Norfolk,norfolk,2019,CTAS 5,20,0.9,0.9765,1
+Norfolk,norfolk,2019,SCA,6,0.5,0.3333,0
+Norfolk,norfolk,2020,CTAS 1,8,0.5,0.5741,1
+Norfolk,norfolk,2020,CTAS 2,13,0.85,0.842,0
+Norfolk,norfolk,2020,CTAS 3,13,0.85,0.827,0
+Norfolk,norfolk,2020,CTAS 4,20,0.9,0.9597,1
+Norfolk,norfolk,2020,CTAS 5,20,0.9,0.9427,1
+Norfolk,norfolk,2020,SCA,6,0.5,0.4048,0
+Norfolk,norfolk,2021,CTAS 1,8,0.5,0.5714,1
+Norfolk,norfolk,2021,CTAS 2,13,0.85,0.8455,0
+Norfolk,norfolk,2021,CTAS 3,13,0.85,0.8559,1
+Norfolk,norfolk,2021,CTAS 4,20,0.9,0.9604,1
+Norfolk,norfolk,2021,CTAS 5,20,0.9,0.9688,1
+Norfolk,norfolk,2021,SCA,6,0.5,0.4032,0
+Norfolk,norfolk,2022,CTAS 1,8,0.5,0.597,1
+Norfolk,norfolk,2022,CTAS 2,13,0.85,0.806,0
+Norfolk,norfolk,2022,CTAS 3,13,0.85,0.814,0
+Norfolk,norfolk,2022,CTAS 4,20,0.9,0.962,1
+Norfolk,norfolk,2022,CTAS 5,20,0.9,0.95,1
+Norfolk,norfolk,2022,SCA,6,0.5,0.441,0
+Norfolk,norfolk,2023,CTAS 1,8,0.5,,
+Norfolk,norfolk,2023,CTAS 2,13,0.8,,
+Norfolk,norfolk,2023,CTAS 3,13,0.8,,
+Norfolk,norfolk,2023,CTAS 4,20,0.9,,
+Norfolk,norfolk,2023,CTAS 5,20,0.9,,
+Norfolk,norfolk,2023,SCA,6,0.4,,
+Northumberland,northumberland,2013,CTAS 1,8,0.55,0.5,0
+Northumberland,northumberland,2013,CTAS 2,10,0.65,0.59,0
+Northumberland,northumberland,2013,CTAS 3,10,0.65,0.65,1
+Northumberland,northumberland,2013,CTAS 4,10,0.65,0.63,0
+Northumberland,northumberland,2013,CTAS 5,10,0.65,0.65,1
+Northumberland,northumberland,2013,SCA,6,0.45,0.46,1
+Northumberland,northumberland,2014,CTAS 1,8,0.55,0.51,0
+Northumberland,northumberland,2014,CTAS 2,10,0.65,0.6176,0
+Northumberland,northumberland,2014,CTAS 3,10,0.65,0.6567,1
+Northumberland,northumberland,2014,CTAS 4,10,0.65,0.9262,1
+Northumberland,northumberland,2014,CTAS 5,10,0.65,0.6429,0
+Northumberland,northumberland,2014,SCA,6,0.45,0.1923,0
+Northumberland,northumberland,2015,CTAS 1,8,0.55,0.58,1
+Northumberland,northumberland,2015,CTAS 2,10,0.65,0.5886,0
+Northumberland,northumberland,2015,CTAS 3,10,0.65,0.62,0
+Northumberland,northumberland,2015,CTAS 4,10,0.65,0.6379,0
+Northumberland,northumberland,2015,CTAS 5,10,0.65,0.5746,0
+Northumberland,northumberland,2015,SCA,6,0.45,0.4,0
+Northumberland,northumberland,2016,CTAS 1,8,0.55,0.52,0
+Northumberland,northumberland,2016,CTAS 2,10,0.65,0.604,0
+Northumberland,northumberland,2016,CTAS 3,10,0.65,0.651,1
+Northumberland,northumberland,2016,CTAS 4,10,0.65,0.695,1
+Northumberland,northumberland,2016,CTAS 5,10,0.65,0.657,1
+Northumberland,northumberland,2016,SCA,6,0.45,0.4,0
+Northumberland,northumberland,2017,CTAS 1,8,0.55,0.51,0
+Northumberland,northumberland,2017,CTAS 2,10,0.65,0.6273,0
+Northumberland,northumberland,2017,CTAS 3,10,0.65,0.6511,1
+Northumberland,northumberland,2017,CTAS 4,10,0.65,0.6644,1
+Northumberland,northumberland,2017,CTAS 5,10,0.65,0.6055,0
+Northumberland,northumberland,2017,SCA,6,0.45,0.278,0
+Northumberland,northumberland,2018,CTAS 1,8,0.55,0.5329,0
+Northumberland,northumberland,2018,CTAS 2,10,0.65,0.6206,0
+Northumberland,northumberland,2018,CTAS 3,10,0.65,0.6364,0
+Northumberland,northumberland,2018,CTAS 4,10,0.65,0.6842,1
+Northumberland,northumberland,2018,CTAS 5,10,0.65,0.6811,1
+Northumberland,northumberland,2018,SCA,6,0.45,0.2453,0
+Northumberland,northumberland,2019,CTAS 1,8,0.55,0.6034,1
+Northumberland,northumberland,2019,CTAS 2,10,0.65,0.6741,1
+Northumberland,northumberland,2019,CTAS 3,10,0.65,0.6611,1
+Northumberland,northumberland,2019,CTAS 4,10,0.65,0.6903,1
+Northumberland,northumberland,2019,CTAS 5,10,0.65,0.6681,1
+Northumberland,northumberland,2019,SCA,6,0.45,0.4783,1
+Northumberland,northumberland,2020,CTAS 1,8,0.55,0.6087,1
+Northumberland,northumberland,2020,CTAS 2,10,0.65,0.6668,1
+Northumberland,northumberland,2020,CTAS 3,10,0.65,0.6558,1
+Northumberland,northumberland,2020,CTAS 4,10,0.65,0.7058,1
+Northumberland,northumberland,2020,CTAS 5,10,0.65,0.6897,1
+Northumberland,northumberland,2020,SCA,6,0.45,0.4361,0
+Northumberland,northumberland,2021,CTAS 1,8,0.55,0.5323,0
+Northumberland,northumberland,2021,CTAS 2,10,0.65,0.6691,1
+Northumberland,northumberland,2021,CTAS 3,10,0.65,0.6644,1
+Northumberland,northumberland,2021,CTAS 4,10,0.65,0.69,1
+Northumberland,northumberland,2021,CTAS 5,10,0.65,0.6497,0
+Northumberland,northumberland,2021,SCA,6,0.45,0.4223,0
+Northumberland,northumberland,2022,CTAS 1,8,0.55,0.5198,0
+Northumberland,northumberland,2022,CTAS 2,10,0.65,0.6196,0
+Northumberland,northumberland,2022,CTAS 3,10,0.65,0.6018,0
+Northumberland,northumberland,2022,CTAS 4,10,0.65,0.6253,0
+Northumberland,northumberland,2022,CTAS 5,10,0.65,0.6302,0
+Northumberland,northumberland,2022,SCA,6,0.4,0.3247,0
+Northumberland,northumberland,2023,CTAS 1,8,0.55,,
+Northumberland,northumberland,2023,CTAS 2,10,0.65,,
+Northumberland,northumberland,2023,CTAS 3,10,0.65,,
+Northumberland,northumberland,2023,CTAS 4,15,0.65,,
+Northumberland,northumberland,2023,CTAS 5,20,0.65,,
+Northumberland,northumberland,2023,SCA,6,0.4,,
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2013,CTAS 1,8,0.5,1,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2013,CTAS 2,14,0.8,0.95,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2013,CTAS 3,18,0.8,0.98,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2013,CTAS 4,18,0.8,0.98,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2013,CTAS 5,18,0.8,0.98,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2013,SCA,6,0.5,0.67,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2014,CTAS 1,8,0.5,0.67,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2014,CTAS 2,14,0.8,0.91,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2014,CTAS 3,18,0.8,0.98,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2014,CTAS 4,18,0.8,0.84,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2014,CTAS 5,18,0.8,1,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2014,SCA,6,0.5,0.5,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2015,CTAS 1,8,0.5,0.75,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2015,CTAS 2,14,0.8,0.93,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2015,CTAS 3,18,0.8,0.97,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2015,CTAS 4,18,0.8,1,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2015,CTAS 5,18,0.8,1,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2015,SCA,6,0.5,0.66,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2016,CTAS 1,8,0.5,0.8,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2016,CTAS 2,14,0.8,0.97,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2016,CTAS 3,18,0.8,0.93,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2016,CTAS 4,18,0.8,0.98,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2016,CTAS 5,18,0.8,0.99,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2016,SCA,6,0.5,1,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2017,CTAS 1,8,0.5,0.45,0
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2017,CTAS 2,14,0.8,0.93,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2017,CTAS 3,18,0.8,0.95,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2017,CTAS 4,18,0.8,0.99,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2017,CTAS 5,18,0.8,1,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2017,SCA,6,0.5,0.8,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2018,CTAS 1,8,0.5,0.897,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2018,CTAS 2,14,0.8,0.928,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2018,CTAS 3,18,0.8,0.961,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2018,CTAS 4,18,0.8,0.955,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2018,CTAS 5,18,0.8,0.978,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2018,SCA,6,0.5,0.693,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2019,CTAS 1,8,0.5,0.65,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2019,CTAS 2,14,0.75,0.8,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2019,CTAS 3,18,0.75,0.85,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2019,CTAS 4,18,0.75,0.95,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2019,CTAS 5,18,0.75,0.95,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2019,SCA,6,0.5,0.7,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2020,CTAS 1,8,0.5,1,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2020,CTAS 2,14,0.75,0.984,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2020,CTAS 3,18,0.75,0.9507,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2020,CTAS 4,18,0.75,0.9151,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2020,CTAS 5,18,0.75,1,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2020,SCA,6,0.5,1,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2021,CTAS 1,8,0.5,0.6,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2021,CTAS 2,14,0.75,0.7923,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2021,CTAS 3,18,0.75,0.8762,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2021,CTAS 4,18,0.75,0.8952,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2021,CTAS 5,18,0.75,0.8235,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2021,SCA,6,0.5,,
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2022,CTAS 1,8,0.5,0.75,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2022,CTAS 2,14,0.75,0.7838,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2022,CTAS 3,18,0.75,0.8489,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2022,CTAS 4,18,0.75,0.7808,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2022,CTAS 5,18,0.75,0.9412,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2022,SCA,6,0.5,1,1
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2023,CTAS 1,8,0.5,,
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2023,CTAS 2,14,0.75,,
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2023,CTAS 3,18,0.75,,
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2023,CTAS 4,18,0.75,,
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2023,CTAS 5,18,0.75,,
+Oneida Nation of the Thames,oneida-nation-of-the-thames,2023,SCA,6,0.5,,
+Ottawa,ottawa,2013,CTAS 1,8,0.75,0.836,1
+Ottawa,ottawa,2013,CTAS 2,10,0.75,0.855,1
+Ottawa,ottawa,2013,CTAS 3,15,0.75,0.954,1
+Ottawa,ottawa,2013,CTAS 4,20,0.75,0.987,1
+Ottawa,ottawa,2013,CTAS 5,25,0.75,0.996,1
+Ottawa,ottawa,2013,SCA,6,0.65,0.735,1
+Ottawa,ottawa,2014,CTAS 1,8,0.75,0.795,1
+Ottawa,ottawa,2014,CTAS 2,10,0.75,0.829,1
+Ottawa,ottawa,2014,CTAS 3,15,0.75,0.935,1
+Ottawa,ottawa,2014,CTAS 4,20,0.75,0.98,1
+Ottawa,ottawa,2014,CTAS 5,25,0.75,0.992,1
+Ottawa,ottawa,2014,SCA,6,0.65,0.63,0
+Ottawa,ottawa,2015,CTAS 1,8,0.75,0.73,0
+Ottawa,ottawa,2015,CTAS 2,10,0.75,0.81,1
+Ottawa,ottawa,2015,CTAS 3,15,0.75,0.918,1
+Ottawa,ottawa,2015,CTAS 4,20,0.75,0.964,1
+Ottawa,ottawa,2015,CTAS 5,25,0.75,0.976,1
+Ottawa,ottawa,2015,SCA,6,0.65,0.637,0
+Ottawa,ottawa,2016,CTAS 1,8,0.75,0.732,0
+Ottawa,ottawa,2016,CTAS 2,10,0.75,0.786,1
+Ottawa,ottawa,2016,CTAS 3,15,0.75,0.909,1
+Ottawa,ottawa,2016,CTAS 4,20,0.75,0.956,1
+Ottawa,ottawa,2016,CTAS 5,25,0.75,0.975,1
+Ottawa,ottawa,2016,SCA,6,0.65,0.693,1
+Ottawa,ottawa,2017,CTAS 1,8,0.75,0.773,1
+Ottawa,ottawa,2017,CTAS 2,10,0.75,0.796,1
+Ottawa,ottawa,2017,CTAS 3,15,0.75,0.912,1
+Ottawa,ottawa,2017,CTAS 4,20,0.75,0.948,1
+Ottawa,ottawa,2017,CTAS 5,25,0.75,0.971,1
+Ottawa,ottawa,2017,SCA,6,0.65,0.682,1
+Ottawa,ottawa,2018,CTAS 1,8,0.75,0.78,1
+Ottawa,ottawa,2018,CTAS 2,10,0.75,0.803,1
+Ottawa,ottawa,2018,CTAS 3,15,0.75,0.915,1
+Ottawa,ottawa,2018,CTAS 4,20,0.75,0.948,1
+Ottawa,ottawa,2018,CTAS 5,25,0.75,0.966,1
+Ottawa,ottawa,2018,SCA,6,0.65,0.732,1
+Ottawa,ottawa,2019,CTAS 1,8,0.75,0.751,1
+Ottawa,ottawa,2019,CTAS 2,10,0.75,0.772,1
+Ottawa,ottawa,2019,CTAS 3,15,0.75,0.889,1
+Ottawa,ottawa,2019,CTAS 4,20,0.75,0.935,1
+Ottawa,ottawa,2019,CTAS 5,25,0.75,0.965,1
+Ottawa,ottawa,2019,SCA,6,0.65,0.761,1
+Ottawa,ottawa,2020,CTAS 1,8,0.7,0.757,1
+Ottawa,ottawa,2020,CTAS 2,10,0.8,0.766,0
+Ottawa,ottawa,2020,CTAS 3,15,0.9,0.891,0
+Ottawa,ottawa,2020,CTAS 4,15,0.8,0.944,1
+Ottawa,ottawa,2020,CTAS 5,15,0.8,0.966,1
+Ottawa,ottawa,2020,SCA,6,,0.773,
+Ottawa,ottawa,2021,CTAS 1,8,0.75,0.668,0
+Ottawa,ottawa,2021,CTAS 2,10,0.75,0.712,0
+Ottawa,ottawa,2021,CTAS 3,15,0.75,0.859,1
+Ottawa,ottawa,2021,CTAS 4,20,0.75,0.921,1
+Ottawa,ottawa,2021,CTAS 5,25,0.75,0.947,1
+Ottawa,ottawa,2021,SCA,6,0.65,0.638,0
+Ottawa,ottawa,2022,CTAS 1,8,0.75,0.618,0
+Ottawa,ottawa,2022,CTAS 2,10,0.75,0.632,0
+Ottawa,ottawa,2022,CTAS 3,15,0.75,0.763,1
+Ottawa,ottawa,2022,CTAS 4,20,0.75,0.834,1
+Ottawa,ottawa,2022,CTAS 5,25,0.75,0.867,1
+Ottawa,ottawa,2022,SCA,6,0.65,0.484,0
+Ottawa,ottawa,2023,CTAS 1,8,0.75,,
+Ottawa,ottawa,2023,CTAS 2,10,0.75,,
+Ottawa,ottawa,2023,CTAS 3,15,0.75,,
+Ottawa,ottawa,2023,CTAS 4,20,0.75,,
+Ottawa,ottawa,2023,CTAS 5,25,0.75,,
+Ottawa,ottawa,2023,SCA,6,0.65,,
+Oxford,oxford,2013,CTAS 1,8,0.7,0.72,1
+Oxford,oxford,2013,CTAS 2,10,0.8,0.867,1
+Oxford,oxford,2013,CTAS 3,15,0.9,0.962,1
+Oxford,oxford,2013,CTAS 4,15,0.8,0.963,1
+Oxford,oxford,2013,CTAS 5,15,0.8,0.959,1
+Oxford,oxford,2013,SCA,6,,0.419,
+Oxford,oxford,2014,CTAS 1,8,0.7,0.701,1
+Oxford,oxford,2014,CTAS 2,10,0.8,0.84,1
+Oxford,oxford,2014,CTAS 3,15,0.9,0.94,1
+Oxford,oxford,2014,CTAS 4,15,0.8,0.936,1
+Oxford,oxford,2014,CTAS 5,15,0.8,0.914,1
+Oxford,oxford,2014,SCA,6,,0.353,
+Oxford,oxford,2015,CTAS 1,8,0.7,0.731,1
+Oxford,oxford,2015,CTAS 2,10,0.8,0.807,1
+Oxford,oxford,2015,CTAS 3,15,0.9,0.934,1
+Oxford,oxford,2015,CTAS 4,15,0.8,0.932,1
+Oxford,oxford,2015,CTAS 5,15,0.8,0.928,1
+Oxford,oxford,2015,SCA,6,,0.465,
+Oxford,oxford,2016,CTAS 1,8,0.7,0.767,1
+Oxford,oxford,2016,CTAS 2,10,0.8,0.819,1
+Oxford,oxford,2016,CTAS 3,15,0.9,0.931,1
+Oxford,oxford,2016,CTAS 4,15,0.8,0.924,1
+Oxford,oxford,2016,CTAS 5,15,0.8,0.913,1
+Oxford,oxford,2016,SCA,6,,0.516,
+Oxford,oxford,2017,CTAS 1,8,0.7,0.755,1
+Oxford,oxford,2017,CTAS 2,10,0.8,0.81,1
+Oxford,oxford,2017,CTAS 3,15,0.9,0.927,1
+Oxford,oxford,2017,CTAS 4,15,0.8,0.907,1
+Oxford,oxford,2017,CTAS 5,15,0.8,0.917,1
+Oxford,oxford,2017,SCA,6,,0.4,
+Oxford,oxford,2018,CTAS 1,8,0.7,0.756,1
+Oxford,oxford,2018,CTAS 2,10,0.8,0.8281,1
+Oxford,oxford,2018,CTAS 3,15,0.9,0.9283,1
+Oxford,oxford,2018,CTAS 4,15,0.8,0.9263,1
+Oxford,oxford,2018,CTAS 5,15,0.8,0.913,1
+Oxford,oxford,2018,SCA,6,,0.6184,
+Oxford,oxford,2019,CTAS 1,8,0.7,0.8105,1
+Oxford,oxford,2019,CTAS 2,10,0.8,0.8354,1
+Oxford,oxford,2019,CTAS 3,15,0.9,0.9372,1
+Oxford,oxford,2019,CTAS 4,15,0.8,0.931,1
+Oxford,oxford,2019,CTAS 5,15,0.8,0.9459,1
+Oxford,oxford,2019,SCA,6,,0.5333,
+Oxford,oxford,2020,CTAS 1,8,0.75,0.7661,1
+Oxford,oxford,2020,CTAS 2,10,0.75,0.8426,1
+Oxford,oxford,2020,CTAS 3,15,0.75,0.9497,1
+Oxford,oxford,2020,CTAS 4,20,0.75,0.9415,1
+Oxford,oxford,2020,CTAS 5,25,0.75,0.9552,1
+Oxford,oxford,2020,SCA,6,0.65,0.5238,0
+Oxford,oxford,2021,CTAS 1,8,0.7,0.7542,1
+Oxford,oxford,2021,CTAS 2,10,0.8,0.813,1
+Oxford,oxford,2021,CTAS 3,15,0.9,0.949,1
+Oxford,oxford,2021,CTAS 4,15,0.8,0.9372,1
+Oxford,oxford,2021,CTAS 5,15,0.8,0.9188,1
+Oxford,oxford,2021,SCA,6,,0.481,
+Oxford,oxford,2022,CTAS 1,8,0.7,0.7489,1
+Oxford,oxford,2022,CTAS 2,10,0.8,0.8025,1
+Oxford,oxford,2022,CTAS 3,15,0.9,0.9161,1
+Oxford,oxford,2022,CTAS 4,15,0.8,0.8975,1
+Oxford,oxford,2022,CTAS 5,15,0.8,0.9031,1
+Oxford,oxford,2022,SCA,6,,0.5455,
+Oxford,oxford,2023,CTAS 1,8,0.7,,
+Oxford,oxford,2023,CTAS 2,10,0.8,,
+Oxford,oxford,2023,CTAS 3,15,0.9,,
+Oxford,oxford,2023,CTAS 4,15,0.8,,
+Oxford,oxford,2023,CTAS 5,15,0.8,,
+Oxford,oxford,2023,SCA,6,,,
+Parry Sound,parry-sound,2013,CTAS 1,8,0.43,0.412,0
+Parry Sound,parry-sound,2013,CTAS 2,11,0.5,0.521,1
+Parry Sound,parry-sound,2013,CTAS 3,12,0.5,0.53,1
+Parry Sound,parry-sound,2013,CTAS 4,13,0.5,0.652,1
+Parry Sound,parry-sound,2013,CTAS 5,15,0.75,0.65,0
+Parry Sound,parry-sound,2013,SCA,6,0.33,0.303,0
+Parry Sound,parry-sound,2014,CTAS 1,8,0.43,0.34,0
+Parry Sound,parry-sound,2014,CTAS 2,11,0.5,0.41,0
+Parry Sound,parry-sound,2014,CTAS 3,12,0.5,0.55,1
+Parry Sound,parry-sound,2014,CTAS 4,13,0.5,0.58,1
+Parry Sound,parry-sound,2014,CTAS 5,15,0.75,0.79,1
+Parry Sound,parry-sound,2014,SCA,6,0.33,0.4,1
+Parry Sound,parry-sound,2015,CTAS 1,8,0.33,0.3,0
+Parry Sound,parry-sound,2015,CTAS 2,11,0.45,0.55,1
+Parry Sound,parry-sound,2015,CTAS 3,12,0.5,0.55,1
+Parry Sound,parry-sound,2015,CTAS 4,13,0.5,0.65,1
+Parry Sound,parry-sound,2015,CTAS 5,15,0.75,0.69,0
+Parry Sound,parry-sound,2015,SCA,6,0.4,0.15,0
+Parry Sound,parry-sound,2016,CTAS 1,8,0.35,0.34,0
+Parry Sound,parry-sound,2016,CTAS 2,11,0.5,0.54,1
+Parry Sound,parry-sound,2016,CTAS 3,12,0.55,0.57,1
+Parry Sound,parry-sound,2016,CTAS 4,13,0.6,0.63,1
+Parry Sound,parry-sound,2016,CTAS 5,15,0.75,0.7,0
+Parry Sound,parry-sound,2016,SCA,6,0.35,0.43,1
+Parry Sound,parry-sound,2017,CTAS 1,8,0.35,0.36,1
+Parry Sound,parry-sound,2017,CTAS 2,11,0.5,0.55,1
+Parry Sound,parry-sound,2017,CTAS 3,12,0.55,0.58,1
+Parry Sound,parry-sound,2017,CTAS 4,13,0.6,0.65,1
+Parry Sound,parry-sound,2017,CTAS 5,15,0.75,0.71,0
+Parry Sound,parry-sound,2017,SCA,6,0.35,0.28,0
+Parry Sound,parry-sound,2018,CTAS 1,8,0.35,0.28,0
+Parry Sound,parry-sound,2018,CTAS 2,11,0.5,0.56,1
+Parry Sound,parry-sound,2018,CTAS 3,12,0.55,0.54,0
+Parry Sound,parry-sound,2018,CTAS 4,13,0.6,0.65,1
+Parry Sound,parry-sound,2018,CTAS 5,15,0.75,0.73,0
+Parry Sound,parry-sound,2018,SCA,6,0.35,0.14,0
+Parry Sound,parry-sound,2019,CTAS 1,8,0.35,0.3,0
+Parry Sound,parry-sound,2019,CTAS 2,11,0.5,0.51,1
+Parry Sound,parry-sound,2019,CTAS 3,12,0.55,0.57,1
+Parry Sound,parry-sound,2019,CTAS 4,13,0.6,0.62,1
+Parry Sound,parry-sound,2019,CTAS 5,15,0.75,0.74,0
+Parry Sound,parry-sound,2019,SCA,6,0.3,0.28,0
+Parry Sound,parry-sound,2020,CTAS 1,8,0.35,0.38,1
+Parry Sound,parry-sound,2020,CTAS 2,11,0.5,0.52,1
+Parry Sound,parry-sound,2020,CTAS 3,12,0.55,0.54,0
+Parry Sound,parry-sound,2020,CTAS 4,13,0.6,0.66,1
+Parry Sound,parry-sound,2020,CTAS 5,15,0.75,0.73,0
+Parry Sound,parry-sound,2020,SCA,6,0.3,0.26,0
+Parry Sound,parry-sound,2021,CTAS 1,8,0.35,0.37,1
+Parry Sound,parry-sound,2021,CTAS 2,11,0.5,0.5,1
+Parry Sound,parry-sound,2021,CTAS 3,12,0.55,0.57,1
+Parry Sound,parry-sound,2021,CTAS 4,13,0.6,0.66,1
+Parry Sound,parry-sound,2021,CTAS 5,15,0.75,0.73,0
+Parry Sound,parry-sound,2021,SCA,6,0.3,0.3,1
+Parry Sound,parry-sound,2022,CTAS 1,8,0.35,0.42,1
+Parry Sound,parry-sound,2022,CTAS 2,11,0.5,0.5,1
+Parry Sound,parry-sound,2022,CTAS 3,12,0.55,0.53,0
+Parry Sound,parry-sound,2022,CTAS 4,13,0.6,0.63,1
+Parry Sound,parry-sound,2022,CTAS 5,15,0.75,0.7,0
+Parry Sound,parry-sound,2022,SCA,6,0.3,0.3,1
+Parry Sound,parry-sound,2023,CTAS 1,8,0.35,,
+Parry Sound,parry-sound,2023,CTAS 2,11,0.5,,
+Parry Sound,parry-sound,2023,CTAS 3,12,0.55,,
+Parry Sound,parry-sound,2023,CTAS 4,13,0.6,,
+Parry Sound,parry-sound,2023,CTAS 5,15,0.75,,
+Parry Sound,parry-sound,2023,SCA,6,0.3,,
+Peel,peel,2013,CTAS 1,8,0.75,0.736,0
+Peel,peel,2013,CTAS 2,10,0.9,0.871,0
+Peel,peel,2013,CTAS 3,13,0.9,0.959,1
+Peel,peel,2013,CTAS 4,14,0.9,0.969,1
+Peel,peel,2013,CTAS 5,14,0.9,0.956,1
+Peel,peel,2013,SCA,6,0.7,0.721,1
+Peel,peel,2014,CTAS 1,8,0.75,0.72,0
+Peel,peel,2014,CTAS 2,10,0.9,0.86,0
+Peel,peel,2014,CTAS 3,13,0.9,0.96,1
+Peel,peel,2014,CTAS 4,14,0.9,0.97,1
+Peel,peel,2014,CTAS 5,14,0.9,0.96,1
+Peel,peel,2014,SCA,6,0.7,0.73,1
+Peel,peel,2015,CTAS 1,8,0.75,0.74,0
+Peel,peel,2015,CTAS 2,10,0.9,0.89,0
+Peel,peel,2015,CTAS 3,13,0.9,0.97,1
+Peel,peel,2015,CTAS 4,14,0.9,0.97,1
+Peel,peel,2015,CTAS 5,14,0.9,0.97,1
+Peel,peel,2015,SCA,6,0.7,0.77,1
+Peel,peel,2016,CTAS 1,8,0.75,0.76,1
+Peel,peel,2016,CTAS 2,10,0.9,0.89,0
+Peel,peel,2016,CTAS 3,13,0.9,0.97,1
+Peel,peel,2016,CTAS 4,14,0.9,0.97,1
+Peel,peel,2016,CTAS 5,14,0.9,0.97,1
+Peel,peel,2016,SCA,6,0.7,0.71,1
+Peel,peel,2017,CTAS 1,8,0.75,0.68,0
+Peel,peel,2017,CTAS 2,10,0.9,0.84,0
+Peel,peel,2017,CTAS 3,13,0.9,0.94,1
+Peel,peel,2017,CTAS 4,14,0.9,0.95,1
+Peel,peel,2017,CTAS 5,14,0.9,0.95,1
+Peel,peel,2017,SCA,6,0.7,0.66,0
+Peel,peel,2018,CTAS 1,8,0.75,0.701,0
+Peel,peel,2018,CTAS 2,10,0.9,0.835,0
+Peel,peel,2018,CTAS 3,13,0.9,0.937,1
+Peel,peel,2018,CTAS 4,14,0.9,0.947,1
+Peel,peel,2018,CTAS 5,14,0.9,0.936,1
+Peel,peel,2018,SCA,6,0.7,0.87,1
+Peel,peel,2019,CTAS 1,8,0.75,0.768,1
+Peel,peel,2019,CTAS 2,10,0.9,0.866,0
+Peel,peel,2019,CTAS 3,13,0.9,0.946,1
+Peel,peel,2019,CTAS 4,14,0.9,0.953,1
+Peel,peel,2019,CTAS 5,14,0.9,0.939,1
+Peel,peel,2019,SCA,6,0.7,0.72,1
+Peel,peel,2020,CTAS 1,8,0.75,0.692,0
+Peel,peel,2020,CTAS 2,10,0.8,0.87,1
+Peel,peel,2020,CTAS 3,13,0.9,0.951,1
+Peel,peel,2020,CTAS 4,14,0.9,0.957,1
+Peel,peel,2020,CTAS 5,14,0.9,0.958,1
+Peel,peel,2020,SCA,6,0.7,0.7,1
+Peel,peel,2021,CTAS 1,8,0.75,0.678,0
+Peel,peel,2021,CTAS 2,10,0.8,0.807,1
+Peel,peel,2021,CTAS 3,13,0.9,0.905,1
+Peel,peel,2021,CTAS 4,14,0.9,0.93,1
+Peel,peel,2021,CTAS 5,14,0.9,0.917,1
+Peel,peel,2021,SCA,6,0.7,0.72,1
+Peel,peel,2022,CTAS 1,8,0.75,0.621,0
+Peel,peel,2022,CTAS 2,10,0.8,0.755,0
+Peel,peel,2022,CTAS 3,13,0.9,0.881,0
+Peel,peel,2022,CTAS 4,14,0.9,0.895,0
+Peel,peel,2022,CTAS 5,14,0.9,0.876,0
+Peel,peel,2022,SCA,6,0.7,0.7,1
+Peel,peel,2023,CTAS 1,8,0.75,,
+Peel,peel,2023,CTAS 2,10,0.8,,
+Peel,peel,2023,CTAS 3,13,0.9,,
+Peel,peel,2023,CTAS 4,14,0.9,,
+Peel,peel,2023,CTAS 5,14,0.9,,
+Peel,peel,2023,SCA,6,0.7,,
+Perth,perth,2013,CTAS 1,8,0.7,0.692,0
+Perth,perth,2013,CTAS 2,16,0.75,0.966,1
+Perth,perth,2013,CTAS 3,16,0.75,0.958,1
+Perth,perth,2013,CTAS 4,16,0.75,0.947,1
+Perth,perth,2013,CTAS 5,30,0.75,0.966,1
+Perth,perth,2013,SCA,6,0.51,,
+Perth,perth,2014,CTAS 1,8,0.7,0.72,1
+Perth,perth,2014,CTAS 2,16,0.75,0.9675,1
+Perth,perth,2014,CTAS 3,16,0.75,0.9377,1
+Perth,perth,2014,CTAS 4,16,0.75,0.944,1
+Perth,perth,2014,CTAS 5,30,0.75,1,1
+Perth,perth,2014,SCA,6,0.51,0.53,1
+Perth,perth,2015,CTAS 1,8,0.7,0.61,0
+Perth,perth,2015,CTAS 2,16,0.75,0.95,1
+Perth,perth,2015,CTAS 3,16,0.75,0.93,1
+Perth,perth,2015,CTAS 4,16,0.75,0.93,1
+Perth,perth,2015,CTAS 5,30,0.75,0.99,1
+Perth,perth,2015,SCA,6,0.51,0.47,0
+Perth,perth,2016,CTAS 1,8,0.7,0.61,0
+Perth,perth,2016,CTAS 2,16,0.75,0.93,1
+Perth,perth,2016,CTAS 3,16,0.75,0.92,1
+Perth,perth,2016,CTAS 4,16,0.75,0.93,1
+Perth,perth,2016,CTAS 5,30,0.75,1,1
+Perth,perth,2016,SCA,6,0.51,0.51,1
+Perth,perth,2017,CTAS 1,8,0.7,0.703,1
+Perth,perth,2017,CTAS 2,16,0.75,0.9434,1
+Perth,perth,2017,CTAS 3,16,0.75,0.9394,1
+Perth,perth,2017,CTAS 4,16,0.75,0.9241,1
+Perth,perth,2017,CTAS 5,30,0.75,1,1
+Perth,perth,2017,SCA,6,0.51,0.6522,1
+Perth,perth,2018,CTAS 1,8,0.7,0.6818,0
+Perth,perth,2018,CTAS 2,16,0.75,0.9465,1
+Perth,perth,2018,CTAS 3,16,0.75,0.9324,1
+Perth,perth,2018,CTAS 4,16,0.75,0.9156,1
+Perth,perth,2018,CTAS 5,30,0.75,1,1
+Perth,perth,2018,SCA,6,0.51,0.52,1
+Perth,perth,2019,CTAS 1,8,0.7,0.7368,1
+Perth,perth,2019,CTAS 2,16,0.75,0.9456,1
+Perth,perth,2019,CTAS 3,16,0.75,0.9328,1
+Perth,perth,2019,CTAS 4,16,0.75,0.9344,1
+Perth,perth,2019,CTAS 5,30,0.75,0.9971,1
+Perth,perth,2019,SCA,6,0.51,0.3889,0
+Perth,perth,2020,CTAS 1,8,0.7,0.7193,1
+Perth,perth,2020,CTAS 2,16,0.75,0.9467,1
+Perth,perth,2020,CTAS 3,16,0.75,0.9591,1
+Perth,perth,2020,CTAS 4,16,0.75,0.9393,1
+Perth,perth,2020,CTAS 5,30,0.75,1,1
+Perth,perth,2020,SCA,6,0.51,0.566,1
+Perth,perth,2021,CTAS 1,8,0.7,0.6667,0
+Perth,perth,2021,CTAS 2,16,0.75,0.797,1
+Perth,perth,2021,CTAS 3,16,0.75,0.9128,1
+Perth,perth,2021,CTAS 4,16,0.75,0.9815,1
+Perth,perth,2021,CTAS 5,30,0.75,0.9758,1
+Perth,perth,2021,SCA,6,0.51,0.4167,0
+Perth,perth,2022,CTAS 1,8,0.7,0.7273,1
+Perth,perth,2022,CTAS 2,10,0.75,0.7874,1
+Perth,perth,2022,CTAS 3,14,0.75,0.9163,1
+Perth,perth,2022,CTAS 4,20,0.75,0.9771,1
+Perth,perth,2022,CTAS 5,20,0.75,0.958,1
+Perth,perth,2022,SCA,6,0.51,0.4909,0
+Perth,perth,2023,CTAS 1,8,0.7,,
+Perth,perth,2023,CTAS 2,10,0.75,,
+Perth,perth,2023,CTAS 3,14,0.75,,
+Perth,perth,2023,CTAS 4,20,0.75,,
+Perth,perth,2023,CTAS 5,20,0.75,,
+Perth,perth,2023,SCA,6,0.51,,
+Peterborough,peterborough,2013,CTAS 1,8,0.66,0.5586,0
+Peterborough,peterborough,2013,CTAS 2,10,0.65,0.7248,1
+Peterborough,peterborough,2013,CTAS 3,10,0.65,0.752,1
+Peterborough,peterborough,2013,CTAS 4,10,0.65,0.7967,1
+Peterborough,peterborough,2013,CTAS 5,10,0.65,0.7634,1
+Peterborough,peterborough,2013,SCA,6,0.5,0.5196,1
+Peterborough,peterborough,2014,CTAS 1,8,0.66,0.6408,0
+Peterborough,peterborough,2014,CTAS 2,10,0.65,0.7269,1
+Peterborough,peterborough,2014,CTAS 3,10,0.65,0.6938,1
+Peterborough,peterborough,2014,CTAS 4,10,0.65,0.7088,1
+Peterborough,peterborough,2014,CTAS 5,10,0.65,0.6879,1
+Peterborough,peterborough,2014,SCA,6,0.5,0.5934,1
+Peterborough,peterborough,2015,CTAS 1,8,0.66,0.635,0
+Peterborough,peterborough,2015,CTAS 2,10,0.65,0.752,1
+Peterborough,peterborough,2015,CTAS 3,10,0.65,0.702,1
+Peterborough,peterborough,2015,CTAS 4,10,0.65,0.724,1
+Peterborough,peterborough,2015,CTAS 5,10,0.65,0.705,1
+Peterborough,peterborough,2015,SCA,6,0.5,0.505,1
+Peterborough,peterborough,2016,CTAS 1,8,0.66,0.713,1
+Peterborough,peterborough,2016,CTAS 2,10,0.65,0.761,1
+Peterborough,peterborough,2016,CTAS 3,10,0.65,0.725,1
+Peterborough,peterborough,2016,CTAS 4,10,0.65,0.702,1
+Peterborough,peterborough,2016,CTAS 5,10,0.65,0.682,1
+Peterborough,peterborough,2016,SCA,6,0.5,0.596,1
+Peterborough,peterborough,2017,CTAS 1,8,0.66,0.7755,1
+Peterborough,peterborough,2017,CTAS 2,10,0.65,0.7735,1
+Peterborough,peterborough,2017,CTAS 3,10,0.65,0.745,1
+Peterborough,peterborough,2017,CTAS 4,10,0.65,0.7549,1
+Peterborough,peterborough,2017,CTAS 5,10,0.65,0.7622,1
+Peterborough,peterborough,2017,SCA,6,0.5,0.7075,1
+Peterborough,peterborough,2018,CTAS 1,8,0.66,0.7212,1
+Peterborough,peterborough,2018,CTAS 2,10,0.65,0.7674,1
+Peterborough,peterborough,2018,CTAS 3,10,0.65,0.7397,1
+Peterborough,peterborough,2018,CTAS 4,10,0.65,0.7555,1
+Peterborough,peterborough,2018,CTAS 5,10,0.65,0.7476,1
+Peterborough,peterborough,2018,SCA,6,0.5,0.6772,1
+Peterborough,peterborough,2019,CTAS 1,8,0.66,0.698,1
+Peterborough,peterborough,2019,CTAS 2,10,0.65,0.745,1
+Peterborough,peterborough,2019,CTAS 3,10,0.65,0.731,1
+Peterborough,peterborough,2019,CTAS 4,10,0.65,0.753,1
+Peterborough,peterborough,2019,CTAS 5,10,0.65,0.749,1
+Peterborough,peterborough,2019,SCA,6,0.5,0.591,1
+Peterborough,peterborough,2020,CTAS 1,8,0.66,0.7367,1
+Peterborough,peterborough,2020,CTAS 2,10,0.65,0.7582,1
+Peterborough,peterborough,2020,CTAS 3,10,0.65,0.7451,1
+Peterborough,peterborough,2020,CTAS 4,10,0.65,0.7726,1
+Peterborough,peterborough,2020,CTAS 5,10,0.65,0.7796,1
+Peterborough,peterborough,2020,SCA,6,0.5,0.6,1
+Peterborough,peterborough,2021,CTAS 1,8,0.66,0.7228,1
+Peterborough,peterborough,2021,CTAS 2,10,0.65,0.7376,1
+Peterborough,peterborough,2021,CTAS 3,10,0.65,0.7265,1
+Peterborough,peterborough,2021,CTAS 4,10,0.65,0.7446,1
+Peterborough,peterborough,2021,CTAS 5,10,0.65,0.7897,1
+Peterborough,peterborough,2021,SCA,6,0.5,0.5923,1
+Peterborough,peterborough,2022,CTAS 1,8,0.66,0.6636,1
+Peterborough,peterborough,2022,CTAS 2,10,0.65,0.7174,1
+Peterborough,peterborough,2022,CTAS 3,10,0.65,0.6727,1
+Peterborough,peterborough,2022,CTAS 4,10,0.65,0.7,1
+Peterborough,peterborough,2022,CTAS 5,10,0.65,0.7278,1
+Peterborough,peterborough,2022,SCA,6,0.5,0.5468,1
+Peterborough,peterborough,2023,CTAS 1,8,0.66,,
+Peterborough,peterborough,2023,CTAS 2,10,0.65,,
+Peterborough,peterborough,2023,CTAS 3,10,0.65,,
+Peterborough,peterborough,2023,CTAS 4,10,0.65,,
+Peterborough,peterborough,2023,CTAS 5,10,0.65,,
+Peterborough,peterborough,2023,SCA,6,0.5,,
+Prescott and Russell,prescott-and-russell,2013,CTAS 1,8,0.45,0.5,1
+Prescott and Russell,prescott-and-russell,2013,CTAS 2,10,0.6,0.65,1
+Prescott and Russell,prescott-and-russell,2013,CTAS 3,10,0.6,0.63,1
+Prescott and Russell,prescott-and-russell,2013,CTAS 4,10,0.6,0.68,1
+Prescott and Russell,prescott-and-russell,2013,CTAS 5,10,0.6,0.62,1
+Prescott and Russell,prescott-and-russell,2013,SCA,6,0.3,0.33,1
+Prescott and Russell,prescott-and-russell,2014,CTAS 1,8,0.45,0.53,1
+Prescott and Russell,prescott-and-russell,2014,CTAS 2,10,0.6,0.63,1
+Prescott and Russell,prescott-and-russell,2014,CTAS 3,10,0.6,0.61,1
+Prescott and Russell,prescott-and-russell,2014,CTAS 4,10,0.6,0.6,1
+Prescott and Russell,prescott-and-russell,2014,CTAS 5,10,0.6,0.61,1
+Prescott and Russell,prescott-and-russell,2014,SCA,6,0.3,0.43,1
+Prescott and Russell,prescott-and-russell,2015,CTAS 1,8,0.45,0.5,1
+Prescott and Russell,prescott-and-russell,2015,CTAS 2,15,0.9,0.91,1
+Prescott and Russell,prescott-and-russell,2015,CTAS 3,15,0.9,0.88,0
+Prescott and Russell,prescott-and-russell,2015,CTAS 4,15,0.9,0.88,0
+Prescott and Russell,prescott-and-russell,2015,CTAS 5,15,0.9,0.88,0
+Prescott and Russell,prescott-and-russell,2015,SCA,6,0.3,0.42,1
+Prescott and Russell,prescott-and-russell,2016,CTAS 1,8,0.45,0.52,1
+Prescott and Russell,prescott-and-russell,2016,CTAS 2,15,0.9,0.92,1
+Prescott and Russell,prescott-and-russell,2016,CTAS 3,15,0.9,0.89,0
+Prescott and Russell,prescott-and-russell,2016,CTAS 4,15,0.9,0.86,0
+Prescott and Russell,prescott-and-russell,2016,CTAS 5,15,0.9,0.89,0
+Prescott and Russell,prescott-and-russell,2016,SCA,6,0.3,0.37,1
+Prescott and Russell,prescott-and-russell,2017,CTAS 1,8,0.48,0.56,1
+Prescott and Russell,prescott-and-russell,2017,CTAS 2,,0.9,0.91,1
+Prescott and Russell,prescott-and-russell,2017,CTAS 3,,0.9,0.89,0
+Prescott and Russell,prescott-and-russell,2017,CTAS 4,,0.9,0.86,0
+Prescott and Russell,prescott-and-russell,2017,CTAS 5,,0.9,0.87,0
+Prescott and Russell,prescott-and-russell,2017,SCA,6,0.4,0.27,0
+Prescott and Russell,prescott-and-russell,2018,CTAS 1,8,0.48,0.46,0
+Prescott and Russell,prescott-and-russell,2018,CTAS 2,16,0.9,0.88,0
+Prescott and Russell,prescott-and-russell,2018,CTAS 3,16,0.9,0.87,0
+Prescott and Russell,prescott-and-russell,2018,CTAS 4,16,0.9,0.86,0
+Prescott and Russell,prescott-and-russell,2018,CTAS 5,16,0.9,0.85,0
+Prescott and Russell,prescott-and-russell,2018,SCA,6,0.4,0.37,0
+Prescott and Russell,prescott-and-russell,2019,CTAS 1,8,0.48,0.42,0
+Prescott and Russell,prescott-and-russell,2019,CTAS 2,16,0.9,0.86,0
+Prescott and Russell,prescott-and-russell,2019,CTAS 3,16,0.9,0.86,0
+Prescott and Russell,prescott-and-russell,2019,CTAS 4,16,0.9,0.84,0
+Prescott and Russell,prescott-and-russell,2019,CTAS 5,16,0.9,0.84,0
+Prescott and Russell,prescott-and-russell,2019,SCA,6,0.4,0.42,1
+Prescott and Russell,prescott-and-russell,2020,CTAS 1,8,0.48,0.55,1
+Prescott and Russell,prescott-and-russell,2020,CTAS 2,16,0.9,0.87,0
+Prescott and Russell,prescott-and-russell,2020,CTAS 3,16,0.9,0.85,0
+Prescott and Russell,prescott-and-russell,2020,CTAS 4,16,0.9,0.85,0
+Prescott and Russell,prescott-and-russell,2020,CTAS 5,16,0.9,0.82,0
+Prescott and Russell,prescott-and-russell,2020,SCA,6,0.4,0.42,1
+Prescott and Russell,prescott-and-russell,2021,CTAS 1,8,0.48,0.51,1
+Prescott and Russell,prescott-and-russell,2021,CTAS 2,16,0.9,0.86,0
+Prescott and Russell,prescott-and-russell,2021,CTAS 3,16,0.7,0.83,1
+Prescott and Russell,prescott-and-russell,2021,CTAS 4,16,0.7,0.81,1
+Prescott and Russell,prescott-and-russell,2021,CTAS 5,16,0.7,0.79,1
+Prescott and Russell,prescott-and-russell,2021,SCA,6,0.4,0.39,0
+Prescott and Russell,prescott-and-russell,2022,CTAS 1,8,0.48,0.38,0
+Prescott and Russell,prescott-and-russell,2022,CTAS 2,16,0.9,0.78,0
+Prescott and Russell,prescott-and-russell,2022,CTAS 3,16,0.7,0.76,1
+Prescott and Russell,prescott-and-russell,2022,CTAS 4,16,0.7,0.75,1
+Prescott and Russell,prescott-and-russell,2022,CTAS 5,16,0.7,0.69,0
+Prescott and Russell,prescott-and-russell,2022,SCA,6,0.4,0.36,0
+Prescott and Russell,prescott-and-russell,2023,CTAS 1,8,0.48,,
+Prescott and Russell,prescott-and-russell,2023,CTAS 2,16,0.9,,
+Prescott and Russell,prescott-and-russell,2023,CTAS 3,16,0.7,,
+Prescott and Russell,prescott-and-russell,2023,CTAS 4,16,0.7,,
+Prescott and Russell,prescott-and-russell,2023,CTAS 5,16,0.7,,
+Prescott and Russell,prescott-and-russell,2023,SCA,6,0.4,,
+Prince Edward,prince-edward,2013,CTAS 1,8,0.55,0.19,0
+Prince Edward,prince-edward,2013,CTAS 2,10,0.65,0.5,0
+Prince Edward,prince-edward,2013,CTAS 3,15,0.65,0.78,1
+Prince Edward,prince-edward,2013,CTAS 4,20,0.65,0.9,1
+Prince Edward,prince-edward,2013,CTAS 5,25,0.65,0.94,1
+Prince Edward,prince-edward,2013,SCA,6,0.5,,
+Prince Edward,prince-edward,2014,CTAS 1,8,0.55,0.48,0
+Prince Edward,prince-edward,2014,CTAS 2,10,0.65,0.51,0
+Prince Edward,prince-edward,2014,CTAS 3,15,0.65,0.69,1
+Prince Edward,prince-edward,2014,CTAS 4,20,0.65,0.78,1
+Prince Edward,prince-edward,2014,CTAS 5,25,0.65,0.81,1
+Prince Edward,prince-edward,2014,SCA,6,0.45,0.25,0
+Prince Edward,prince-edward,2015,CTAS 1,8,0.55,0.45,0
+Prince Edward,prince-edward,2015,CTAS 2,10,0.65,0.52,0
+Prince Edward,prince-edward,2015,CTAS 3,15,0.65,0.71,1
+Prince Edward,prince-edward,2015,CTAS 4,20,0.65,0.84,1
+Prince Edward,prince-edward,2015,CTAS 5,25,0.65,0.96,1
+Prince Edward,prince-edward,2015,SCA,6,0.45,0.24,0
+Prince Edward,prince-edward,2016,CTAS 1,8,0.5,0.6,1
+Prince Edward,prince-edward,2016,CTAS 2,10,0.65,0.69,1
+Prince Edward,prince-edward,2016,CTAS 3,15,0.65,0.84,1
+Prince Edward,prince-edward,2016,CTAS 4,20,0.65,0.93,1
+Prince Edward,prince-edward,2016,CTAS 5,25,0.65,0.96,1
+Prince Edward,prince-edward,2016,SCA,6,0.35,0.39,1
+Prince Edward,prince-edward,2017,CTAS 1,8,0.5,0.65,1
+Prince Edward,prince-edward,2017,CTAS 2,10,0.65,0.55,0
+Prince Edward,prince-edward,2017,CTAS 3,15,0.65,0.73,1
+Prince Edward,prince-edward,2017,CTAS 4,20,0.65,0.85,1
+Prince Edward,prince-edward,2017,CTAS 5,25,0.65,0.93,1
+Prince Edward,prince-edward,2017,SCA,6,0.35,0.38,1
+Prince Edward,prince-edward,2018,CTAS 1,8,0.5,0.44,0
+Prince Edward,prince-edward,2018,CTAS 2,10,0.65,0.6,0
+Prince Edward,prince-edward,2018,CTAS 3,15,0.65,0.74,1
+Prince Edward,prince-edward,2018,CTAS 4,20,0.65,0.89,1
+Prince Edward,prince-edward,2018,CTAS 5,25,0.65,0.92,1
+Prince Edward,prince-edward,2018,SCA,6,0.35,0.36,1
+Prince Edward,prince-edward,2019,CTAS 1,8,0.5,0.34,0
+Prince Edward,prince-edward,2019,CTAS 2,10,0.65,0.46,0
+Prince Edward,prince-edward,2019,CTAS 3,15,0.65,0.66,1
+Prince Edward,prince-edward,2019,CTAS 4,20,0.65,0.85,1
+Prince Edward,prince-edward,2019,CTAS 5,25,0.65,0.92,1
+Prince Edward,prince-edward,2019,SCA,6,0.35,0.44,1
+Prince Edward,prince-edward,2020,CTAS 1,8,0.5,0.35,0
+Prince Edward,prince-edward,2020,CTAS 2,10,0.65,0.52,0
+Prince Edward,prince-edward,2020,CTAS 3,15,0.65,0.72,1
+Prince Edward,prince-edward,2020,CTAS 4,20,0.65,0.88,1
+Prince Edward,prince-edward,2020,CTAS 5,25,0.65,0.89,1
+Prince Edward,prince-edward,2020,SCA,6,0.35,0.33,0
+Prince Edward,prince-edward,2021,CTAS 1,8,0.5,0.41,0
+Prince Edward,prince-edward,2021,CTAS 2,10,0.65,0.48,0
+Prince Edward,prince-edward,2021,CTAS 3,15,0.65,0.73,1
+Prince Edward,prince-edward,2021,CTAS 4,20,0.65,0.89,1
+Prince Edward,prince-edward,2021,CTAS 5,25,0.65,0.94,1
+Prince Edward,prince-edward,2021,SCA,6,0.35,0.4,1
+Prince Edward,prince-edward,2022,CTAS 1,8,0.5,0.4,0
+Prince Edward,prince-edward,2022,CTAS 2,10,0.65,0.47,0
+Prince Edward,prince-edward,2022,CTAS 3,15,0.65,0.63,0
+Prince Edward,prince-edward,2022,CTAS 4,20,0.65,0.83,1
+Prince Edward,prince-edward,2022,CTAS 5,25,0.65,0.91,1
+Prince Edward,prince-edward,2022,SCA,6,0.35,,
+Prince Edward,prince-edward,2023,CTAS 1,8,0.5,,
+Prince Edward,prince-edward,2023,CTAS 2,10,0.65,,
+Prince Edward,prince-edward,2023,CTAS 3,15,0.65,,
+Prince Edward,prince-edward,2023,CTAS 4,20,0.65,,
+Prince Edward,prince-edward,2023,CTAS 5,25,0.65,,
+Prince Edward,prince-edward,2023,SCA,6,0.35,,
+Rainy River,rainy-river,2013,CTAS 1,8,0.5,0.625,1
+Rainy River,rainy-river,2013,CTAS 2,10,0.65,0.691,1
+Rainy River,rainy-river,2013,CTAS 3,15,0.65,0.774,1
+Rainy River,rainy-river,2013,CTAS 4,15,0.65,0.721,1
+Rainy River,rainy-river,2013,CTAS 5,30,0.75,0.932,1
+Rainy River,rainy-river,2013,SCA,6,0.45,0.2857,0
+Rainy River,rainy-river,2014,CTAS 1,8,0.6,0.5294,0
+Rainy River,rainy-river,2014,CTAS 2,10,0.65,0.6795,1
+Rainy River,rainy-river,2014,CTAS 3,15,0.65,0.7702,1
+Rainy River,rainy-river,2014,CTAS 4,15,0.7,0.7633,1
+Rainy River,rainy-river,2014,CTAS 5,30,0.75,0.8365,1
+Rainy River,rainy-river,2014,SCA,6,0.45,0.6667,1
+Rainy River,rainy-river,2015,CTAS 1,8,0.6,0.6364,1
+Rainy River,rainy-river,2015,CTAS 2,10,0.65,0.6728,1
+Rainy River,rainy-river,2015,CTAS 3,15,0.65,0.8183,1
+Rainy River,rainy-river,2015,CTAS 4,30,0.65,0.892,1
+Rainy River,rainy-river,2015,CTAS 5,30,0.75,0.9081,1
+Rainy River,rainy-river,2015,SCA,6,0.45,0.625,1
+Rainy River,rainy-river,2016,CTAS 1,8,0.6,0.63,1
+Rainy River,rainy-river,2016,CTAS 2,10,0.65,0.745,1
+Rainy River,rainy-river,2016,CTAS 3,15,0.65,0.772,1
+Rainy River,rainy-river,2016,CTAS 4,30,0.65,0.889,1
+Rainy River,rainy-river,2016,CTAS 5,30,0.75,0.892,1
+Rainy River,rainy-river,2016,SCA,6,0.45,0.308,0
+Rainy River,rainy-river,2017,CTAS 1,8,0.6,0.625,1
+Rainy River,rainy-river,2017,CTAS 2,10,0.65,0.7083,1
+Rainy River,rainy-river,2017,CTAS 3,15,0.65,0.7694,1
+Rainy River,rainy-river,2017,CTAS 4,30,0.65,0.8579,1
+Rainy River,rainy-river,2017,CTAS 5,30,0.75,0.8776,1
+Rainy River,rainy-river,2017,SCA,6,0.45,0.2222,0
+Rainy River,rainy-river,2018,CTAS 1,8,0.6,0.617,1
+Rainy River,rainy-river,2018,CTAS 2,10,0.65,0.7002,1
+Rainy River,rainy-river,2018,CTAS 3,15,0.65,0.7904,1
+Rainy River,rainy-river,2018,CTAS 4,30,0.65,0.8561,1
+Rainy River,rainy-river,2018,CTAS 5,30,0.75,0.8861,1
+Rainy River,rainy-river,2018,SCA,6,0.45,0.4,0
+Rainy River,rainy-river,2019,CTAS 1,8,0.6,0.6944,1
+Rainy River,rainy-river,2019,CTAS 2,10,0.65,0.6949,1
+Rainy River,rainy-river,2019,CTAS 3,15,0.65,0.7617,1
+Rainy River,rainy-river,2019,CTAS 4,30,0.65,0.8821,1
+Rainy River,rainy-river,2019,CTAS 5,30,0.75,0.8571,1
+Rainy River,rainy-river,2019,SCA,6,0.45,0.5769,1
+Rainy River,rainy-river,2020,CTAS 1,8,0.6,0.7,1
+Rainy River,rainy-river,2020,CTAS 2,10,0.65,0.6194,0
+Rainy River,rainy-river,2020,CTAS 3,15,0.65,0.7146,1
+Rainy River,rainy-river,2020,CTAS 4,30,0.65,0.8378,1
+Rainy River,rainy-river,2020,CTAS 5,30,0.75,0.839,1
+Rainy River,rainy-river,2020,SCA,6,0.45,0.375,0
+Rainy River,rainy-river,2021,CTAS 1,8,0.6,0.6216,1
+Rainy River,rainy-river,2021,CTAS 2,10,0.65,0.606,0
+Rainy River,rainy-river,2021,CTAS 3,15,0.65,0.6885,1
+Rainy River,rainy-river,2021,CTAS 4,30,0.65,0.8242,1
+Rainy River,rainy-river,2021,CTAS 5,30,0.75,0.7942,1
+Rainy River,rainy-river,2021,SCA,6,0.45,0.5,1
+Rainy River,rainy-river,2022,CTAS 1,8,0.6,0.6444,1
+Rainy River,rainy-river,2022,CTAS 2,10,0.65,0.6208,0
+Rainy River,rainy-river,2022,CTAS 3,15,0.65,0.7081,1
+Rainy River,rainy-river,2022,CTAS 4,30,0.65,0.8002,1
+Rainy River,rainy-river,2022,CTAS 5,30,0.65,0.8486,1
+Rainy River,rainy-river,2022,SCA,6,0.45,0.3158,0
+Rainy River,rainy-river,2023,CTAS 1,8,0.6,,
+Rainy River,rainy-river,2023,CTAS 2,10,0.65,,
+Rainy River,rainy-river,2023,CTAS 3,15,0.65,,
+Rainy River,rainy-river,2023,CTAS 4,30,0.65,,
+Rainy River,rainy-river,2023,CTAS 5,30,0.75,,
+Rainy River,rainy-river,2023,SCA,6,0.45,,
+Renfrew,renfrew,2013,CTAS 1,8,0.55,0.584,1
+Renfrew,renfrew,2013,CTAS 2,10,0.65,0.6754,1
+Renfrew,renfrew,2013,CTAS 3,10,0.65,0.6658,1
+Renfrew,renfrew,2013,CTAS 4,10,0.65,0.719,1
+Renfrew,renfrew,2013,CTAS 5,10,0.65,0.765,1
+Renfrew,renfrew,2013,SCA,6,0.35,0.384,1
+Renfrew,renfrew,2014,CTAS 1,8,0.55,0.5621,1
+Renfrew,renfrew,2014,CTAS 2,10,0.65,0.6846,1
+Renfrew,renfrew,2014,CTAS 3,10,0.65,0.6667,1
+Renfrew,renfrew,2014,CTAS 4,10,0.65,0.7176,1
+Renfrew,renfrew,2014,CTAS 5,10,0.65,0.6963,1
+Renfrew,renfrew,2014,SCA,6,0.35,0.413,1
+Renfrew,renfrew,2015,CTAS 1,8,0.55,0.5618,1
+Renfrew,renfrew,2015,CTAS 2,10,0.65,0.6828,1
+Renfrew,renfrew,2015,CTAS 3,10,0.65,0.6617,1
+Renfrew,renfrew,2015,CTAS 4,10,0.65,0.6948,1
+Renfrew,renfrew,2015,CTAS 5,10,0.65,0.7001,1
+Renfrew,renfrew,2015,SCA,6,0.35,0.4418,1
+Renfrew,renfrew,2016,CTAS 1,8,0.55,0.6,1
+Renfrew,renfrew,2016,CTAS 2,10,0.65,0.67,1
+Renfrew,renfrew,2016,CTAS 3,10,0.65,0.71,1
+Renfrew,renfrew,2016,CTAS 4,10,0.65,0.75,1
+Renfrew,renfrew,2016,CTAS 5,10,0.65,0.68,1
+Renfrew,renfrew,2016,SCA,6,0.35,0.43,1
+Renfrew,renfrew,2017,CTAS 1,8,0.55,0.56,1
+Renfrew,renfrew,2017,CTAS 2,10,0.65,0.67,1
+Renfrew,renfrew,2017,CTAS 3,10,0.65,0.65,1
+Renfrew,renfrew,2017,CTAS 4,10,0.65,0.68,1
+Renfrew,renfrew,2017,CTAS 5,10,0.65,0.68,1
+Renfrew,renfrew,2017,SCA,6,0.35,0.43,1
+Renfrew,renfrew,2018,CTAS 1,8,0.55,0.6248,1
+Renfrew,renfrew,2018,CTAS 2,10,0.65,0.6259,0
+Renfrew,renfrew,2018,CTAS 3,10,0.65,0.6513,1
+Renfrew,renfrew,2018,CTAS 4,10,0.65,0.6528,1
+Renfrew,renfrew,2018,CTAS 5,10,0.65,0.6261,0
+Renfrew,renfrew,2018,SCA,6,0.35,0.4065,1
+Renfrew,renfrew,2019,CTAS 1,8,0.55,0.5933,1
+Renfrew,renfrew,2019,CTAS 2,10,0.65,0.627,0
+Renfrew,renfrew,2019,CTAS 3,10,0.65,0.6087,0
+Renfrew,renfrew,2019,CTAS 4,10,0.65,0.6287,0
+Renfrew,renfrew,2019,CTAS 5,10,0.65,0.8717,1
+Renfrew,renfrew,2019,SCA,6,0.35,0.3699,1
+Renfrew,renfrew,2020,CTAS 1,8,0.55,0.5617,1
+Renfrew,renfrew,2020,CTAS 2,10,0.65,0.6207,0
+Renfrew,renfrew,2020,CTAS 3,10,0.65,0.6124,0
+Renfrew,renfrew,2020,CTAS 4,10,0.65,0.6101,0
+Renfrew,renfrew,2020,CTAS 5,20,0.65,0.8534,1
+Renfrew,renfrew,2020,SCA,6,0.35,0.388,1
+Renfrew,renfrew,2021,CTAS 1,8,0.55,0.67,1
+Renfrew,renfrew,2021,CTAS 2,10,0.65,0.62,0
+Renfrew,renfrew,2021,CTAS 3,10,0.65,0.61,0
+Renfrew,renfrew,2021,CTAS 4,10,0.65,0.65,1
+Renfrew,renfrew,2021,CTAS 5,20,0.65,0.63,0
+Renfrew,renfrew,2021,SCA,6,0.35,0.46,1
+Renfrew,renfrew,2022,CTAS 1,8,0.55,0.5397,0
+Renfrew,renfrew,2022,CTAS 2,10,0.65,0.5685,0
+Renfrew,renfrew,2022,CTAS 3,10,0.65,0.5398,0
+Renfrew,renfrew,2022,CTAS 4,10,0.65,0.5397,0
+Renfrew,renfrew,2022,CTAS 5,20,0.65,0.6042,0
+Renfrew,renfrew,2022,SCA,6,0.35,0.3148,0
+Renfrew,renfrew,2023,CTAS 1,8,0.55,,
+Renfrew,renfrew,2023,CTAS 2,10,0.65,,
+Renfrew,renfrew,2023,CTAS 3,10,0.65,,
+Renfrew,renfrew,2023,CTAS 4,10,0.65,,
+Renfrew,renfrew,2023,CTAS 5,20,0.65,,
+Renfrew,renfrew,2023,SCA,6,0.35,,
+Sault Ste. Marie,sault-ste-marie,2013,CTAS 1,8,0.7,0.696,0
+Sault Ste. Marie,sault-ste-marie,2013,CTAS 2,10,0.75,0.841,1
+Sault Ste. Marie,sault-ste-marie,2013,CTAS 3,15,0.8,0.945,1
+Sault Ste. Marie,sault-ste-marie,2013,CTAS 4,30,0.75,0.985,1
+Sault Ste. Marie,sault-ste-marie,2013,CTAS 5,60,0.75,0.995,1
+Sault Ste. Marie,sault-ste-marie,2013,SCA,6,0.4,0.597,1
+Sault Ste. Marie,sault-ste-marie,2014,CTAS 1,8,0.7,0.7,1
+Sault Ste. Marie,sault-ste-marie,2014,CTAS 2,10,0.75,0.85,1
+Sault Ste. Marie,sault-ste-marie,2014,CTAS 3,15,0.8,0.95,1
+Sault Ste. Marie,sault-ste-marie,2014,CTAS 4,30,0.75,0.99,1
+Sault Ste. Marie,sault-ste-marie,2014,CTAS 5,60,0.75,0.99,1
+Sault Ste. Marie,sault-ste-marie,2014,SCA,6,0.4,0.79,1
+Sault Ste. Marie,sault-ste-marie,2015,CTAS 1,8,0.7,0.74,1
+Sault Ste. Marie,sault-ste-marie,2015,CTAS 2,10,0.75,0.84,1
+Sault Ste. Marie,sault-ste-marie,2015,CTAS 3,15,0.8,0.95,1
+Sault Ste. Marie,sault-ste-marie,2015,CTAS 4,25,0.8,0.99,1
+Sault Ste. Marie,sault-ste-marie,2015,CTAS 5,30,0.8,1,1
+Sault Ste. Marie,sault-ste-marie,2015,SCA,6,0.5,0.63,1
+Sault Ste. Marie,sault-ste-marie,2016,CTAS 1,8,0.8,0.7,0
+Sault Ste. Marie,sault-ste-marie,2016,CTAS 2,10,0.8,0.88,1
+Sault Ste. Marie,sault-ste-marie,2016,CTAS 3,10,0.8,0.84,1
+Sault Ste. Marie,sault-ste-marie,2016,CTAS 4,15,0.9,0.97,1
+Sault Ste. Marie,sault-ste-marie,2016,CTAS 5,15,0.9,0.97,1
+Sault Ste. Marie,sault-ste-marie,2016,SCA,6,0.6,0.74,1
+Sault Ste. Marie,sault-ste-marie,2017,CTAS 1,8,0.75,0.78,1
+Sault Ste. Marie,sault-ste-marie,2017,CTAS 2,10,0.8,0.88,1
+Sault Ste. Marie,sault-ste-marie,2017,CTAS 3,10,0.8,0.83,1
+Sault Ste. Marie,sault-ste-marie,2017,CTAS 4,15,0.9,0.97,1
+Sault Ste. Marie,sault-ste-marie,2017,CTAS 5,15,0.9,0.96,1
+Sault Ste. Marie,sault-ste-marie,2017,SCA,6,0.6,0.64,1
+Sault Ste. Marie,sault-ste-marie,2018,CTAS 1,8,0.75,0.825,1
+Sault Ste. Marie,sault-ste-marie,2018,CTAS 2,10,0.8,0.855,1
+Sault Ste. Marie,sault-ste-marie,2018,CTAS 3,15,0.8,0.949,1
+Sault Ste. Marie,sault-ste-marie,2018,CTAS 4,20,0.8,0.979,1
+Sault Ste. Marie,sault-ste-marie,2018,CTAS 5,30,0.8,0.996,1
+Sault Ste. Marie,sault-ste-marie,2018,SCA,6,0.6,0.75,1
+Sault Ste. Marie,sault-ste-marie,2019,CTAS 1,8,0.75,0.808,1
+Sault Ste. Marie,sault-ste-marie,2019,CTAS 2,10,0.8,0.848,1
+Sault Ste. Marie,sault-ste-marie,2019,CTAS 3,15,0.8,0.946,1
+Sault Ste. Marie,sault-ste-marie,2019,CTAS 4,20,0.8,0.979,1
+Sault Ste. Marie,sault-ste-marie,2019,CTAS 5,30,0.8,0.994,1
+Sault Ste. Marie,sault-ste-marie,2019,SCA,6,0.6,0.653,1
+Sault Ste. Marie,sault-ste-marie,2020,CTAS 1,8,0.75,0.7587,1
+Sault Ste. Marie,sault-ste-marie,2020,CTAS 2,10,0.8,0.8522,1
+Sault Ste. Marie,sault-ste-marie,2020,CTAS 3,15,0.8,0.9523,1
+Sault Ste. Marie,sault-ste-marie,2020,CTAS 4,20,0.8,0.9748,1
+Sault Ste. Marie,sault-ste-marie,2020,CTAS 5,30,0.8,0.9974,1
+Sault Ste. Marie,sault-ste-marie,2020,SCA,6,0.6,0.5002,0
+Sault Ste. Marie,sault-ste-marie,2021,CTAS 1,8,0.75,0.7452,0
+Sault Ste. Marie,sault-ste-marie,2021,CTAS 2,10,0.8,0.8477,1
+Sault Ste. Marie,sault-ste-marie,2021,CTAS 3,15,0.8,0.9506,1
+Sault Ste. Marie,sault-ste-marie,2021,CTAS 4,20,0.8,0.994,1
+Sault Ste. Marie,sault-ste-marie,2021,CTAS 5,30,0.8,0.9921,1
+Sault Ste. Marie,sault-ste-marie,2021,SCA,6,0.6,0.5577,0
+Sault Ste. Marie,sault-ste-marie,2022,CTAS 1,8,0.75,0.6897,0
+Sault Ste. Marie,sault-ste-marie,2022,CTAS 2,10,0.8,0.8477,1
+Sault Ste. Marie,sault-ste-marie,2022,CTAS 3,15,0.8,0.9495,1
+Sault Ste. Marie,sault-ste-marie,2022,CTAS 4,20,0.8,0.9953,1
+Sault Ste. Marie,sault-ste-marie,2022,CTAS 5,30,0.8,0.9956,1
+Sault Ste. Marie,sault-ste-marie,2022,SCA,6,0.6,0.5532,0
+Sault Ste. Marie,sault-ste-marie,2023,CTAS 1,8,0.75,,
+Sault Ste. Marie,sault-ste-marie,2023,CTAS 2,10,0.8,,
+Sault Ste. Marie,sault-ste-marie,2023,CTAS 3,15,0.8,,
+Sault Ste. Marie,sault-ste-marie,2023,CTAS 4,20,0.8,,
+Sault Ste. Marie,sault-ste-marie,2023,CTAS 5,30,0.8,,
+Sault Ste. Marie,sault-ste-marie,2023,SCA,6,0.6,,
+Simcoe,simcoe,2013,CTAS 1,8,0.5,0.59,1
+Simcoe,simcoe,2013,CTAS 2,10,0.7,0.7,1
+Simcoe,simcoe,2013,CTAS 3,15,0.85,0.89,1
+Simcoe,simcoe,2013,CTAS 4,20,0.9,0.96,1
+Simcoe,simcoe,2013,CTAS 5,25,0.9,0.98,1
+Simcoe,simcoe,2013,SCA,6,0.39,0.59,1
+Simcoe,simcoe,2014,CTAS 1,8,0.5,0.52,1
+Simcoe,simcoe,2014,CTAS 2,10,0.7,0.69,0
+Simcoe,simcoe,2014,CTAS 3,15,0.85,0.88,1
+Simcoe,simcoe,2014,CTAS 4,20,0.9,0.95,1
+Simcoe,simcoe,2014,CTAS 5,25,0.9,0.98,1
+Simcoe,simcoe,2014,SCA,6,0.39,0.51,1
+Simcoe,simcoe,2015,CTAS 1,8,0.5,0.653,1
+Simcoe,simcoe,2015,CTAS 2,10,0.7,0.7,1
+Simcoe,simcoe,2015,CTAS 3,15,0.85,0.89,1
+Simcoe,simcoe,2015,CTAS 4,20,0.9,0.96,1
+Simcoe,simcoe,2015,CTAS 5,25,0.9,0.97,1
+Simcoe,simcoe,2015,SCA,6,0.5,0.51,1
+Simcoe,simcoe,2016,CTAS 1,8,0.5,0.725,1
+Simcoe,simcoe,2016,CTAS 2,10,0.7,0.794,1
+Simcoe,simcoe,2016,CTAS 3,15,0.85,0.912,1
+Simcoe,simcoe,2016,CTAS 4,20,0.9,0.96,1
+Simcoe,simcoe,2016,CTAS 5,25,0.9,0.985,1
+Simcoe,simcoe,2016,SCA,6,0.5,0.55,1
+Simcoe,simcoe,2017,CTAS 1,8,0.5,0.683,1
+Simcoe,simcoe,2017,CTAS 2,10,0.7,0.745,1
+Simcoe,simcoe,2017,CTAS 3,15,0.85,0.896,1
+Simcoe,simcoe,2017,CTAS 4,20,0.9,0.942,1
+Simcoe,simcoe,2017,CTAS 5,25,0.9,0.963,1
+Simcoe,simcoe,2017,SCA,6,0.5,0.55,1
+Simcoe,simcoe,2018,CTAS 1,8,0.5,0.684,1
+Simcoe,simcoe,2018,CTAS 2,10,0.7,0.736,1
+Simcoe,simcoe,2018,CTAS 3,15,0.85,0.885,1
+Simcoe,simcoe,2018,CTAS 4,20,0.9,0.94,1
+Simcoe,simcoe,2018,CTAS 5,25,0.9,0.971,1
+Simcoe,simcoe,2018,SCA,6,0.5,0.63,1
+Simcoe,simcoe,2019,CTAS 1,8,0.6,0.68,1
+Simcoe,simcoe,2019,CTAS 2,10,0.7,0.74,1
+Simcoe,simcoe,2019,CTAS 3,15,0.85,0.88,1
+Simcoe,simcoe,2019,CTAS 4,20,0.9,0.93,1
+Simcoe,simcoe,2019,CTAS 5,25,0.9,0.97,1
+Simcoe,simcoe,2019,SCA,6,0.55,0.56,1
+Simcoe,simcoe,2020,CTAS 1,8,0.6,0.65,1
+Simcoe,simcoe,2020,CTAS 2,10,0.7,0.74,1
+Simcoe,simcoe,2020,CTAS 3,15,0.85,0.87,1
+Simcoe,simcoe,2020,CTAS 4,20,0.9,0.93,1
+Simcoe,simcoe,2020,CTAS 5,25,0.9,0.97,1
+Simcoe,simcoe,2020,SCA,6,0.55,0.61,1
+Simcoe,simcoe,2021,CTAS 1,8,0.6,0.65,1
+Simcoe,simcoe,2021,CTAS 2,10,0.7,0.72,1
+Simcoe,simcoe,2021,CTAS 3,15,0.85,0.87,1
+Simcoe,simcoe,2021,CTAS 4,20,0.9,0.93,1
+Simcoe,simcoe,2021,CTAS 5,25,0.9,0.96,1
+Simcoe,simcoe,2021,SCA,6,0.55,0.57,1
+Simcoe,simcoe,2022,CTAS 1,8,0.7,0.6,0
+Simcoe,simcoe,2022,CTAS 2,10,0.75,0.69,0
+Simcoe,simcoe,2022,CTAS 3,15,0.9,0.85,0
+Simcoe,simcoe,2022,CTAS 4,20,0.9,0.92,1
+Simcoe,simcoe,2022,CTAS 5,25,0.9,0.96,1
+Simcoe,simcoe,2022,SCA,6,0.6,0.47,0
+Simcoe,simcoe,2023,CTAS 1,8,0.7,,
+Simcoe,simcoe,2023,CTAS 2,10,0.75,,
+Simcoe,simcoe,2023,CTAS 3,15,0.9,,
+Simcoe,simcoe,2023,CTAS 4,20,0.9,,
+Simcoe,simcoe,2023,CTAS 5,25,0.9,,
+Simcoe,simcoe,2023,SCA,6,0.6,,
+Six Nations of the Grand River,six-nations-of-the-grand-river,2013,CTAS 1,8,0.75,0.6,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2013,CTAS 2,12,0.8,0.844,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2013,CTAS 3,15,0.8,0.924,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2013,CTAS 4,15,0.8,0.866,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2013,CTAS 5,15,0.8,0.724,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2013,SCA,6,0.7,0.5,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2014,CTAS 1,8,0.75,0.6154,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2014,CTAS 2,12,0.8,0.7749,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2014,CTAS 3,15,0.8,0.9128,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2014,CTAS 4,15,0.8,0.9195,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2014,CTAS 5,15,0.8,0.9286,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2014,SCA,6,0.7,,
+Six Nations of the Grand River,six-nations-of-the-grand-river,2015,CTAS 1,8,0.8,0.375,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2015,CTAS 2,12,0.8,0.844,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2015,CTAS 3,15,0.8,0.8838,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2015,CTAS 4,15,0.8,0.8899,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2015,CTAS 5,15,0.8,0.8269,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2015,SCA,6,0.75,0.2,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2016,CTAS 1,8,0.5,0.4,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2016,CTAS 2,13,0.8,0.916,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2016,CTAS 3,15,0.8,0.971,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2016,CTAS 4,15,0.8,0.968,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2016,CTAS 5,15,0.8,0.964,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2016,SCA,6,0.25,,
+Six Nations of the Grand River,six-nations-of-the-grand-river,2017,CTAS 1,8,0.5,0.4091,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2017,CTAS 2,13,0.8,0.8689,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2017,CTAS 3,15,0.8,0.8946,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2017,CTAS 4,15,0.8,0.8333,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2017,CTAS 5,15,0.8,0.9242,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2017,SCA,6,0.25,,
+Six Nations of the Grand River,six-nations-of-the-grand-river,2018,CTAS 1,8,0.3,0.4,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2018,CTAS 2,13,0.8,0.8762,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2018,CTAS 3,15,0.8,0.901,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2018,CTAS 4,15,0.8,0.9032,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2018,CTAS 5,15,0.8,0.9405,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2018,SCA,6,0.25,0.5,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2019,CTAS 1,8,0.4,0.4,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2019,CTAS 2,13,0.8,0.9035,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2019,CTAS 3,15,0.8,0.9388,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2019,CTAS 4,15,0.8,0.9339,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2019,CTAS 5,15,0.8,0.931,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2019,SCA,6,0.25,0.416,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2020,CTAS 1,8,0.3,0.4194,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2020,CTAS 2,13,0.8,0.7795,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2020,CTAS 3,15,0.8,0.8661,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2020,CTAS 4,15,0.8,0.9154,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2020,CTAS 5,15,0.8,0.9231,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2020,SCA,6,0.25,,
+Six Nations of the Grand River,six-nations-of-the-grand-river,2021,CTAS 1,8,0.3,0.4615,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2021,CTAS 2,13,0.8,0.7493,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2021,CTAS 3,15,0.8,0.826,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2021,CTAS 4,15,0.8,0.8254,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2021,CTAS 5,15,0.8,1,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2021,SCA,6,0.25,0.25,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2022,CTAS 1,8,0.3,0.2353,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2022,CTAS 2,13,0.8,0.8306,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2022,CTAS 3,15,0.8,0.8092,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2022,CTAS 4,15,0.8,0.7879,0
+Six Nations of the Grand River,six-nations-of-the-grand-river,2022,CTAS 5,15,0.8,0.8,1
+Six Nations of the Grand River,six-nations-of-the-grand-river,2022,SCA,6,0.25,,
+Six Nations of the Grand River,six-nations-of-the-grand-river,2023,CTAS 1,8,0.3,,
+Six Nations of the Grand River,six-nations-of-the-grand-river,2023,CTAS 2,13,0.8,,
+Six Nations of the Grand River,six-nations-of-the-grand-river,2023,CTAS 3,15,0.8,,
+Six Nations of the Grand River,six-nations-of-the-grand-river,2023,CTAS 4,15,0.8,,
+Six Nations of the Grand River,six-nations-of-the-grand-river,2023,CTAS 5,15,0.8,,
+Six Nations of the Grand River,six-nations-of-the-grand-river,2023,SCA,6,0.25,,
+Sudbury,sudbury,2013,CTAS 1,8,0.8,0.73,0
+Sudbury,sudbury,2013,CTAS 2,10,0.85,0.87,1
+Sudbury,sudbury,2013,CTAS 3,15,0.85,0.97,1
+Sudbury,sudbury,2013,CTAS 4,15,0.85,0.97,1
+Sudbury,sudbury,2013,CTAS 5,15,0.85,0.97,1
+Sudbury,sudbury,2013,SCA,6,0.7,0.67,0
+Sudbury,sudbury,2014,CTAS 1,8,0.8,0.8,1
+Sudbury,sudbury,2014,CTAS 2,10,0.85,0.86,1
+Sudbury,sudbury,2014,CTAS 3,15,0.85,0.97,1
+Sudbury,sudbury,2014,CTAS 4,15,0.85,0.98,1
+Sudbury,sudbury,2014,CTAS 5,15,0.85,0.97,1
+Sudbury,sudbury,2014,SCA,6,0.7,0.65,0
+Sudbury,sudbury,2015,CTAS 1,8,0.8,0.81,1
+Sudbury,sudbury,2015,CTAS 2,10,0.85,0.86,1
+Sudbury,sudbury,2015,CTAS 3,15,0.85,0.97,1
+Sudbury,sudbury,2015,CTAS 4,15,0.85,0.98,1
+Sudbury,sudbury,2015,CTAS 5,15,0.85,0.97,1
+Sudbury,sudbury,2015,SCA,6,0.7,0.73,1
+Sudbury,sudbury,2016,CTAS 1,8,0.8,0.78,0
+Sudbury,sudbury,2016,CTAS 2,10,0.85,0.85,1
+Sudbury,sudbury,2016,CTAS 3,15,0.85,0.97,1
+Sudbury,sudbury,2016,CTAS 4,15,0.85,0.98,1
+Sudbury,sudbury,2016,CTAS 5,15,0.85,0.98,1
+Sudbury,sudbury,2016,SCA,6,0.7,0.7,1
+Sudbury,sudbury,2017,CTAS 1,8,0.8,0.8,1
+Sudbury,sudbury,2017,CTAS 2,10,0.85,0.88,1
+Sudbury,sudbury,2017,CTAS 3,15,0.85,0.97,1
+Sudbury,sudbury,2017,CTAS 4,15,0.85,0.97,1
+Sudbury,sudbury,2017,CTAS 5,15,0.85,0.97,1
+Sudbury,sudbury,2017,SCA,6,0.7,0.73,1
+Sudbury,sudbury,2018,CTAS 1,8,0.8,0.79,0
+Sudbury,sudbury,2018,CTAS 2,10,0.85,0.86,1
+Sudbury,sudbury,2018,CTAS 3,15,0.85,0.96,1
+Sudbury,sudbury,2018,CTAS 4,15,0.85,0.97,1
+Sudbury,sudbury,2018,CTAS 5,15,0.85,0.98,1
+Sudbury,sudbury,2018,SCA,6,0.7,0.7,1
+Sudbury,sudbury,2019,CTAS 1,8,0.8,0.76,0
+Sudbury,sudbury,2019,CTAS 2,10,0.85,0.88,1
+Sudbury,sudbury,2019,CTAS 3,15,0.85,0.97,1
+Sudbury,sudbury,2019,CTAS 4,15,0.85,0.97,1
+Sudbury,sudbury,2019,CTAS 5,15,0.85,0.98,1
+Sudbury,sudbury,2019,SCA,6,0.7,0.58,0
+Sudbury,sudbury,2020,CTAS 1,8,0.8,0.8,1
+Sudbury,sudbury,2020,CTAS 2,10,0.85,0.86,1
+Sudbury,sudbury,2020,CTAS 3,15,0.85,0.96,1
+Sudbury,sudbury,2020,CTAS 4,15,0.85,0.97,1
+Sudbury,sudbury,2020,CTAS 5,15,0.85,0.97,1
+Sudbury,sudbury,2020,SCA,6,0.7,0.6,0
+Sudbury,sudbury,2021,CTAS 1,8,0.8,0.81,1
+Sudbury,sudbury,2021,CTAS 2,10,0.85,0.85,1
+Sudbury,sudbury,2021,CTAS 3,15,0.85,0.96,1
+Sudbury,sudbury,2021,CTAS 4,15,0.85,0.97,1
+Sudbury,sudbury,2021,CTAS 5,15,0.85,0.98,1
+Sudbury,sudbury,2021,SCA,6,0.7,0.63,0
+Sudbury,sudbury,2022,CTAS 1,8,0.8,0.76,0
+Sudbury,sudbury,2022,CTAS 2,10,0.85,0.82,0
+Sudbury,sudbury,2022,CTAS 3,15,0.85,0.95,1
+Sudbury,sudbury,2022,CTAS 4,15,0.85,0.95,1
+Sudbury,sudbury,2022,CTAS 5,15,0.85,0.96,1
+Sudbury,sudbury,2022,SCA,6,0.7,0.6,0
+Sudbury,sudbury,2023,CTAS 1,8,0.8,,
+Sudbury,sudbury,2023,CTAS 2,10,0.85,,
+Sudbury,sudbury,2023,CTAS 3,15,0.85,,
+Sudbury,sudbury,2023,CTAS 4,15,0.85,,
+Sudbury,sudbury,2023,CTAS 5,15,0.85,,
+Sudbury,sudbury,2023,SCA,6,0.7,,
+Thunder Bay,thunder-bay,2013,CTAS 1,8,0.6,0.487,0
+Thunder Bay,thunder-bay,2013,CTAS 2,25,0.9,0.8634,0
+Thunder Bay,thunder-bay,2013,CTAS 3,25,0.9,0.865,0
+Thunder Bay,thunder-bay,2013,CTAS 4,30,0.9,0.902,1
+Thunder Bay,thunder-bay,2013,CTAS 5,40,0.9,0.942,1
+Thunder Bay,thunder-bay,2013,SCA,6,0.45,0.3889,0
+Thunder Bay,thunder-bay,2014,CTAS 1,8,0.6,0.54,0
+Thunder Bay,thunder-bay,2014,CTAS 2,25,0.9,0.8734,0
+Thunder Bay,thunder-bay,2014,CTAS 3,25,0.9,0.867,0
+Thunder Bay,thunder-bay,2014,CTAS 4,30,0.9,0.8883,0
+Thunder Bay,thunder-bay,2014,CTAS 5,40,0.9,0.9472,1
+Thunder Bay,thunder-bay,2014,SCA,6,0.45,0.4348,0
+Thunder Bay,thunder-bay,2015,CTAS 1,8,0.6,0.4565,0
+Thunder Bay,thunder-bay,2015,CTAS 2,25,0.9,0.8538,0
+Thunder Bay,thunder-bay,2015,CTAS 3,25,0.9,0.849,0
+Thunder Bay,thunder-bay,2015,CTAS 4,30,0.9,0.9214,1
+Thunder Bay,thunder-bay,2015,CTAS 5,40,0.9,0.9422,1
+Thunder Bay,thunder-bay,2015,SCA,6,0.4,0.1154,0
+Thunder Bay,thunder-bay,2016,CTAS 1,8,0.7,0.76,1
+Thunder Bay,thunder-bay,2016,CTAS 2,17,0.9,0.93,1
+Thunder Bay,thunder-bay,2016,CTAS 3,18,0.9,0.94,1
+Thunder Bay,thunder-bay,2016,CTAS 4,18,0.9,0.95,1
+Thunder Bay,thunder-bay,2016,CTAS 5,21,0.9,0.95,1
+Thunder Bay,thunder-bay,2016,SCA,6,0.6,0.67,1
+Thunder Bay,thunder-bay,2017,CTAS 1,8,0.7,0.73,1
+Thunder Bay,thunder-bay,2017,CTAS 2,17,0.9,0.92,1
+Thunder Bay,thunder-bay,2017,CTAS 3,18,0.9,0.93,1
+Thunder Bay,thunder-bay,2017,CTAS 4,18,0.9,0.945,1
+Thunder Bay,thunder-bay,2017,CTAS 5,21,0.9,0.96,1
+Thunder Bay,thunder-bay,2017,SCA,6,0.6,0.65,1
+Thunder Bay,thunder-bay,2018,CTAS 1,8,0.7,0.7639,1
+Thunder Bay,thunder-bay,2018,CTAS 2,17,0.9,0.9386,1
+Thunder Bay,thunder-bay,2018,CTAS 3,18,0.9,0.9493,1
+Thunder Bay,thunder-bay,2018,CTAS 4,18,0.9,0.9335,1
+Thunder Bay,thunder-bay,2018,CTAS 5,21,0.9,0.9352,1
+Thunder Bay,thunder-bay,2018,SCA,6,0.6,0.622,1
+Thunder Bay,thunder-bay,2019,CTAS 1,8,0.7,0.6688,0
+Thunder Bay,thunder-bay,2019,CTAS 2,17,0.9,0.9324,1
+Thunder Bay,thunder-bay,2019,CTAS 3,18,0.9,0.9291,1
+Thunder Bay,thunder-bay,2019,CTAS 4,18,0.9,0.9434,1
+Thunder Bay,thunder-bay,2019,CTAS 5,21,0.9,0.963,1
+Thunder Bay,thunder-bay,2019,SCA,6,0.6,0.568,0
+Thunder Bay,thunder-bay,2020,CTAS 1,8,0.7,0.708,1
+Thunder Bay,thunder-bay,2020,CTAS 2,17,0.9,0.9035,1
+Thunder Bay,thunder-bay,2020,CTAS 3,18,0.9,0.913,1
+Thunder Bay,thunder-bay,2020,CTAS 4,18,0.9,0.9275,1
+Thunder Bay,thunder-bay,2020,CTAS 5,21,0.9,0.957,1
+Thunder Bay,thunder-bay,2020,SCA,6,0.6,0.615,1
+Thunder Bay,thunder-bay,2021,CTAS 1,8,0.7,0.69,0
+Thunder Bay,thunder-bay,2021,CTAS 2,17,0.9,0.91,1
+Thunder Bay,thunder-bay,2021,CTAS 3,18,0.9,0.9,1
+Thunder Bay,thunder-bay,2021,CTAS 4,18,0.9,0.91,1
+Thunder Bay,thunder-bay,2021,CTAS 5,21,0.9,0.94,1
+Thunder Bay,thunder-bay,2021,SCA,6,0.6,0.57,0
+Thunder Bay,thunder-bay,2022,CTAS 1,8,0.7,0.63,0
+Thunder Bay,thunder-bay,2022,CTAS 2,17,0.9,0.9,1
+Thunder Bay,thunder-bay,2022,CTAS 3,18,0.9,0.88,0
+Thunder Bay,thunder-bay,2022,CTAS 4,18,0.9,0.89,0
+Thunder Bay,thunder-bay,2022,CTAS 5,21,0.9,0.935,1
+Thunder Bay,thunder-bay,2022,SCA,6,0.6,0.59,0
+Thunder Bay,thunder-bay,2023,CTAS 1,8,0.7,,
+Thunder Bay,thunder-bay,2023,CTAS 2,17,0.9,,
+Thunder Bay,thunder-bay,2023,CTAS 3,18,0.9,,
+Thunder Bay,thunder-bay,2023,CTAS 4,18,0.9,,
+Thunder Bay,thunder-bay,2023,CTAS 5,21,0.9,,
+Thunder Bay,thunder-bay,2023,SCA,6,0.6,,
+Timiskaming (Rural),timiskaming-rural,2013,CTAS 1,8,0.6,0.581,0
+Timiskaming (Rural),timiskaming-rural,2013,CTAS 2,10,0.7,0.666,0
+Timiskaming (Rural),timiskaming-rural,2013,CTAS 3,12,0.8,0.769,0
+Timiskaming (Rural),timiskaming-rural,2013,CTAS 4,15,0.9,0.868,0
+Timiskaming (Rural),timiskaming-rural,2013,CTAS 5,20,0.9,0.931,1
+Timiskaming (Rural),timiskaming-rural,2013,SCA,6,0.45,0.35,0
+Timiskaming (Rural),timiskaming-rural,2014,CTAS 1,8,0.6,0.48,0
+Timiskaming (Rural),timiskaming-rural,2014,CTAS 2,10,0.7,0.69,0
+Timiskaming (Rural),timiskaming-rural,2014,CTAS 3,12,0.8,0.78,0
+Timiskaming (Rural),timiskaming-rural,2014,CTAS 4,15,0.9,0.82,0
+Timiskaming (Rural),timiskaming-rural,2014,CTAS 5,20,0.9,0.93,1
+Timiskaming (Rural),timiskaming-rural,2014,SCA,6,0.45,0.47,1
+Timiskaming (Urban),timiskaming-urban,2013,CTAS 1,8,0.6,0.581,0
+Timiskaming (Urban),timiskaming-urban,2013,CTAS 2,10,0.7,0.666,0
+Timiskaming (Urban),timiskaming-urban,2013,CTAS 3,12,0.8,0.769,0
+Timiskaming (Urban),timiskaming-urban,2013,CTAS 4,15,0.9,0.868,0
+Timiskaming (Urban),timiskaming-urban,2013,CTAS 5,20,0.9,0.931,1
+Timiskaming (Urban),timiskaming-urban,2013,SCA,6,0.45,0.35,0
+Timiskaming (Urban),timiskaming-urban,2014,CTAS 1,8,0.6,0.48,0
+Timiskaming (Urban),timiskaming-urban,2014,CTAS 2,10,0.7,0.69,0
+Timiskaming (Urban),timiskaming-urban,2014,CTAS 3,12,0.8,0.78,0
+Timiskaming (Urban),timiskaming-urban,2014,CTAS 4,15,0.9,0.82,0
+Timiskaming (Urban),timiskaming-urban,2014,CTAS 5,20,0.9,0.93,1
+Timiskaming (Urban),timiskaming-urban,2014,SCA,6,0.45,0.47,1
+Timiskaming (Urban),timiskaming-urban,2015,CTAS 1,8,0.5,0.61,1
+Timiskaming (Urban),timiskaming-urban,2015,CTAS 2,10,0.7,0.67,0
+Timiskaming (Urban),timiskaming-urban,2015,CTAS 3,12,0.8,0.76,0
+Timiskaming (Urban),timiskaming-urban,2015,CTAS 4,15,0.8,0.84,1
+Timiskaming (Urban),timiskaming-urban,2015,CTAS 5,20,0.9,0.91,1
+Timiskaming (Urban),timiskaming-urban,2015,SCA,6,0.35,0.45,1
+Timiskaming (Urban),timiskaming-urban,2016,CTAS 1,8,0.5,0.52,1
+Timiskaming (Urban),timiskaming-urban,2016,CTAS 2,10,0.65,0.66,1
+Timiskaming (Urban),timiskaming-urban,2016,CTAS 3,12,0.75,0.77,1
+Timiskaming (Urban),timiskaming-urban,2016,CTAS 4,15,0.8,0.84,1
+Timiskaming (Urban),timiskaming-urban,2016,CTAS 5,20,0.9,0.91,1
+Timiskaming (Urban),timiskaming-urban,2016,SCA,6,0.35,0.4,1
+Timiskaming (Urban),timiskaming-urban,2017,CTAS 1,8,0.5,0.55,1
+Timiskaming (Urban),timiskaming-urban,2017,CTAS 2,10,0.65,0.72,1
+Timiskaming (Urban),timiskaming-urban,2017,CTAS 3,12,0.75,0.78,1
+Timiskaming (Urban),timiskaming-urban,2017,CTAS 4,15,0.8,0.86,1
+Timiskaming (Urban),timiskaming-urban,2017,CTAS 5,20,0.9,0.93,1
+Timiskaming (Urban),timiskaming-urban,2017,SCA,6,0.35,0.39,1
+Timiskaming (Urban),timiskaming-urban,2018,CTAS 1,8,0.5,0.5833,1
+Timiskaming (Urban),timiskaming-urban,2018,CTAS 2,10,0.65,0.7304,1
+Timiskaming (Urban),timiskaming-urban,2018,CTAS 3,12,0.75,0.8024,1
+Timiskaming (Urban),timiskaming-urban,2018,CTAS 4,15,0.8,0.8469,1
+Timiskaming (Urban),timiskaming-urban,2018,CTAS 5,20,0.9,0.9012,1
+Timiskaming (Urban),timiskaming-urban,2018,SCA,6,0.35,0.43,1
+Timiskaming (Urban),timiskaming-urban,2019,CTAS 1,8,0.5,0.566,1
+Timiskaming (Urban),timiskaming-urban,2019,CTAS 2,10,0.65,0.709,1
+Timiskaming (Urban),timiskaming-urban,2019,CTAS 3,12,0.75,0.7826,1
+Timiskaming (Urban),timiskaming-urban,2019,CTAS 4,15,0.8,0.8369,1
+Timiskaming (Urban),timiskaming-urban,2019,CTAS 5,20,0.9,0.9006,1
+Timiskaming (Urban),timiskaming-urban,2019,SCA,6,0.35,0.43,1
+Timiskaming (Urban),timiskaming-urban,2020,CTAS 1,8,0.5,0.52,1
+Timiskaming (Urban),timiskaming-urban,2020,CTAS 2,10,0.65,0.71,1
+Timiskaming (Urban),timiskaming-urban,2020,CTAS 3,12,0.75,0.78,1
+Timiskaming (Urban),timiskaming-urban,2020,CTAS 4,15,0.8,0.86,1
+Timiskaming (Urban),timiskaming-urban,2020,CTAS 5,20,0.9,0.93,1
+Timiskaming (Urban),timiskaming-urban,2020,SCA,6,0.35,0.52,1
+Timiskaming (Urban),timiskaming-urban,2021,CTAS 1,8,0.5,0.56,1
+Timiskaming (Urban),timiskaming-urban,2021,CTAS 2,10,0.65,0.71,1
+Timiskaming (Urban),timiskaming-urban,2021,CTAS 3,12,0.75,0.78,1
+Timiskaming (Urban),timiskaming-urban,2021,CTAS 4,15,0.8,0.86,1
+Timiskaming (Urban),timiskaming-urban,2021,CTAS 5,20,0.9,0.92,1
+Timiskaming (Urban),timiskaming-urban,2021,SCA,6,0.35,0.56,1
+Timiskaming (Urban),timiskaming-urban,2022,CTAS 1,8,0.5,0.596,1
+Timiskaming (Urban),timiskaming-urban,2022,CTAS 2,10,0.65,0.782,1
+Timiskaming (Urban),timiskaming-urban,2022,CTAS 3,12,0.75,0.817,1
+Timiskaming (Urban),timiskaming-urban,2022,CTAS 4,15,0.8,0.834,1
+Timiskaming (Urban),timiskaming-urban,2022,CTAS 5,20,0.9,0.913,1
+Timiskaming (Urban),timiskaming-urban,2022,SCA,6,0.35,0.54,1
+Timiskaming (Urban),timiskaming-urban,2023,CTAS 1,8,0.5,,
+Timiskaming (Urban),timiskaming-urban,2023,CTAS 2,10,0.65,,
+Timiskaming (Urban),timiskaming-urban,2023,CTAS 3,12,0.75,,
+Timiskaming (Urban),timiskaming-urban,2023,CTAS 4,15,0.8,,
+Timiskaming (Urban),timiskaming-urban,2023,CTAS 5,20,0.9,,
+Timiskaming (Urban),timiskaming-urban,2023,SCA,6,0.35,,
+Toronto,toronto,2013,CTAS 1,8,0.75,0.704,0
+Toronto,toronto,2013,CTAS 2,10,0.75,0.78,1
+Toronto,toronto,2013,CTAS 3,15,0.75,0.865,1
+Toronto,toronto,2013,CTAS 4,20,0.75,0.943,1
+Toronto,toronto,2013,CTAS 5,25,0.75,0.98,1
+Toronto,toronto,2013,SCA,6,0.6,0.756,1
+Toronto,toronto,2014,CTAS 1,8,0.75,0.774,1
+Toronto,toronto,2014,CTAS 2,10,0.75,0.885,1
+Toronto,toronto,2014,CTAS 3,15,0.75,0.852,1
+Toronto,toronto,2014,CTAS 4,20,0.75,0.929,1
+Toronto,toronto,2014,CTAS 5,25,0.75,0.974,1
+Toronto,toronto,2014,SCA,6,0.6,0.873,1
+Toronto,toronto,2015,CTAS 1,8,0.75,0.798,1
+Toronto,toronto,2015,CTAS 2,10,0.75,0.907,1
+Toronto,toronto,2015,CTAS 3,15,0.75,0.867,1
+Toronto,toronto,2015,CTAS 4,20,0.75,0.939,1
+Toronto,toronto,2015,CTAS 5,25,0.75,0.98,1
+Toronto,toronto,2015,SCA,6,0.6,0.885,1
+Toronto,toronto,2016,CTAS 1,8,0.75,0.789,1
+Toronto,toronto,2016,CTAS 2,10,0.75,0.927,1
+Toronto,toronto,2016,CTAS 3,15,0.75,0.871,1
+Toronto,toronto,2016,CTAS 4,20,0.75,0.942,1
+Toronto,toronto,2016,CTAS 5,25,0.75,0.981,1
+Toronto,toronto,2016,SCA,6,0.75,0.875,1
+Toronto,toronto,2017,CTAS 1,8,0.75,0.814,1
+Toronto,toronto,2017,CTAS 2,10,0.75,0.882,1
+Toronto,toronto,2017,CTAS 3,15,0.75,0.875,1
+Toronto,toronto,2017,CTAS 4,20,0.75,0.94,1
+Toronto,toronto,2017,CTAS 5,25,0.75,0.976,1
+Toronto,toronto,2017,SCA,6,0.75,0.855,1
+Toronto,toronto,2018,CTAS 1,8,0.75,0.823,1
+Toronto,toronto,2018,CTAS 2,10,0.75,0.884,1
+Toronto,toronto,2018,CTAS 3,15,0.75,0.883,1
+Toronto,toronto,2018,CTAS 4,20,0.75,0.944,1
+Toronto,toronto,2018,CTAS 5,25,0.75,0.981,1
+Toronto,toronto,2018,SCA,6,0.75,0.86,1
+Toronto,toronto,2019,CTAS 1,8,0.75,0.816,1
+Toronto,toronto,2019,CTAS 2,10,0.75,0.757,1
+Toronto,toronto,2019,CTAS 3,15,0.75,0.846,1
+Toronto,toronto,2019,CTAS 4,20,0.75,0.927,1
+Toronto,toronto,2019,CTAS 5,25,0.75,0.979,1
+Toronto,toronto,2019,SCA,6,0.75,0.851,1
+Toronto,toronto,2020,CTAS 1,8,0.75,0.883,1
+Toronto,toronto,2020,CTAS 2,10,0.75,0.858,1
+Toronto,toronto,2020,CTAS 3,15,0.75,0.877,1
+Toronto,toronto,2020,CTAS 4,20,0.75,0.954,1
+Toronto,toronto,2020,CTAS 5,25,0.75,0.985,1
+Toronto,toronto,2020,SCA,6,0.75,0.835,1
+Toronto,toronto,2021,CTAS 1,8,0.75,0.855,1
+Toronto,toronto,2021,CTAS 2,10,0.75,0.828,1
+Toronto,toronto,2021,CTAS 3,15,0.75,0.863,1
+Toronto,toronto,2021,CTAS 4,20,0.75,0.943,1
+Toronto,toronto,2021,CTAS 5,25,0.75,0.988,1
+Toronto,toronto,2021,SCA,6,0.75,0.822,1
+Toronto,toronto,2022,CTAS 1,8,0.75,0.833,1
+Toronto,toronto,2022,CTAS 2,10,0.75,0.819,1
+Toronto,toronto,2022,CTAS 3,15,0.75,0.852,1
+Toronto,toronto,2022,CTAS 4,20,0.75,0.93,1
+Toronto,toronto,2022,CTAS 5,25,0.75,0.979,1
+Toronto,toronto,2022,SCA,6,0.75,0.835,1
+Toronto,toronto,2023,CTAS 1,8,0.75,,
+Toronto,toronto,2023,CTAS 2,10,0.75,,
+Toronto,toronto,2023,CTAS 3,15,0.75,,
+Toronto,toronto,2023,CTAS 4,20,0.75,,
+Toronto,toronto,2023,CTAS 5,25,0.75,,
+Toronto,toronto,2023,SCA,6,0.75,,
+Waterloo,waterloo,2013,CTAS 1,8,0.7,0.74,1
+Waterloo,waterloo,2013,CTAS 2,,0.8,0.84,1
+Waterloo,waterloo,2013,CTAS 3,,0.8,0.78,0
+Waterloo,waterloo,2013,CTAS 4,,0.8,0.75,0
+Waterloo,waterloo,2013,CTAS 5,,0.8,0.74,0
+Waterloo,waterloo,2013,SCA,6,0.5,0.4,0
+Waterloo,waterloo,2014,CTAS 1,8,0.7,0.66,0
+Waterloo,waterloo,2014,CTAS 2,,0.8,0.83,1
+Waterloo,waterloo,2014,CTAS 3,,0.8,0.78,0
+Waterloo,waterloo,2014,CTAS 4,,0.8,0.74,0
+Waterloo,waterloo,2014,CTAS 5,,0.8,0.71,0
+Waterloo,waterloo,2014,SCA,6,0.5,0.39,0
+Waterloo,waterloo,2015,CTAS 1,8,0.7,0.68,0
+Waterloo,waterloo,2015,CTAS 2,10,0.8,0.78,0
+Waterloo,waterloo,2015,CTAS 3,11,0.8,0.78,0
+Waterloo,waterloo,2015,CTAS 4,12,0.8,0.8,1
+Waterloo,waterloo,2015,CTAS 5,12,0.8,0.79,0
+Waterloo,waterloo,2015,SCA,6,0.5,0.38,0
+Waterloo,waterloo,2016,CTAS 1,8,0.7,0.72,1
+Waterloo,waterloo,2016,CTAS 2,10,0.8,0.79,0
+Waterloo,waterloo,2016,CTAS 3,11,0.8,0.79,0
+Waterloo,waterloo,2016,CTAS 4,12,0.8,0.81,1
+Waterloo,waterloo,2016,CTAS 5,12,0.8,0.78,0
+Waterloo,waterloo,2016,SCA,6,0.5,0.4,0
+Waterloo,waterloo,2017,CTAS 1,8,0.7,0.74,1
+Waterloo,waterloo,2017,CTAS 2,10,0.8,0.82,1
+Waterloo,waterloo,2017,CTAS 3,11,0.8,0.81,1
+Waterloo,waterloo,2017,CTAS 4,12,0.8,0.83,1
+Waterloo,waterloo,2017,CTAS 5,12,0.8,0.8,1
+Waterloo,waterloo,2017,SCA,6,0.5,0.44,0
+Waterloo,waterloo,2018,CTAS 1,8,0.7,0.722,1
+Waterloo,waterloo,2018,CTAS 2,10,0.8,0.817,1
+Waterloo,waterloo,2018,CTAS 3,11,0.8,0.819,1
+Waterloo,waterloo,2018,CTAS 4,12,0.8,0.834,1
+Waterloo,waterloo,2018,CTAS 5,12,0.8,0.804,1
+Waterloo,waterloo,2018,SCA,6,0.5,0.517,1
+Waterloo,waterloo,2019,CTAS 1,8,0.7,0.78,1
+Waterloo,waterloo,2019,CTAS 2,10,0.8,0.815,1
+Waterloo,waterloo,2019,CTAS 3,11,0.8,0.829,1
+Waterloo,waterloo,2019,CTAS 4,12,0.8,0.849,1
+Waterloo,waterloo,2019,CTAS 5,12,0.8,0.818,1
+Waterloo,waterloo,2019,SCA,6,0.5,0.747,1
+Waterloo,waterloo,2020,CTAS 1,8,0.7,0.75,1
+Waterloo,waterloo,2020,CTAS 2,10,0.8,0.832,1
+Waterloo,waterloo,2020,CTAS 3,11,0.8,0.829,1
+Waterloo,waterloo,2020,CTAS 4,12,0.8,0.85,1
+Waterloo,waterloo,2020,CTAS 5,12,0.8,0.817,1
+Waterloo,waterloo,2020,SCA,6,0.5,0.688,1
+Waterloo,waterloo,2021,CTAS 1,8,0.7,0.789,1
+Waterloo,waterloo,2021,CTAS 2,10,0.8,0.83,1
+Waterloo,waterloo,2021,CTAS 3,11,0.8,0.841,1
+Waterloo,waterloo,2021,CTAS 4,12,0.8,0.863,1
+Waterloo,waterloo,2021,CTAS 5,12,0.8,0.836,1
+Waterloo,waterloo,2021,SCA,6,0.7,0.654,0
+Waterloo,waterloo,2022,CTAS 1,8,0.7,0.742,1
+Waterloo,waterloo,2022,CTAS 2,10,0.8,0.81,1
+Waterloo,waterloo,2022,CTAS 3,11,0.8,0.806,1
+Waterloo,waterloo,2022,CTAS 4,12,0.8,0.829,1
+Waterloo,waterloo,2022,CTAS 5,12,0.8,0.803,1
+Waterloo,waterloo,2022,SCA,6,0.7,0.652,0
+Waterloo,waterloo,2023,CTAS 1,8,0.7,,
+Waterloo,waterloo,2023,CTAS 2,10,0.8,,
+Waterloo,waterloo,2023,CTAS 3,11,0.8,,
+Waterloo,waterloo,2023,CTAS 4,12,0.8,,
+Waterloo,waterloo,2023,CTAS 5,12,0.8,,
+Waterloo,waterloo,2023,SCA,6,0.7,,
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2013,CTAS 1,8,0.95,0.889,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2013,CTAS 2,8,0.97,0.889,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2013,CTAS 3,8,0.97,0.8942,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2013,CTAS 4,8,0.97,0.904,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2013,CTAS 5,8,0.97,0.877,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2013,SCA,6,0.95,1,1
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2014,CTAS 1,8,0.95,0.8261,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2014,CTAS 2,8,0.9,0.8506,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2014,CTAS 3,8,0.9,0.8689,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2014,CTAS 4,8,0.9,0.8529,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2014,CTAS 5,8,0.9,0.8788,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2014,SCA,6,0.95,0.75,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2015,CTAS 1,8,0.95,0.8824,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2015,CTAS 2,10,0.95,0.8661,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2015,CTAS 3,10,0.95,0.8521,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2015,CTAS 4,10,0.95,0.7524,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2015,CTAS 5,10,0.95,0.8125,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2015,SCA,6,0.95,1,1
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2016,CTAS 1,8,0.95,0.889,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2016,CTAS 2,10,0.95,0.856,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2016,CTAS 3,10,0.95,0.879,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2016,CTAS 4,10,0.95,0.865,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2016,CTAS 5,10,0.95,0.889,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2016,SCA,6,0.95,0.75,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2017,CTAS 1,8,0.95,0.875,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2017,CTAS 2,10,0.95,0.9167,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2017,CTAS 3,10,0.95,0.8949,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2017,CTAS 4,10,0.95,0.9158,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2017,CTAS 5,10,0.95,0.9259,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2017,SCA,6,0.95,0.45,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2018,CTAS 1,8,0.95,0.8824,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2018,CTAS 2,10,0.95,0.9127,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2018,CTAS 3,10,0.95,0.8925,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2018,CTAS 4,10,0.95,0.8785,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2018,CTAS 5,10,0.95,0.9085,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2018,SCA,6,0.95,0.75,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2019,CTAS 1,8,0.95,0.9231,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2019,CTAS 2,10,0.95,0.9475,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2019,CTAS 3,10,0.95,0.9175,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2019,CTAS 4,10,0.95,0.8854,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2019,CTAS 5,10,0.95,0.9474,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2019,SCA,6,0.95,0.667,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2020,CTAS 1,8,0.95,0.8182,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2020,CTAS 2,10,0.95,0.914,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2020,CTAS 3,10,0.95,0.8813,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2020,CTAS 4,10,0.95,0.9194,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2020,CTAS 5,10,0.95,0.8889,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2020,SCA,6,0.95,0.25,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2021,CTAS 1,8,0.95,0.7838,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2021,CTAS 2,10,0.95,0.8531,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2021,CTAS 3,10,0.95,0.8587,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2021,CTAS 4,10,0.95,0.8678,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2021,CTAS 5,10,0.95,0.8898,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2021,SCA,6,0.95,0.7143,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2022,CTAS 1,8,0.95,0.791,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2022,CTAS 2,10,0.95,0.8395,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2022,CTAS 3,10,0.95,0.8656,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2022,CTAS 4,10,0.95,0.8811,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2022,CTAS 5,10,0.95,0.8372,0
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2022,SCA,6,0.95,1,1
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2023,CTAS 1,8,0.95,,
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2023,CTAS 2,10,0.95,,
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2023,CTAS 3,10,0.95,,
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2023,CTAS 4,10,0.95,,
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2023,CTAS 5,10,0.95,,
+Weeneebayko Area Health Authority,weeneebayko-area-health-authority,2023,SCA,6,0.95,,
+Wellington,wellington,2013,CTAS 1,8,0.65,0.667,1
+Wellington,wellington,2013,CTAS 2,10,0.75,0.744,0
+Wellington,wellington,2013,CTAS 3,15,0.9,0.905,1
+Wellington,wellington,2013,CTAS 4,15,0.9,0.892,0
+Wellington,wellington,2013,CTAS 5,20,0.9,0.958,1
+Wellington,wellington,2013,SCA,6,0.65,0.59,0
+Wellington,wellington,2014,CTAS 1,8,0.65,0.5729,0
+Wellington,wellington,2014,CTAS 2,10,0.75,0.7049,0
+Wellington,wellington,2014,CTAS 3,15,0.9,0.8973,0
+Wellington,wellington,2014,CTAS 4,15,0.9,0.8789,0
+Wellington,wellington,2014,CTAS 5,20,0.9,0.9583,1
+Wellington,wellington,2014,SCA,6,0.65,0.557,0
+Wellington,wellington,2015,CTAS 1,8,0.65,0.6174,0
+Wellington,wellington,2015,CTAS 2,10,0.75,0.7457,0
+Wellington,wellington,2015,CTAS 3,15,0.9,0.899,0
+Wellington,wellington,2015,CTAS 4,15,0.9,0.8722,0
+Wellington,wellington,2015,CTAS 5,20,0.9,0.9521,1
+Wellington,wellington,2015,SCA,6,0.65,0.598,0
+Wellington,wellington,2016,CTAS 1,8,0.65,0.6887,1
+Wellington,wellington,2016,CTAS 2,10,0.75,0.7648,1
+Wellington,wellington,2016,CTAS 3,15,0.9,0.9022,1
+Wellington,wellington,2016,CTAS 4,15,0.9,0.8892,0
+Wellington,wellington,2016,CTAS 5,20,0.9,0.942,1
+Wellington,wellington,2016,SCA,6,0.65,0.6551,1
+Wellington,wellington,2017,CTAS 1,8,0.65,0.6667,1
+Wellington,wellington,2017,CTAS 2,10,0.75,0.773,1
+Wellington,wellington,2017,CTAS 3,15,0.9,0.9049,1
+Wellington,wellington,2017,CTAS 4,15,0.9,0.8951,0
+Wellington,wellington,2017,CTAS 5,20,0.9,0.9567,1
+Wellington,wellington,2017,SCA,6,0.65,0.6219,0
+Wellington,wellington,2018,CTAS 1,8,0.65,0.67,1
+Wellington,wellington,2018,CTAS 2,10,0.75,0.75,1
+Wellington,wellington,2018,CTAS 3,15,0.9,0.89,0
+Wellington,wellington,2018,CTAS 4,15,0.9,0.94,1
+Wellington,wellington,2018,CTAS 5,20,0.9,0.95,1
+Wellington,wellington,2018,SCA,6,0.65,0.55,0
+Wellington,wellington,2019,CTAS 1,8,0.65,0.68,1
+Wellington,wellington,2019,CTAS 2,10,0.75,0.76,1
+Wellington,wellington,2019,CTAS 3,15,0.9,0.89,0
+Wellington,wellington,2019,CTAS 4,15,0.9,0.87,0
+Wellington,wellington,2019,CTAS 5,20,0.9,0.92,1
+Wellington,wellington,2019,SCA,6,0.65,0.51,0
+Wellington,wellington,2020,CTAS 1,8,0.65,0.68,1
+Wellington,wellington,2020,CTAS 2,10,0.75,0.73,0
+Wellington,wellington,2020,CTAS 3,15,0.9,0.9,1
+Wellington,wellington,2020,CTAS 4,15,0.9,0.88,0
+Wellington,wellington,2020,CTAS 5,20,0.9,0.93,1
+Wellington,wellington,2020,SCA,6,0.65,0.52,0
+Wellington,wellington,2021,CTAS 1,8,0.65,0.65,1
+Wellington,wellington,2021,CTAS 2,10,0.75,0.76,1
+Wellington,wellington,2021,CTAS 3,15,0.9,0.89,0
+Wellington,wellington,2021,CTAS 4,15,0.9,0.87,0
+Wellington,wellington,2021,CTAS 5,20,0.9,0.94,1
+Wellington,wellington,2021,SCA,6,0.65,0.52,0
+Wellington,wellington,2022,CTAS 1,8,0.65,0.63,0
+Wellington,wellington,2022,CTAS 2,10,0.75,0.71,0
+Wellington,wellington,2022,CTAS 3,15,0.9,0.86,0
+Wellington,wellington,2022,CTAS 4,15,0.9,0.83,0
+Wellington,wellington,2022,CTAS 5,20,0.9,0.92,1
+Wellington,wellington,2022,SCA,6,0.65,0.482,0
+Wellington,wellington,2023,CTAS 1,8,0.65,,
+Wellington,wellington,2023,CTAS 2,10,0.75,,
+Wellington,wellington,2023,CTAS 3,15,0.9,,
+Wellington,wellington,2023,CTAS 4,15,0.9,,
+Wellington,wellington,2023,CTAS 5,20,0.9,,
+Wellington,wellington,2023,SCA,6,0.65,,
+York,york,2013,CTAS 1,8,0.75,0.75,1
+York,york,2013,CTAS 2,10,0.8,0.84,1
+York,york,2013,CTAS 3,15,0.9,0.97,1
+York,york,2013,CTAS 4,20,0.9,0.99,1
+York,york,2013,CTAS 5,25,0.9,1,1
+York,york,2013,SCA,6,0.6,0.6,1
+York,york,2014,CTAS 1,8,0.75,0.76,1
+York,york,2014,CTAS 2,10,0.8,0.88,1
+York,york,2014,CTAS 3,15,0.9,0.97,1
+York,york,2014,CTAS 4,20,0.9,0.99,1
+York,york,2014,CTAS 5,25,0.9,1,1
+York,york,2014,SCA,6,0.6,0.67,1
+York,york,2015,CTAS 1,8,0.75,0.79,1
+York,york,2015,CTAS 2,10,0.8,0.87,1
+York,york,2015,CTAS 3,15,0.9,0.98,1
+York,york,2015,CTAS 4,20,0.9,0.99,1
+York,york,2015,CTAS 5,25,0.9,1,1
+York,york,2015,SCA,6,0.6,0.66,1
+York,york,2016,CTAS 1,8,0.75,0.8,1
+York,york,2016,CTAS 2,10,0.8,0.84,1
+York,york,2016,CTAS 3,15,0.9,0.92,1
+York,york,2016,CTAS 4,20,0.9,0.96,1
+York,york,2016,CTAS 5,25,0.9,0.98,1
+York,york,2016,SCA,6,0.6,0.7,1
+York,york,2017,CTAS 1,8,0.75,0.78,1
+York,york,2017,CTAS 2,10,0.8,0.85,1
+York,york,2017,CTAS 3,15,0.9,0.92,1
+York,york,2017,CTAS 4,20,0.9,0.96,1
+York,york,2017,CTAS 5,25,0.9,0.98,1
+York,york,2017,SCA,6,0.6,0.66,1
+York,york,2018,CTAS 1,8,0.75,0.76,1
+York,york,2018,CTAS 2,10,0.8,0.84,1
+York,york,2018,CTAS 3,15,0.9,0.92,1
+York,york,2018,CTAS 4,20,0.9,0.95,1
+York,york,2018,CTAS 5,25,0.9,0.98,1
+York,york,2018,SCA,6,0.6,0.63,1
+York,york,2019,CTAS 1,8,0.75,0.764,1
+York,york,2019,CTAS 2,10,0.8,0.831,1
+York,york,2019,CTAS 3,15,0.9,0.901,1
+York,york,2019,CTAS 4,20,0.9,0.933,1
+York,york,2019,CTAS 5,25,0.9,0.954,1
+York,york,2019,SCA,6,0.6,0.656,1
+York,york,2020,CTAS 1,8,0.75,0.76,1
+York,york,2020,CTAS 2,10,0.8,0.82,1
+York,york,2020,CTAS 3,15,0.9,0.9,1
+York,york,2020,CTAS 4,20,0.9,0.94,1
+York,york,2020,CTAS 5,25,0.9,0.96,1
+York,york,2020,SCA,6,0.6,0.66,1
+York,york,2021,CTAS 1,8,0.75,0.75,1
+York,york,2021,CTAS 2,10,0.8,0.8,1
+York,york,2021,CTAS 3,15,0.9,0.89,0
+York,york,2021,CTAS 4,20,0.9,0.91,1
+York,york,2021,CTAS 5,25,0.9,0.94,1
+York,york,2021,SCA,6,0.6,0.61,1
+York,york,2022,CTAS 1,8,0.75,0.74,0
+York,york,2022,CTAS 2,10,0.8,0.78,0
+York,york,2022,CTAS 3,15,0.9,0.89,0
+York,york,2022,CTAS 4,20,0.9,0.93,1
+York,york,2022,CTAS 5,25,0.9,0.96,1
+York,york,2022,SCA,6,0.6,0.66,1
+York,york,2023,CTAS 1,8,0.75,,
+York,york,2023,CTAS 2,10,0.8,,
+York,york,2023,CTAS 3,15,0.9,,
+York,york,2023,CTAS 4,20,0.9,,
+York,york,2023,CTAS 5,25,0.9,,
+York,york,2023,SCA,6,0.6,,
